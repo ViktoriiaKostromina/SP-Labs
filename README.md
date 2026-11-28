@@ -17,3 +17,5 @@ make build
 [PRD](docs/PRD.md) · [Компоненти](docs/hardware-components.md) · [Походження шаблону](docs/starter-template.md) · [Чеклист](docs/checklist.md) · [План ЛР3–4](docs/future-lab3-lab4.md).
 
 ЛР1 не реалізує сенсорні драйвери чи сесійний автомат. ЛР2 готує апаратний фундамент; повний продукт і його baseline — наступна ЛР3, FreeRTOS/порівняння — ЛР4.
+
+[Звіт ЛР1](docs/reports/Лабораторна_робота_1_Вікторія_Костроміна_ІО-36.pdf).
