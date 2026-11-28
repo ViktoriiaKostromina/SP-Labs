@@ -11,4 +11,6 @@ all:
 	./$(OUT)/test_devices
 	$(CC) $(CFLAGS) $(INCLUDES) tests/test_bringup.c $(PORTABLE) firmware/App/bringup.c -o $(OUT)/test_bringup
 	./$(OUT)/test_bringup
+	$(CC) $(CFLAGS) $(INCLUDES) tests/test_product.c $(PORTABLE) firmware/App/session.c firmware/App/journal.c firmware/App/product.c -Wl,--wrap=st_rfid_init,--wrap=st_rfid_poll,--wrap=st_sd_init,--wrap=st_sd_read,--wrap=st_sd_write -o $(OUT)/test_product
+	./$(OUT)/test_product
 	gcovr -r . --filter 'firmware/(App|Devices|Inputs)/' --json-summary build/coverage/summary.json --xml build/coverage/cobertura.xml --html-details build/coverage/index.html --print-summary --fail-under-line 80 --fail-under-branch 65

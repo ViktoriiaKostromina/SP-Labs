@@ -108,7 +108,8 @@ AS_DEFS =
 # C defines
 C_DEFS =  \
 -DUSE_HAL_DRIVER \
--DSTM32C031xx
+-DSTM32C031xx \
+-DST_BUILD_ID='"$(BUILD_ID)"'
 
 
 # AS includes

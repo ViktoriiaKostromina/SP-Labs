@@ -29,6 +29,12 @@
  */
 static uint8_t *__sbrk_heap_end = NULL;
 
+uint32_t st_heap_arena(void)
+{
+  extern uint8_t _end;
+  return __sbrk_heap_end ? (uint32_t)(__sbrk_heap_end - &_end) : 0u;
+}
+
 /**
  * @brief _sbrk() allocates memory to the newlib heap and is used by malloc
  *        and others from the C library

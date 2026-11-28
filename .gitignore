@@ -6,3 +6,11 @@ wokwi.vcd
 build/
 sim/demo.img
 sim/demo.vcd
+
+firmware/build-*/
+
+__pycache__/
+
+sim/*.img
+
+sim/*.vcd

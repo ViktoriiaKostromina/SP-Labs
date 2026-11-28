@@ -1,0 +1,24 @@
+{
+  "name": "ShiftToken RF and button fixture",
+  "author": "ShiftToken Lab 3",
+  "pins": [
+    "SCK",
+    "MOSI",
+    "MISO",
+    "CS",
+    "PAUSE",
+    "CLOSE",
+    "COMMIT",
+    "PRESENT"
+  ],
+  "controls": [
+    {
+      "id": "mode",
+      "label": "Scenario mode",
+      "type": "range",
+      "min": 1,
+      "max": 4,
+      "step": 1
+    }
+  ]
+}

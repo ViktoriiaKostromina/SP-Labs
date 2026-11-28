@@ -1,4 +1,5 @@
 IMAGE ?= shifttoken-build:lab2
+BUILD_ID ?= worktree
 
 .PHONY: image build clean
 
@@ -8,7 +9,7 @@ image:
 build: image prepare-sd
 	@docker run --rm -v "$(CURDIR):/workspace" -w /workspace \
 		--user "$(shell id -u):$(shell id -g)" $(IMAGE) \
-		make -C firmware all
+		make -C firmware all BUILD_ID=$(BUILD_ID)
 
 clean:
 	$(MAKE) -C firmware clean

@@ -1,0 +1,8 @@
+{
+  "build_id": "4553ba0c86129c6f",
+  "sha256": {
+    "firmware.elf": "4b24d72e112c3baa9b56cf588f3734144db9a257372dac9384150aead97b67bb",
+    "firmware.hex": "dbf61f47178dc1f684d472c70336b27e9e2e741aa2651abb0834fa9b3c55668b",
+    "firmware.bin": "da3a9361017905e9749634588eaffe6dce5df535a135b71ee718a84226703b95"
+  }
+}
