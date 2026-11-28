@@ -12,11 +12,11 @@ cd my-project
 make build
 ```
 
-Для синхронізації між комп'ютерами можна використати `rsync` з виключенням `firmware/build/`. Основна навчальна копія на Mac; порядок передачі у VM описаний у `Study/VM-transfer.md`.
+Для синхронізації між комп'ютерами можна використати `rsync` з виключенням `firmware/build/`. 
 
 ## Збірка й запуск
 
-`make build` збирає Docker-образ з ARM GCC і створює `firmware/build/firmware.elf`, `.hex` та `.bin`. `make clean` прибирає лише згенеровану папку `firmware/build`. Команда збірки розрахована на Linux або macOS з Docker. На Windows зручно збирати в Ubuntu VM.
+`make build` збирає Docker-образ з ARM GCC і створює `firmware/build/firmware.elf`, `.hex` та `.bin`. `make clean` прибирає лише згенеровану папку `firmware/build`. Для збірки потрібен Docker.
 
 Wokwi запускається там, де встановлено VS Code з розширенням Wokwi. Це може бути хост Windows або Linux; VS Code всередині VM не потрібен. Відкрийте **цю копію** проєкту в VS Code, переконайтеся, що до неї передано зібрані файли, і виберіть `Wokwi: Start Simulator`. На екрані мають з'явитися `STM32C031C6 ready`, послідовні `tick` і блимання LED. Для звичайного запуску Wokwi потрібне підключення до інтернету.
 
