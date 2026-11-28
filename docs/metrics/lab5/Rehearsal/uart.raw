@@ -1,0 +1,338 @@
+BOOT product=ShiftToken lab=5 build=shift-ao-1 t_ms=56
+DEVICE t_ms=65 name=rfid ready=1
+RECOVER t_ms=141 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=1057 n=1 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=48 stack=524 heap=0
+BEAT t_ms=2057 n=2 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=43 stack=524 heap=0
+FAULT t_ms=2107 device=rfid code=3
+BEAT t_ms=3057 n=3 seq=0 state=READY rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=33 stack=524 heap=0
+DEVICE t_ms=3357 name=rfid ready=1
+BEAT t_ms=4057 n=4 seq=0 state=READY rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=30 stack=524 heap=0
+BEAT t_ms=5057 n=5 seq=0 state=READY rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=29 stack=524 heap=0
+COMMIT t_ms=5225 accepted_ms=5088 seq=1 action=1 src=rfid store_us=136864
+SESSION t_ms=5226 seq=1 event=1 state=ACTIVE uid=31112233 job=3 active_ms=0 pause_ms=0
+BEAT t_ms=6057 n=6 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=33 stack=524 heap=0
+BEAT t_ms=7057 n=7 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=33 stack=524 heap=0
+BEAT t_ms=8057 n=8 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=32 stack=524 heap=0
+BEAT t_ms=9057 n=9 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=32 stack=524 heap=0
+BEAT t_ms=10057 n=10 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=31 stack=524 heap=0
+BEAT t_ms=11057 n=11 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=30 stack=524 heap=0
+ACK t_ms=11093 cmd=status lf_to_ack_us=1224
+STATUS t_ms=11094 seq=1 event=1 state=ACTIVE uid=31112233 job=3 active_ms=6006 pause_ms=0
+BEAT t_ms=12057 n=12 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=30 stack=524 heap=0
+BEAT t_ms=13057 n=13 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=30 stack=524 heap=0
+BEAT t_ms=14057 n=14 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=29 stack=524 heap=0
+BEAT t_ms=15057 n=15 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=29 stack=524 heap=0
+BEAT t_ms=16057 n=16 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=29 stack=524 heap=0
+BEAT t_ms=17057 n=17 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=29 stack=524 heap=0
+BEAT t_ms=18057 n=18 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=28 stack=524 heap=0
+BEAT t_ms=19057 n=19 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=28 stack=524 heap=0
+BEAT t_ms=20057 n=20 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=28 stack=524 heap=0
+BEAT t_ms=21057 n=21 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=28 stack=524 heap=0
+ACK t_ms=21089 cmd=status lf_to_ack_us=629
+STATUS t_ms=21090 seq=1 event=1 state=ACTIVE uid=31112233 job=3 active_ms=16001 pause_ms=0
+BEAT t_ms=22057 n=22 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=28 stack=524 heap=0
+BEAT t_ms=23057 n=23 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=28 stack=524 heap=0
+BEAT t_ms=24057 n=24 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=28 stack=524 heap=0
+BEAT t_ms=25057 n=25 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=28 stack=524 heap=0
+BEAT t_ms=26057 n=26 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=27057 n=27 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=28057 n=28 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=29057 n=29 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=30057 n=30 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=31057 n=31 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+ACK t_ms=31088 cmd=status lf_to_ack_us=509
+STATUS t_ms=31089 seq=1 event=1 state=ACTIVE uid=31112233 job=3 active_ms=26001 pause_ms=0
+BEAT t_ms=32057 n=32 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=33057 n=33 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=34057 n=34 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=35057 n=35 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+COMMIT t_ms=35176 accepted_ms=35023 seq=2 action=2 src=pause_pin store_us=153809
+SESSION t_ms=35179 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=29935 pause_ms=0
+BEAT t_ms=36057 n=36 seq=2 state=PAUSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=37057 n=37 seq=2 state=PAUSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=38057 n=38 seq=2 state=PAUSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=39057 n=39 seq=2 state=PAUSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=40057 n=40 seq=2 state=PAUSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=41057 n=41 seq=2 state=PAUSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+ACK t_ms=41088 cmd=status lf_to_ack_us=519
+STATUS t_ms=41090 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=29935 pause_ms=6066
+BEAT t_ms=42057 n=42 seq=2 state=PAUSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=43057 n=43 seq=2 state=PAUSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=44057 n=44 seq=2 state=PAUSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=45057 n=45 seq=2 state=PAUSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=46057 n=46 seq=2 state=PAUSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=47057 n=47 seq=2 state=PAUSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=48057 n=48 seq=2 state=PAUSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=49057 n=49 seq=2 state=PAUSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=50057 n=50 seq=2 state=PAUSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=51057 n=51 seq=2 state=PAUSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+ACK t_ms=51089 cmd=status lf_to_ack_us=637
+STATUS t_ms=51090 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=29935 pause_ms=16066
+BEAT t_ms=52057 n=52 seq=2 state=PAUSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=53057 n=53 seq=2 state=PAUSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=54057 n=54 seq=2 state=PAUSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=55057 n=55 seq=2 state=PAUSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+COMMIT t_ms=55176 accepted_ms=55023 seq=3 action=3 src=pause_pin store_us=153618
+SESSION t_ms=55179 seq=3 event=3 state=ACTIVE uid=31112233 job=3 active_ms=29935 pause_ms=20000
+BEAT t_ms=56057 n=56 seq=3 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=57057 n=57 seq=3 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=27 stack=524 heap=0
+BEAT t_ms=58057 n=58 seq=3 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=26 stack=524 heap=0
+BEAT t_ms=59057 n=59 seq=3 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=26 stack=524 heap=0
+BEAT t_ms=60057 n=60 seq=3 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=26 stack=524 heap=0
+BEAT t_ms=61057 n=61 seq=3 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=26 stack=524 heap=0
+ACK t_ms=61079 cmd=status lf_to_ack_us=3525
+STATUS t_ms=61080 seq=3 event=3 state=ACTIVE uid=31112233 job=3 active_ms=35991 pause_ms=20000
+BEAT t_ms=62057 n=62 seq=3 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=26 stack=524 heap=0
+BEAT t_ms=63057 n=63 seq=3 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=26 stack=524 heap=0
+BEAT t_ms=64057 n=64 seq=3 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=26 stack=524 heap=0
+BEAT t_ms=65057 n=65 seq=3 state=ACTIVE rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=26 stack=524 heap=0
+COMMIT t_ms=65210 accepted_ms=65023 seq=4 action=4 src=close_pin store_us=187172
+SESSION t_ms=65212 seq=4 event=4 state=CLOSED uid=31112233 job=3 active_ms=39935 pause_ms=20000
+BEAT t_ms=66057 n=66 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=26 stack=524 heap=0
+BEAT t_ms=67057 n=67 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=26 stack=524 heap=0
+BEAT t_ms=68057 n=68 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=26 stack=524 heap=0
+BEAT t_ms=69057 n=69 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=26 stack=524 heap=0
+BEAT t_ms=70057 n=70 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=26 stack=524 heap=0
+BEAT t_ms=71057 n=71 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=26 stack=524 heap=0
+ACK t_ms=71084 cmd=status lf_to_ack_us=621
+STATUS t_ms=71085 seq=4 event=4 state=CLOSED uid=31112233 job=3 active_ms=39935 pause_ms=20000
+BEAT t_ms=72057 n=72 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=26 stack=524 heap=0
+BEAT t_ms=73057 n=73 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=26 stack=524 heap=0
+BEAT t_ms=74057 n=74 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+BEAT t_ms=75057 n=75 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+BEAT t_ms=76057 n=76 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+BEAT t_ms=77057 n=77 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+BEAT t_ms=78057 n=78 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+BEAT t_ms=79057 n=79 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+BEAT t_ms=80057 n=80 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+BEAT t_ms=81057 n=81 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+ACK t_ms=81079 cmd=status lf_to_ack_us=6587
+STATUS t_ms=81080 seq=4 event=4 state=CLOSED uid=31112233 job=3 active_ms=39935 pause_ms=20000
+BEAT t_ms=82057 n=82 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+BEAT t_ms=83057 n=83 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+BEAT t_ms=84057 n=84 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+BEAT t_ms=85057 n=85 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+BEAT t_ms=86057 n=86 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+BEAT t_ms=87057 n=87 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+BEAT t_ms=88057 n=88 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+BEAT t_ms=89057 n=89 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+BEAT t_ms=90057 n=90 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+BEAT t_ms=91057 n=91 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+ACK t_ms=91080 cmd=status lf_to_ack_us=514
+STATUS t_ms=91082 seq=4 event=4 state=CLOSED uid=31112233 job=3 active_ms=39935 pause_ms=20000
+BEAT t_ms=92057 n=92 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+BEAT t_ms=93057 n=93 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+BEAT t_ms=94057 n=94 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+BEAT t_ms=95057 n=95 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=25 stack=524 heap=0
+BEAT t_ms=96057 n=96 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=97057 n=97 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=98057 n=98 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=99057 n=99 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=100057 n=100 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=101057 n=101 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+ACK t_ms=101079 cmd=status lf_to_ack_us=6178
+STATUS t_ms=101080 seq=4 event=4 state=CLOSED uid=31112233 job=3 active_ms=39935 pause_ms=20000
+BEAT t_ms=102057 n=102 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=103057 n=103 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=104057 n=104 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=105057 n=105 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=106057 n=106 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=107057 n=107 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=108057 n=108 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=109057 n=109 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=110057 n=110 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=111057 n=111 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+ACK t_ms=111079 cmd=status lf_to_ack_us=6926
+STATUS t_ms=111080 seq=4 event=4 state=CLOSED uid=31112233 job=3 active_ms=39935 pause_ms=20000
+BEAT t_ms=112057 n=112 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=113057 n=113 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=114057 n=114 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=115057 n=115 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=116057 n=116 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=117057 n=117 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=118057 n=118 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=119057 n=119 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=120057 n=120 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=121057 n=121 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+ACK t_ms=121079 cmd=status lf_to_ack_us=6156
+STATUS t_ms=121080 seq=4 event=4 state=CLOSED uid=31112233 job=3 active_ms=39935 pause_ms=20000
+BEAT t_ms=122057 n=122 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=123057 n=123 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=124057 n=124 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=125057 n=125 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=126057 n=126 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=127057 n=127 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=24 stack=524 heap=0
+BEAT t_ms=128057 n=128 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=23 stack=524 heap=0
+BEAT t_ms=129057 n=129 seq=4 state=CLOSED rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=23 stack=524 heap=0
+COMMIT t_ms=129425 accepted_ms=125089 seq=5 action=1 src=rfid store_us=4335890
+SESSION t_ms=129427 seq=5 event=1 state=ACTIVE uid=31112233 job=3 active_ms=0 pause_ms=0
+FAULT t_ms=129557 device=rfid code=3
+BEAT t_ms=130057 n=130 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=2 sd_fault=0 busy_pct=23 stack=524 heap=0
+DEVICE t_ms=130707 name=rfid ready=1
+FAULT t_ms=130857 device=rfid code=3
+BEAT t_ms=131057 n=131 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=3 sd_fault=0 busy_pct=23 stack=524 heap=0
+ACK t_ms=131073 cmd=status lf_to_ack_us=698
+STATUS t_ms=131074 seq=5 event=1 state=ACTIVE uid=31112233 job=3 active_ms=5985 pause_ms=0
+DEVICE t_ms=132007 name=rfid ready=1
+BEAT t_ms=132057 n=132 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=3 sd_fault=0 busy_pct=23 stack=524 heap=0
+FAULT t_ms=132107 device=rfid code=3
+BEAT t_ms=133057 n=133 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=4 sd_fault=0 busy_pct=23 stack=524 heap=0
+DEVICE t_ms=133257 name=rfid ready=1
+FAULT t_ms=133407 device=rfid code=3
+BEAT t_ms=134057 n=134 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=5 sd_fault=0 busy_pct=23 stack=524 heap=0
+DEVICE t_ms=134557 name=rfid ready=1
+FAULT t_ms=134707 device=rfid code=3
+BEAT t_ms=135057 n=135 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=6 sd_fault=0 busy_pct=23 stack=524 heap=0
+DEVICE t_ms=135857 name=rfid ready=1
+FAULT t_ms=136007 device=rfid code=3
+BEAT t_ms=136057 n=136 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=524 heap=0
+BEAT t_ms=137057 n=137 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=524 heap=0
+DEVICE t_ms=137064 name=rfid ready=1
+BEAT t_ms=138057 n=138 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=524 heap=0
+BEAT t_ms=139057 n=139 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=524 heap=0
+BEAT t_ms=140057 n=140 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=524 heap=0
+BEAT t_ms=141057 n=141 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=524 heap=0
+ACK t_ms=141079 cmd=status lf_to_ack_us=5434
+STATUS t_ms=141080 seq=5 event=1 state=ACTIVE uid=31112233 job=3 active_ms=15990 pause_ms=0
+BEAT t_ms=142057 n=142 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=524 heap=0
+BEAT t_ms=143057 n=143 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=524 heap=0
+BEAT t_ms=144057 n=144 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=524 heap=0
+BEAT t_ms=145057 n=145 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=524 heap=0
+BEAT t_ms=146057 n=146 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=524 heap=0
+BEAT t_ms=147057 n=147 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=524 heap=0
+BEAT t_ms=148057 n=148 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=524 heap=0
+BEAT t_ms=149057 n=149 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=524 heap=0
+BEAT t_ms=150057 n=150 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=524 heap=0
+BEAT t_ms=151057 n=151 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=524 heap=0
+ACK t_ms=151079 cmd=status lf_to_ack_us=5684
+STATUS t_ms=151080 seq=5 event=1 state=ACTIVE uid=31112233 job=3 active_ms=25990 pause_ms=0
+BEAT t_ms=152057 n=152 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=524 heap=0
+BEAT t_ms=153057 n=153 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=524 heap=0
+BEAT t_ms=154057 n=154 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=524 heap=0
+BEAT t_ms=155057 n=155 seq=5 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=524 heap=0
+COMMIT t_ms=155210 accepted_ms=155027 seq=6 action=2 src=pause_pin store_us=182417
+SESSION t_ms=155211 seq=6 event=2 state=PAUSED uid=31112233 job=3 active_ms=29938 pause_ms=0
+BEAT t_ms=156057 n=156 seq=6 state=PAUSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=157057 n=157 seq=6 state=PAUSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=158057 n=158 seq=6 state=PAUSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=159057 n=159 seq=6 state=PAUSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=160057 n=160 seq=6 state=PAUSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=161057 n=161 seq=6 state=PAUSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+ACK t_ms=161079 cmd=status lf_to_ack_us=4982
+STATUS t_ms=161080 seq=6 event=2 state=PAUSED uid=31112233 job=3 active_ms=29938 pause_ms=6052
+BEAT t_ms=162057 n=162 seq=6 state=PAUSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=163057 n=163 seq=6 state=PAUSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=164057 n=164 seq=6 state=PAUSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=165057 n=165 seq=6 state=PAUSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=166057 n=166 seq=6 state=PAUSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=167057 n=167 seq=6 state=PAUSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=168057 n=168 seq=6 state=PAUSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=169057 n=169 seq=6 state=PAUSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=170057 n=170 seq=6 state=PAUSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=171057 n=171 seq=6 state=PAUSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+ACK t_ms=171079 cmd=status lf_to_ack_us=5000
+STATUS t_ms=171080 seq=6 event=2 state=PAUSED uid=31112233 job=3 active_ms=29938 pause_ms=16052
+BEAT t_ms=172057 n=172 seq=6 state=PAUSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=173057 n=173 seq=6 state=PAUSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=174057 n=174 seq=6 state=PAUSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=175057 n=175 seq=6 state=PAUSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+COMMIT t_ms=175210 accepted_ms=175027 seq=7 action=3 src=pause_pin store_us=182886
+SESSION t_ms=175213 seq=7 event=3 state=ACTIVE uid=31112233 job=3 active_ms=29938 pause_ms=20000
+BEAT t_ms=176057 n=176 seq=7 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=177057 n=177 seq=7 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=178057 n=178 seq=7 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=179057 n=179 seq=7 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=180057 n=180 seq=7 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=181057 n=181 seq=7 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+ACK t_ms=181079 cmd=status lf_to_ack_us=977
+STATUS t_ms=181080 seq=7 event=3 state=ACTIVE uid=31112233 job=3 active_ms=35990 pause_ms=20000
+BEAT t_ms=182057 n=182 seq=7 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=183057 n=183 seq=7 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=184057 n=184 seq=7 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=185057 n=185 seq=7 state=ACTIVE rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+COMMIT t_ms=185210 accepted_ms=185027 seq=8 action=4 src=close_pin store_us=182576
+SESSION t_ms=185212 seq=8 event=4 state=CLOSED uid=31112233 job=3 active_ms=39938 pause_ms=20000
+BEAT t_ms=186057 n=186 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=187057 n=187 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=188057 n=188 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=189057 n=189 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=190057 n=190 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+BEAT t_ms=191057 n=191 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=23 stack=628 heap=0
+ACK t_ms=191079 cmd=status lf_to_ack_us=8478
+STATUS t_ms=191080 seq=8 event=4 state=CLOSED uid=31112233 job=3 active_ms=39938 pause_ms=20000
+BEAT t_ms=192057 n=192 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=193057 n=193 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=194057 n=194 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=195057 n=195 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=196057 n=196 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=197057 n=197 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=198057 n=198 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=199057 n=199 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=200057 n=200 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=201057 n=201 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+ACK t_ms=201079 cmd=status lf_to_ack_us=521
+STATUS t_ms=201081 seq=8 event=4 state=CLOSED uid=31112233 job=3 active_ms=39938 pause_ms=20000
+BEAT t_ms=202057 n=202 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=203057 n=203 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=204057 n=204 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=205057 n=205 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=206057 n=206 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=207057 n=207 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=208057 n=208 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=209057 n=209 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=210057 n=210 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=211057 n=211 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+ACK t_ms=211079 cmd=status lf_to_ack_us=7844
+STATUS t_ms=211080 seq=8 event=4 state=CLOSED uid=31112233 job=3 active_ms=39938 pause_ms=20000
+BEAT t_ms=212057 n=212 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=213057 n=213 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=214057 n=214 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=215057 n=215 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=216057 n=216 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=217057 n=217 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=218057 n=218 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=219057 n=219 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=220057 n=220 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=221057 n=221 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+ACK t_ms=221079 cmd=status lf_to_ack_us=7783
+STATUS t_ms=221080 seq=8 event=4 state=CLOSED uid=31112233 job=3 active_ms=39938 pause_ms=20000
+BEAT t_ms=222057 n=222 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=223057 n=223 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=224057 n=224 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=225057 n=225 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=226057 n=226 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=227057 n=227 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=228057 n=228 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=229057 n=229 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=230057 n=230 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=231057 n=231 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+ACK t_ms=231079 cmd=status lf_to_ack_us=7236
+STATUS t_ms=231080 seq=8 event=4 state=CLOSED uid=31112233 job=3 active_ms=39938 pause_ms=20000
+BEAT t_ms=232057 n=232 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=233057 n=233 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=234057 n=234 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=235057 n=235 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=236057 n=236 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=237057 n=237 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=238057 n=238 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=239057 n=239 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=240057 n=240 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+BEAT t_ms=241057 n=241 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0
+ACK t_ms=241581 cmd=stats lf_to_ack_us=623
+STAT name=button n=48311 min_us=32 avg_us=34 max_us=158 missed=0 jmin_us=-369 jmax_us=380
+STAT name=adc n=24158 min_us=161 avg_us=189 max_us=300 missed=0 jmin_us=-112 jmax_us=127
+STAT name=rfid n=1794 min_us=14203 avg_us=15879 max_us=148938 missed=2445 jmin_us=-35401 jmax_us=4315161
+STAT name=uart n=24 min_us=272 avg_us=3421 max_us=8253 missed=0 jmin_us=0 jmax_us=0
+STAT name=media n=8 min_us=136805 avg_us=689339 max_us=4335824 missed=0 jmin_us=0 jmax_us=0
+STAT name=export n=0 min_us=0 avg_us=0 max_us=0 missed=0 jmin_us=0 jmax_us=0
+STAT name=beat n=241 min_us=1443 avg_us=1555 max_us=1593 missed=0 jmin_us=-19 jmax_us=19
+STAT name=loop n=40791 min_us=43 avg_us=491 max_us=2769 missed=0 jmin_us=0 jmax_us=0
+TASK name=Console priority=1 runtime_hi=0 runtime_lo=203728 free_min_words=141
+TASK name=IDLE priority=0 runtime_hi=0 runtime_lo=186717154 free_min_words=109
+TASK name=SpiLedger priority=2 runtime_hi=0 runtime_lo=27603591 free_min_words=119
+TASK name=Panel priority=4 runtime_hi=0 runtime_lo=20302938 free_min_words=86
+TASK name=Shift priority=3 runtime_hi=0 runtime_lo=6755837 free_min_words=152
+OS tick_hz=1000 ticks=241916 tick_us_hi=0 tick_us_lo=21574116 tick_max_us=256 switches=127053 heap_total=0 free=0 min_free=0 q_lost=0 q_high=3 bus_wait_max=51542 tx_errors=0 clk_back=24 clk_max=700
+QSTAT bus=2 uart=3 shift=1 panel=1 pool_min=11,4,3 sample_hz=1000 tx_drop=0
+MEM t_ms=242026 stack_peak=628 heap=0 busy_pct=22 rx_lost=0 dropped=0
+BEAT t_ms=242057 n=242 seq=8 state=CLOSED rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=22 stack=628 heap=0

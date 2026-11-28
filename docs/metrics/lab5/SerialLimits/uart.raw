@@ -1,0 +1,21 @@
+BOOT product=ShiftToken lab=5 build=shift-ao-1 t_ms=56
+DEVICE t_ms=65 name=rfid ready=1
+RECOVER t_ms=141 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=1057 n=1 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=48 stack=524 heap=0
+BEAT t_ms=2057 n=2 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=43 stack=524 heap=0
+FAULT t_ms=2107 device=rfid code=3
+BEAT t_ms=3057 n=3 seq=0 state=READY rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=33 stack=524 heap=0
+ACK t_ms=3076 cmd=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA lf_to_ack_us=624
+REJECT t_ms=3077 reason=COMMAND
+DEVICE t_ms=3357 name=rfid ready=1
+BEAT t_ms=4057 n=4 seq=0 state=READY rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=30 stack=524 heap=0
+BEAT t_ms=5057 n=5 seq=0 state=READY rx_lost=1 drop=0 rf_fault=1 sd_fault=0 busy_pct=29 stack=524 heap=0
+ACK t_ms=5089 cmd=selftest lf_to_ack_us=630
+SELFTEST t_ms=5089 adc=1 rfid=1 sd=1
+BEAT t_ms=6057 n=6 seq=0 state=READY rx_lost=1 drop=0 rf_fault=1 sd_fault=0 busy_pct=29 stack=524 heap=0
+ACK t_ms=6088 cmd=QSTAT lf_to_ack_us=597
+QSTAT bus=2 uart=3 shift=1 panel=1 pool_min=11,4,3 sample_hz=1000 tx_drop=0
+BEAT t_ms=7057 n=7 seq=0 state=READY rx_lost=1 drop=0 rf_fault=1 sd_fault=0 busy_pct=28 stack=524 heap=0
+BEAT t_ms=8057 n=8 seq=0 state=READY rx_lost=1 drop=0 rf_fault=1 sd_fault=0 busy_pct=28 stack=524 heap=0
+ACK t_ms=8088 cmd=TASKS lf_to_ack_us=517
+FATAL reason=qf_port task=IDLE id=630

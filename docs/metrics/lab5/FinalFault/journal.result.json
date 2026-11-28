@@ -1,0 +1,33 @@
+{
+  "entries": [
+    {
+      "seq": 1,
+      "action": 1,
+      "uid": "31112233",
+      "job": 3,
+      "state": 1,
+      "active_ms": 0,
+      "pause_ms": 0
+    },
+    {
+      "seq": 2,
+      "action": 2,
+      "uid": "31112233",
+      "job": 3,
+      "state": 2,
+      "active_ms": 6723,
+      "pause_ms": 0
+    },
+    {
+      "seq": 3,
+      "action": 4,
+      "uid": "31112233",
+      "job": 3,
+      "state": 3,
+      "active_ms": 6723,
+      "pause_ms": 23523
+    }
+  ],
+  "bad_tail": null,
+  "image_sha256": "7b59bbc71efefb2af9eb4759a1afafa6ee61523730758bc32dbb895609bf98f0"
+}

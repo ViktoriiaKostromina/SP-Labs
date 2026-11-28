@@ -1,0 +1,49 @@
+mkdir -p build/host5
+cc -std=gnu11 -g -O1 -pthread -DST_TICK_HZ=1000 -Ifirmware/Middlewares/QPC/include -Ifirmware/Middlewares/QPC/ports/posix-qv -Ifirmware/AO -Ifirmware/App -Ifirmware/Devices -Ifirmware/Inputs tests/test_shift_ao.c firmware/AO/measure.c firmware/AO/bus.c firmware/AO/console.c firmware/AO/media.c firmware/AO/panel.c firmware/AO/shift.c firmware/App/session.c firmware/App/journal.c firmware/Inputs/token_inputs.c firmware/Devices/rfid.c firmware/Devices/sd_sector.c firmware/Middlewares/QPC/src/qf/*.c firmware/Middlewares/QPC/ports/posix-qv/qf_port.c -o build/host5/test_shift_ao
+build/host5/test_shift_ao fresh build/host5/sectors.bin
+PASS four real QP state machines: ADC/UID open, 4000/2000 ms, GPIO CLOSE precedence, serial commands, export, 105 CRC-valid records, RF failure, late completion
+host SPI bytes=120507 commit responses=109 virtual_ms=9955 pools_free=13,5,6
+build/host5/test_shift_ao restart build/host5/sectors.bin
+PASS new process: CRC-invalid tail and INTERRUPTED recovery
+build/host5/test_shift_ao full build/host5/sectors.bin
+PASS full journal: 384 immutable sectors, 32 exported, opening rejected
+build/host5/test_shift_ao cut build/host5/powercut.bin
+PASS power removed in actual CMD24 byte 17; one acknowledged predecessor
+build/host5/test_shift_ao after-cut build/host5/powercut.bin
+PASS independent restart after live write: seq 1 intact, seq 2 torn, no powered-off time
+PASS new process: CRC-invalid tail and INTERRUPTED recovery
+PASS layer dependency checks: 15 portable source/header files
+mkdir -p build/host build/coverage
+rm -f build/host/*.gcda
+cc -std=c11 -O0 -g --coverage -Wall -Wextra -Werror -Ifirmware/Devices -Ifirmware/Inputs -Ifirmware/App tests/test_devices.c firmware/Devices/rfid.c firmware/Devices/sd_sector.c firmware/Inputs/token_inputs.c -o build/host/test_devices
+./build/host/test_devices
+PASS RFID: identification, framing, UID4/7, BCC/CRC, timeout, absent card, transaction failures
+PASS SD: real command contract, SDSC/SDHC addressing, block roundtrip, bounds, timeout, rejection, CS cleanup
+PASS inputs: ADC counts/mV, warmup, hysteresis, invalidation, debounce, tick wrap, token removal/fault gate
+PASS checks=612
+cc -std=c11 -O0 -g --coverage -Wall -Wextra -Werror -Ifirmware/Devices -Ifirmware/Inputs -Ifirmware/App tests/test_bringup.c firmware/Devices/rfid.c firmware/Devices/sd_sector.c firmware/Inputs/token_inputs.c firmware/App/bringup.c -o build/host/test_bringup
+./build/host/test_bringup
+PASS bringup: simultaneous inputs, self-test, UART parser, SD read-back, fault/retry, invalid ADC, no session implementation
+PASS fake_uart_log_bytes=3472
+cc -std=c11 -O0 -g --coverage -Wall -Wextra -Werror -Ifirmware/Devices -Ifirmware/Inputs -Ifirmware/App tests/test_product.c firmware/Devices/rfid.c firmware/Devices/sd_sector.c firmware/Inputs/token_inputs.c firmware/App/session.c firmware/App/journal.c firmware/App/product.c -Wl,--wrap=st_rfid_init,--wrap=st_rfid_poll,--wrap=st_sd_init,--wrap=st_sd_read,--wrap=st_sd_write -o build/host/test_product
+./build/host/test_product
+PASS session accounting across tick wrap; 512 single-byte CRC/padding corruptions
+PASS 100 actual product transitions through fake media; restart reproduces the complete image
+PASS product: ADC validity/jobs, held/removal, competing UID, CLOSE priority, RF recovery, all UART commands, journal CRC/reconcile/restart/full
+cc -std=c11 -O0 -g --coverage -Wall -Wextra -Werror -DST_RTOS=1 -Itests/task-contract -Ifirmware/Devices -Ifirmware/Inputs -Ifirmware/App tests/test_product.c firmware/Devices/rfid.c firmware/Devices/sd_sector.c firmware/Inputs/token_inputs.c firmware/App/session.c firmware/App/journal.c firmware/App/product.c -Wl,--wrap=st_rfid_init,--wrap=st_rfid_poll,--wrap=st_sd_init,--wrap=st_sd_read,--wrap=st_sd_write -o build/host/test_task_contract
+./build/host/test_task_contract
+PASS session accounting across tick wrap; 512 single-byte CRC/padding corruptions
+PASS 100 actual product transitions through fake media; restart reproduces the complete image
+PASS product: ADC validity/jobs, held/removal, competing UID, CLOSE priority, RF recovery, all UART commands, journal CRC/reconcile/restart/full
+cc -std=c11 -O0 -g --coverage -Wall -Wextra -Werror -Ifirmware/RTOS tests/test_periodic.c -o build/host/test_periodic
+./build/host/test_periodic
+PASS periodic phase: early/exact/overrun releases and32-bit wrap; no scheduler emulation
+cc -std=c11 -O0 -g --coverage -Wall -Wextra -Werror -Ifirmware/RTOS tests/test_monotonic.c -o build/host/test_monotonic
+./build/host/test_monotonic
+PASS runtime clock: small reversal held/reported, real32-bit rollover extended
+gcovr -r . --filter 'firmware/(App|Devices|Inputs)/' --json-summary build/coverage/summary.json --xml build/coverage/cobertura.xml --html-details build/coverage/index.html --print-summary --fail-under-line 80 --fail-under-branch 65
+(INFO) Reading coverage data...
+(INFO) Writing coverage report...
+lines: 98.0% (625 out of 638)
+functions: 100.0% (66 out of 66)
+branches: 85.8% (610 out of 711)

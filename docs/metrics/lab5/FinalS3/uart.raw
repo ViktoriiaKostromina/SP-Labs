@@ -1,0 +1,753 @@
+BOOT product=ShiftToken lab=5 build=shift-ao-1 t_ms=56
+DEVICE t_ms=65 name=rfid ready=1
+RECOVER t_ms=141 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=1057 n=1 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=48 stack=524 heap=0
+ACK t_ms=1088 cmd=status lf_to_ack_us=712
+STATUS t_ms=1088 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1145 cmd=status lf_to_ack_us=520
+STATUS t_ms=1146 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1188 cmd=status lf_to_ack_us=632
+STATUS t_ms=1189 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1238 cmd=status lf_to_ack_us=633
+STATUS t_ms=1239 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1295 cmd=status lf_to_ack_us=516
+STATUS t_ms=1296 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1338 cmd=status lf_to_ack_us=635
+STATUS t_ms=1339 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1396 cmd=status lf_to_ack_us=628
+STATUS t_ms=1397 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1445 cmd=status lf_to_ack_us=511
+STATUS t_ms=1446 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1488 cmd=status lf_to_ack_us=591
+STATUS t_ms=1488 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1545 cmd=status lf_to_ack_us=519
+STATUS t_ms=1546 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1587 cmd=status lf_to_ack_us=1072
+STATUS t_ms=1588 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1645 cmd=status lf_to_ack_us=626
+STATUS t_ms=1646 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1696 cmd=status lf_to_ack_us=514
+STATUS t_ms=1697 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1738 cmd=status lf_to_ack_us=620
+STATUS t_ms=1738 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1788 cmd=status lf_to_ack_us=620
+STATUS t_ms=1788 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1846 cmd=status lf_to_ack_us=632
+STATUS t_ms=1847 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1888 cmd=status lf_to_ack_us=623
+STATUS t_ms=1888 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1945 cmd=status lf_to_ack_us=514
+STATUS t_ms=1946 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1988 cmd=status lf_to_ack_us=622
+STATUS t_ms=1988 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2046 cmd=status lf_to_ack_us=545
+STATUS t_ms=2047 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=2057 n=2 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=47 stack=524 heap=0
+ACK t_ms=2088 cmd=status lf_to_ack_us=939
+STATUS t_ms=2088 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2145 cmd=status lf_to_ack_us=518
+STATUS t_ms=2146 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2188 cmd=status lf_to_ack_us=1035
+STATUS t_ms=2188 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2246 cmd=status lf_to_ack_us=627
+STATUS t_ms=2246 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2288 cmd=status lf_to_ack_us=933
+STATUS t_ms=2288 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2345 cmd=status lf_to_ack_us=518
+STATUS t_ms=2346 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2388 cmd=status lf_to_ack_us=924
+STATUS t_ms=2389 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2438 cmd=status lf_to_ack_us=620
+STATUS t_ms=2439 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2496 cmd=status lf_to_ack_us=513
+STATUS t_ms=2497 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2538 cmd=status lf_to_ack_us=623
+STATUS t_ms=2539 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2596 cmd=status lf_to_ack_us=618
+STATUS t_ms=2596 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2638 cmd=status lf_to_ack_us=1013
+STATUS t_ms=2638 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2688 cmd=status lf_to_ack_us=621
+STATUS t_ms=2689 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2746 cmd=status lf_to_ack_us=519
+STATUS t_ms=2747 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2803 cmd=status lf_to_ack_us=616
+STATUS t_ms=2804 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2846 cmd=status lf_to_ack_us=626
+STATUS t_ms=2847 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2888 cmd=status lf_to_ack_us=1005
+STATUS t_ms=2888 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2946 cmd=status lf_to_ack_us=616
+STATUS t_ms=2946 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2988 cmd=status lf_to_ack_us=623
+STATUS t_ms=2989 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3046 cmd=status lf_to_ack_us=632
+STATUS t_ms=3046 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=3057 n=3 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=46 stack=604 heap=0
+ACK t_ms=3088 cmd=status lf_to_ack_us=1087
+STATUS t_ms=3088 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3138 cmd=status lf_to_ack_us=621
+STATUS t_ms=3139 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3188 cmd=status lf_to_ack_us=993
+STATUS t_ms=3188 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3246 cmd=status lf_to_ack_us=626
+STATUS t_ms=3246 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3288 cmd=status lf_to_ack_us=617
+STATUS t_ms=3288 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3338 cmd=status lf_to_ack_us=616
+STATUS t_ms=3338 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3388 cmd=status lf_to_ack_us=621
+STATUS t_ms=3389 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3446 cmd=status lf_to_ack_us=630
+STATUS t_ms=3447 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3488 cmd=status lf_to_ack_us=720
+STATUS t_ms=3488 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3538 cmd=status lf_to_ack_us=623
+STATUS t_ms=3539 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3596 cmd=status lf_to_ack_us=629
+STATUS t_ms=3597 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3638 cmd=status lf_to_ack_us=627
+STATUS t_ms=3639 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3696 cmd=status lf_to_ack_us=580
+STATUS t_ms=3697 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3738 cmd=status lf_to_ack_us=626
+STATUS t_ms=3739 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3788 cmd=status lf_to_ack_us=628
+STATUS t_ms=3789 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3845 cmd=status lf_to_ack_us=518
+STATUS t_ms=3846 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3888 cmd=status lf_to_ack_us=629
+STATUS t_ms=3889 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3946 cmd=status lf_to_ack_us=630
+STATUS t_ms=3947 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3988 cmd=status lf_to_ack_us=630
+STATUS t_ms=3989 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4038 cmd=status lf_to_ack_us=634
+STATUS t_ms=4039 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=4057 n=4 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=46 stack=628 heap=0
+ACK t_ms=4080 cmd=status lf_to_ack_us=630
+STATUS t_ms=4080 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=4107 device=rfid code=3
+ACK t_ms=4129 cmd=status lf_to_ack_us=567
+STATUS t_ms=4130 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4180 cmd=status lf_to_ack_us=632
+STATUS t_ms=4180 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4238 cmd=status lf_to_ack_us=621
+STATUS t_ms=4238 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4279 cmd=status lf_to_ack_us=520
+STATUS t_ms=4280 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4330 cmd=status lf_to_ack_us=633
+STATUS t_ms=4330 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4388 cmd=status lf_to_ack_us=768
+STATUS t_ms=4388 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4430 cmd=status lf_to_ack_us=636
+STATUS t_ms=4430 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4488 cmd=status lf_to_ack_us=619
+STATUS t_ms=4488 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4529 cmd=status lf_to_ack_us=511
+STATUS t_ms=4530 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4579 cmd=status lf_to_ack_us=621
+STATUS t_ms=4579 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4629 cmd=status lf_to_ack_us=519
+STATUS t_ms=4630 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4680 cmd=status lf_to_ack_us=632
+STATUS t_ms=4680 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4738 cmd=status lf_to_ack_us=632
+STATUS t_ms=4739 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4779 cmd=status lf_to_ack_us=629
+STATUS t_ms=4780 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4838 cmd=status lf_to_ack_us=768
+STATUS t_ms=4838 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4879 cmd=status lf_to_ack_us=516
+STATUS t_ms=4880 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4938 cmd=status lf_to_ack_us=581
+STATUS t_ms=4938 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4980 cmd=status lf_to_ack_us=626
+STATUS t_ms=4980 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5038 cmd=status lf_to_ack_us=633
+STATUS t_ms=5039 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=5057 n=5 seq=0 state=READY rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=41 stack=628 heap=0
+ACK t_ms=5071 cmd=status lf_to_ack_us=629
+STATUS t_ms=5072 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5129 cmd=status lf_to_ack_us=633
+STATUS t_ms=5130 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5171 cmd=status lf_to_ack_us=633
+STATUS t_ms=5171 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5229 cmd=status lf_to_ack_us=622
+STATUS t_ms=5229 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5271 cmd=status lf_to_ack_us=634
+STATUS t_ms=5271 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5321 cmd=status lf_to_ack_us=517
+STATUS t_ms=5323 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=5357 name=rfid ready=1
+COMMIT t_ms=5524 accepted_ms=5386 seq=1 action=1 src=rfid store_us=137479
+SESSION t_ms=5525 seq=1 event=1 state=ACTIVE uid=31112233 job=3 active_ms=0 pause_ms=0
+COMMIT t_ms=5770 accepted_ms=5526 seq=2 action=2 src=pause_pin store_us=244624
+SESSION t_ms=5772 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=140 pause_ms=0
+ACK t_ms=5857 cmd=status lf_to_ack_us=479161
+ACK t_ms=5871 cmd=status lf_to_ack_us=644
+STATUS t_ms=5872 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=140 pause_ms=345
+ACK t_ms=5935 cmd=status lf_to_ack_us=14424
+STATUS t_ms=5936 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=140 pause_ms=410
+ACK t_ms=5980 cmd=status lf_to_ack_us=631
+STATUS t_ms=5981 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=140 pause_ms=454
+ACK t_ms=6035 cmd=status lf_to_ack_us=5922
+STATUS t_ms=6036 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=140 pause_ms=509
+BEAT t_ms=6057 n=6 seq=2 state=PAUSED rx_lost=8 drop=3 rf_fault=1 sd_fault=0 busy_pct=45 stack=628 heap=0
+ACK t_ms=6090 cmd=status lf_to_ack_us=20063
+STATUS t_ms=6091 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=140 pause_ms=565
+ACK t_ms=6121 cmd=status lf_to_ack_us=518
+STATUS t_ms=6123 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=140 pause_ms=597
+ACK t_ms=6174 cmd=status lf_to_ack_us=2906
+STATUS t_ms=6175 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=140 pause_ms=648
+ACK t_ms=6230 cmd=status lf_to_ack_us=627
+STATUS t_ms=6231 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=140 pause_ms=704
+ACK t_ms=6279 cmd=status lf_to_ack_us=506
+STATUS t_ms=6280 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=140 pause_ms=754
+ACK t_ms=6321 cmd=status lf_to_ack_us=518
+STATUS t_ms=6323 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=140 pause_ms=797
+ACK t_ms=6374 cmd=status lf_to_ack_us=3452
+STATUS t_ms=6375 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=140 pause_ms=848
+ACK t_ms=6420 cmd=status lf_to_ack_us=519
+STATUS t_ms=6421 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=140 pause_ms=895
+ACK t_ms=6479 cmd=status lf_to_ack_us=512
+STATUS t_ms=6480 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=140 pause_ms=954
+ACK t_ms=6521 cmd=status lf_to_ack_us=614
+STATUS t_ms=6522 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=140 pause_ms=995
+ACK t_ms=6579 cmd=status lf_to_ack_us=629
+STATUS t_ms=6580 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=140 pause_ms=1053
+ACK t_ms=6621 cmd=status lf_to_ack_us=512
+STATUS t_ms=6623 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=140 pause_ms=1096
+ACK t_ms=6680 cmd=status lf_to_ack_us=624
+STATUS t_ms=6681 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=140 pause_ms=1154
+ACK t_ms=6730 cmd=status lf_to_ack_us=626
+STATUS t_ms=6731 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=140 pause_ms=1204
+ACK t_ms=6779 cmd=status lf_to_ack_us=520
+STATUS t_ms=6780 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=140 pause_ms=1254
+ACK t_ms=6821 cmd=status lf_to_ack_us=519
+STATUS t_ms=6823 seq=2 event=2 state=PAUSED uid=31112233 job=3 active_ms=140 pause_ms=1297
+COMMIT t_ms=6976 accepted_ms=6824 seq=3 action=4 src=close_pin store_us=151533
+SESSION t_ms=6978 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=6994 cmd=status lf_to_ack_us=124119
+STATUS t_ms=6996 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=7021 cmd=status lf_to_ack_us=534
+STATUS t_ms=7023 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+BEAT t_ms=7057 n=7 seq=3 state=CLOSED rx_lost=9 drop=5 rf_fault=1 sd_fault=0 busy_pct=45 stack=628 heap=0
+ACK t_ms=7079 cmd=status lf_to_ack_us=539
+STATUS t_ms=7080 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=7138 cmd=status lf_to_ack_us=635
+STATUS t_ms=7139 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=7188 cmd=status lf_to_ack_us=627
+STATUS t_ms=7189 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=7246 cmd=status lf_to_ack_us=566
+STATUS t_ms=7248 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=7288 cmd=status lf_to_ack_us=633
+STATUS t_ms=7289 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=7338 cmd=status lf_to_ack_us=630
+STATUS t_ms=7339 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=7388 cmd=status lf_to_ack_us=632
+STATUS t_ms=7389 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=7438 cmd=status lf_to_ack_us=628
+STATUS t_ms=7439 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=7488 cmd=status lf_to_ack_us=633
+STATUS t_ms=7489 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=7538 cmd=status lf_to_ack_us=631
+STATUS t_ms=7539 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=7596 cmd=status lf_to_ack_us=635
+STATUS t_ms=7597 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=7638 cmd=status lf_to_ack_us=628
+STATUS t_ms=7639 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=7695 cmd=status lf_to_ack_us=520
+STATUS t_ms=7696 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=7738 cmd=status lf_to_ack_us=588
+STATUS t_ms=7739 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=7788 cmd=status lf_to_ack_us=770
+STATUS t_ms=7789 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=7838 cmd=status lf_to_ack_us=769
+STATUS t_ms=7839 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=7888 cmd=status lf_to_ack_us=629
+STATUS t_ms=7889 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=7946 cmd=status lf_to_ack_us=516
+STATUS t_ms=7948 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=7996 cmd=status lf_to_ack_us=515
+STATUS t_ms=7998 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=8046 cmd=status lf_to_ack_us=514
+STATUS t_ms=8048 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+BEAT t_ms=8057 n=8 seq=3 state=CLOSED rx_lost=9 drop=5 rf_fault=1 sd_fault=0 busy_pct=43 stack=628 heap=0
+ACK t_ms=8209 cmd=status lf_to_ack_us=105154
+STATUS t_ms=8210 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=8212 cmd=status lf_to_ack_us=74933
+STATUS t_ms=8214 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=8379 cmd=status lf_to_ack_us=632
+STATUS t_ms=8380 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=8443 cmd=status lf_to_ack_us=5910
+STATUS t_ms=8444 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=8488 cmd=status lf_to_ack_us=1618
+STATUS t_ms=8489 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=8529 cmd=status lf_to_ack_us=520
+STATUS t_ms=8530 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+ACK t_ms=8588 cmd=status lf_to_ack_us=685
+STATUS t_ms=8589 seq=3 event=4 state=CLOSED uid=31112233 job=3 active_ms=140 pause_ms=1298
+COMMIT t_ms=8625 accepted_ms=8096 seq=4 action=1 src=rfid store_us=528842
+SESSION t_ms=8626 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=0 pause_ms=0
+ACK t_ms=8638 cmd=status lf_to_ack_us=1650
+STATUS t_ms=8639 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=543 pause_ms=0
+ACK t_ms=8688 cmd=status lf_to_ack_us=623
+STATUS t_ms=8689 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=593 pause_ms=0
+ACK t_ms=8746 cmd=status lf_to_ack_us=629
+STATUS t_ms=8746 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=650 pause_ms=0
+ACK t_ms=8795 cmd=status lf_to_ack_us=518
+STATUS t_ms=8796 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=700 pause_ms=0
+ACK t_ms=8855 cmd=status lf_to_ack_us=621
+STATUS t_ms=8856 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=759 pause_ms=0
+FAULT t_ms=8857 device=rfid code=3
+ACK t_ms=8896 cmd=status lf_to_ack_us=515
+STATUS t_ms=8898 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=801 pause_ms=0
+ACK t_ms=8946 cmd=status lf_to_ack_us=515
+STATUS t_ms=8948 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=851 pause_ms=0
+ACK t_ms=9005 cmd=status lf_to_ack_us=629
+STATUS t_ms=9005 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=909 pause_ms=0
+ACK t_ms=9046 cmd=status lf_to_ack_us=515
+STATUS t_ms=9047 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=951 pause_ms=0
+BEAT t_ms=9057 n=9 seq=4 state=ACTIVE rx_lost=10 drop=5 rf_fault=2 sd_fault=0 busy_pct=42 stack=628 heap=0
+ACK t_ms=9080 cmd=status lf_to_ack_us=623
+STATUS t_ms=9081 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=984 pause_ms=0
+ACK t_ms=9088 cmd=status lf_to_ack_us=997
+STATUS t_ms=9089 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=992 pause_ms=0
+ACK t_ms=9121 cmd=status lf_to_ack_us=624
+STATUS t_ms=9123 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=1025 pause_ms=0
+ACK t_ms=9179 cmd=status lf_to_ack_us=514
+STATUS t_ms=9180 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=1084 pause_ms=0
+ACK t_ms=9221 cmd=status lf_to_ack_us=517
+STATUS t_ms=9223 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=1127 pause_ms=0
+ACK t_ms=9280 cmd=status lf_to_ack_us=623
+STATUS t_ms=9281 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=1184 pause_ms=0
+ACK t_ms=9329 cmd=status lf_to_ack_us=624
+STATUS t_ms=9330 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=1233 pause_ms=0
+ACK t_ms=9371 cmd=status lf_to_ack_us=518
+STATUS t_ms=9373 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=1277 pause_ms=0
+ACK t_ms=9421 cmd=status lf_to_ack_us=519
+STATUS t_ms=9423 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=1327 pause_ms=0
+ACK t_ms=9471 cmd=status lf_to_ack_us=520
+STATUS t_ms=9473 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=1377 pause_ms=0
+ACK t_ms=9521 cmd=status lf_to_ack_us=506
+STATUS t_ms=9523 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=1426 pause_ms=0
+ACK t_ms=9571 cmd=status lf_to_ack_us=506
+STATUS t_ms=9573 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=1476 pause_ms=0
+ACK t_ms=9621 cmd=status lf_to_ack_us=520
+STATUS t_ms=9623 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=1527 pause_ms=0
+ACK t_ms=9671 cmd=status lf_to_ack_us=520
+STATUS t_ms=9673 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=1577 pause_ms=0
+ACK t_ms=9721 cmd=status lf_to_ack_us=521
+STATUS t_ms=9723 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=1627 pause_ms=0
+ACK t_ms=9770 cmd=status lf_to_ack_us=522
+STATUS t_ms=9771 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=1675 pause_ms=0
+ACK t_ms=9821 cmd=status lf_to_ack_us=520
+STATUS t_ms=9823 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=1727 pause_ms=0
+ACK t_ms=9871 cmd=status lf_to_ack_us=627
+STATUS t_ms=9873 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=1775 pause_ms=0
+ACK t_ms=9921 cmd=status lf_to_ack_us=632
+STATUS t_ms=9923 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=1825 pause_ms=0
+ACK t_ms=9963 cmd=status lf_to_ack_us=714
+STATUS t_ms=9964 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=1868 pause_ms=0
+ACK t_ms=10020 cmd=status lf_to_ack_us=518
+STATUS t_ms=10021 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=1925 pause_ms=0
+ACK t_ms=10054 cmd=status lf_to_ack_us=510
+STATUS t_ms=10055 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=1959 pause_ms=0
+BEAT t_ms=10057 n=10 seq=4 state=ACTIVE rx_lost=10 drop=5 rf_fault=2 sd_fault=0 busy_pct=40 stack=644 heap=0
+ACK t_ms=10138 cmd=status lf_to_ack_us=570
+STATUS t_ms=10139 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=2043 pause_ms=0
+ACK t_ms=10188 cmd=status lf_to_ack_us=628
+STATUS t_ms=10189 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=2093 pause_ms=0
+ACK t_ms=10246 cmd=status lf_to_ack_us=520
+STATUS t_ms=10248 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=2151 pause_ms=0
+ACK t_ms=10279 cmd=status lf_to_ack_us=520
+STATUS t_ms=10280 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=2184 pause_ms=0
+ACK t_ms=10338 cmd=status lf_to_ack_us=562
+STATUS t_ms=10339 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=2243 pause_ms=0
+ACK t_ms=10380 cmd=status lf_to_ack_us=626
+STATUS t_ms=10381 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=2284 pause_ms=0
+ACK t_ms=10438 cmd=status lf_to_ack_us=629
+STATUS t_ms=10439 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=2343 pause_ms=0
+ACK t_ms=10488 cmd=status lf_to_ack_us=557
+STATUS t_ms=10489 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=2393 pause_ms=0
+ACK t_ms=10529 cmd=status lf_to_ack_us=621
+STATUS t_ms=10530 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=2433 pause_ms=0
+ACK t_ms=10588 cmd=status lf_to_ack_us=623
+STATUS t_ms=10589 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=2492 pause_ms=0
+ACK t_ms=10630 cmd=status lf_to_ack_us=623
+STATUS t_ms=10631 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=2534 pause_ms=0
+ACK t_ms=10679 cmd=status lf_to_ack_us=621
+STATUS t_ms=10680 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=2583 pause_ms=0
+ACK t_ms=10738 cmd=status lf_to_ack_us=773
+STATUS t_ms=10738 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=2642 pause_ms=0
+ACK t_ms=10780 cmd=status lf_to_ack_us=635
+STATUS t_ms=10781 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=2684 pause_ms=0
+ACK t_ms=10830 cmd=status lf_to_ack_us=623
+STATUS t_ms=10831 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=2734 pause_ms=0
+ACK t_ms=10879 cmd=status lf_to_ack_us=545
+STATUS t_ms=10880 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=2784 pause_ms=0
+ACK t_ms=10938 cmd=status lf_to_ack_us=632
+STATUS t_ms=10939 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=2843 pause_ms=0
+ACK t_ms=10980 cmd=status lf_to_ack_us=624
+STATUS t_ms=10981 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=2884 pause_ms=0
+ACK t_ms=11029 cmd=status lf_to_ack_us=622
+STATUS t_ms=11030 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=2933 pause_ms=0
+BEAT t_ms=11057 n=11 seq=4 state=ACTIVE rx_lost=10 drop=5 rf_fault=2 sd_fault=0 busy_pct=38 stack=644 heap=0
+ACK t_ms=11073 cmd=status lf_to_ack_us=2121
+STATUS t_ms=11074 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=2978 pause_ms=0
+ACK t_ms=11138 cmd=status lf_to_ack_us=630
+STATUS t_ms=11139 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=3043 pause_ms=0
+ACK t_ms=11179 cmd=status lf_to_ack_us=635
+STATUS t_ms=11180 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=3084 pause_ms=0
+ACK t_ms=11238 cmd=status lf_to_ack_us=632
+STATUS t_ms=11239 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=3143 pause_ms=0
+ACK t_ms=11280 cmd=status lf_to_ack_us=625
+STATUS t_ms=11281 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=3184 pause_ms=0
+ACK t_ms=11329 cmd=status lf_to_ack_us=544
+STATUS t_ms=11330 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=3234 pause_ms=0
+ACK t_ms=11388 cmd=status lf_to_ack_us=930
+STATUS t_ms=11389 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=3293 pause_ms=0
+ACK t_ms=11430 cmd=status lf_to_ack_us=630
+STATUS t_ms=11430 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=3334 pause_ms=0
+ACK t_ms=11480 cmd=status lf_to_ack_us=623
+STATUS t_ms=11481 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=3384 pause_ms=0
+ACK t_ms=11529 cmd=status lf_to_ack_us=1619
+STATUS t_ms=11530 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=3434 pause_ms=0
+ACK t_ms=11588 cmd=status lf_to_ack_us=668
+STATUS t_ms=11589 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=3492 pause_ms=0
+ACK t_ms=11630 cmd=status lf_to_ack_us=624
+STATUS t_ms=11631 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=3534 pause_ms=0
+ACK t_ms=11680 cmd=status lf_to_ack_us=624
+STATUS t_ms=11681 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=3584 pause_ms=0
+ACK t_ms=11730 cmd=status lf_to_ack_us=622
+STATUS t_ms=11731 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=3634 pause_ms=0
+ACK t_ms=11780 cmd=status lf_to_ack_us=623
+STATUS t_ms=11781 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=3684 pause_ms=0
+ACK t_ms=11830 cmd=status lf_to_ack_us=624
+STATUS t_ms=11831 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=3734 pause_ms=0
+ACK t_ms=11879 cmd=status lf_to_ack_us=621
+STATUS t_ms=11880 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=3784 pause_ms=0
+ACK t_ms=11921 cmd=status lf_to_ack_us=630
+STATUS t_ms=11923 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=3826 pause_ms=0
+ACK t_ms=11971 cmd=status lf_to_ack_us=618
+STATUS t_ms=11972 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=3875 pause_ms=0
+ACK t_ms=12021 cmd=status lf_to_ack_us=516
+STATUS t_ms=12023 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=3927 pause_ms=0
+BEAT t_ms=12057 n=12 seq=4 state=ACTIVE rx_lost=10 drop=5 rf_fault=2 sd_fault=0 busy_pct=37 stack=644 heap=0
+ACK t_ms=12071 cmd=status lf_to_ack_us=521
+STATUS t_ms=12073 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=3977 pause_ms=0
+ACK t_ms=12130 cmd=status lf_to_ack_us=618
+STATUS t_ms=12131 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=4034 pause_ms=0
+ACK t_ms=12179 cmd=status lf_to_ack_us=513
+STATUS t_ms=12180 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=4084 pause_ms=0
+ACK t_ms=12238 cmd=status lf_to_ack_us=601
+STATUS t_ms=12239 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=4143 pause_ms=0
+ACK t_ms=12280 cmd=status lf_to_ack_us=618
+STATUS t_ms=12281 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=4184 pause_ms=0
+ACK t_ms=12330 cmd=status lf_to_ack_us=622
+STATUS t_ms=12331 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=4234 pause_ms=0
+ACK t_ms=12380 cmd=status lf_to_ack_us=619
+STATUS t_ms=12381 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=4284 pause_ms=0
+ACK t_ms=12429 cmd=status lf_to_ack_us=630
+STATUS t_ms=12430 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=4334 pause_ms=0
+ACK t_ms=12471 cmd=status lf_to_ack_us=512
+STATUS t_ms=12473 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=4376 pause_ms=0
+ACK t_ms=12530 cmd=status lf_to_ack_us=617
+STATUS t_ms=12531 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=4434 pause_ms=0
+ACK t_ms=12580 cmd=status lf_to_ack_us=616
+STATUS t_ms=12581 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=4484 pause_ms=0
+ACK t_ms=12630 cmd=status lf_to_ack_us=617
+STATUS t_ms=12631 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=4534 pause_ms=0
+ACK t_ms=12680 cmd=status lf_to_ack_us=622
+STATUS t_ms=12681 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=4584 pause_ms=0
+ACK t_ms=12729 cmd=status lf_to_ack_us=507
+STATUS t_ms=12730 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=4634 pause_ms=0
+ACK t_ms=12771 cmd=status lf_to_ack_us=626
+STATUS t_ms=12772 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=4675 pause_ms=0
+ACK t_ms=12821 cmd=status lf_to_ack_us=521
+STATUS t_ms=12823 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=4727 pause_ms=0
+ACK t_ms=12871 cmd=status lf_to_ack_us=507
+STATUS t_ms=12873 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=4776 pause_ms=0
+ACK t_ms=12921 cmd=status lf_to_ack_us=514
+STATUS t_ms=12923 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=4827 pause_ms=0
+ACK t_ms=12971 cmd=status lf_to_ack_us=624
+STATUS t_ms=12972 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=4875 pause_ms=0
+ACK t_ms=13029 cmd=status lf_to_ack_us=576
+STATUS t_ms=13030 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=4934 pause_ms=0
+BEAT t_ms=13057 n=13 seq=4 state=ACTIVE rx_lost=10 drop=5 rf_fault=2 sd_fault=0 busy_pct=36 stack=644 heap=0
+ACK t_ms=13071 cmd=status lf_to_ack_us=475
+STATUS t_ms=13073 seq=4 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=4976 pause_ms=0
+COMMIT t_ms=13125 accepted_ms=8628 seq=5 action=2 src=pause_pin store_us=4497427
+SESSION t_ms=13127 seq=5 event=2 state=PAUSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=0
+ACK t_ms=13143 cmd=status lf_to_ack_us=5627
+STATUS t_ms=13144 seq=5 event=2 state=PAUSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4516
+ACK t_ms=13180 cmd=status lf_to_ack_us=629
+STATUS t_ms=13181 seq=5 event=2 state=PAUSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4552
+DEVICE t_ms=13208 name=rfid ready=1
+COMMIT t_ms=13360 accepted_ms=13128 seq=6 action=4 src=close_pin store_us=231701
+SESSION t_ms=13361 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+REJECT t_ms=13363 src=pause_pin action=2 reason=STATE
+ACK t_ms=13394 cmd=status lf_to_ack_us=165586
+STATUS t_ms=13396 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=13438 cmd=status lf_to_ack_us=8463
+ACK t_ms=13485 cmd=status lf_to_ack_us=5852
+STATUS t_ms=13486 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=13533 cmd=status lf_to_ack_us=12639
+STATUS t_ms=13534 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=13575 cmd=status lf_to_ack_us=4858
+STATUS t_ms=13577 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=13625 cmd=status lf_to_ack_us=5023
+STATUS t_ms=13627 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=13678 cmd=status lf_to_ack_us=7108
+STATUS t_ms=13679 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=13726 cmd=status lf_to_ack_us=4925
+STATUS t_ms=13727 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=13775 cmd=status lf_to_ack_us=4814
+STATUS t_ms=13777 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+REJECT t_ms=13823 src=close_pin action=4 reason=STATE
+ACK t_ms=13824 cmd=status lf_to_ack_us=3607
+ACK t_ms=13889 cmd=status lf_to_ack_us=9951
+ACK t_ms=13930 cmd=status lf_to_ack_us=9936
+STATUS t_ms=13931 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=13978 cmd=status lf_to_ack_us=7308
+STATUS t_ms=13979 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=14025 cmd=status lf_to_ack_us=4931
+STATUS t_ms=14026 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+BEAT t_ms=14057 n=14 seq=6 state=CLOSED rx_lost=12 drop=10 rf_fault=2 sd_fault=0 busy_pct=36 stack=644 heap=0
+ACK t_ms=14088 cmd=status lf_to_ack_us=17707
+STATUS t_ms=14089 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=14130 cmd=status lf_to_ack_us=9945
+STATUS t_ms=14131 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=14251 cmd=status lf_to_ack_us=5043
+STATUS t_ms=14252 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=14301 cmd=status lf_to_ack_us=4924
+STATUS t_ms=14303 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=14351 cmd=status lf_to_ack_us=4935
+STATUS t_ms=14353 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=14401 cmd=status lf_to_ack_us=4924
+STATUS t_ms=14403 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=14450 cmd=status lf_to_ack_us=4930
+STATUS t_ms=14452 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=14501 cmd=status lf_to_ack_us=4936
+STATUS t_ms=14503 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=14551 cmd=status lf_to_ack_us=4920
+STATUS t_ms=14553 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=14601 cmd=status lf_to_ack_us=4922
+STATUS t_ms=14602 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=14674 cmd=status lf_to_ack_us=19419
+STATUS t_ms=14675 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=14709 cmd=status lf_to_ack_us=4921
+STATUS t_ms=14710 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=14759 cmd=status lf_to_ack_us=5024
+STATUS t_ms=14760 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=14828 cmd=status lf_to_ack_us=15732
+STATUS t_ms=14829 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=14867 cmd=status lf_to_ack_us=6025
+STATUS t_ms=14869 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=14900 cmd=status lf_to_ack_us=5023
+STATUS t_ms=14901 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=14978 cmd=status lf_to_ack_us=16233
+STATUS t_ms=14979 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=15009 cmd=status lf_to_ack_us=4921
+STATUS t_ms=15010 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+BEAT t_ms=15057 n=15 seq=6 state=CLOSED rx_lost=12 drop=10 rf_fault=2 sd_fault=0 busy_pct=36 stack=644 heap=0
+ACK t_ms=15100 cmd=status lf_to_ack_us=37450
+ACK t_ms=15125 cmd=status lf_to_ack_us=21435
+ACK t_ms=15173 cmd=status lf_to_ack_us=11367
+STATUS t_ms=15174 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=15243 cmd=status lf_to_ack_us=5761
+STATUS t_ms=15244 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=15301 cmd=status lf_to_ack_us=5020
+STATUS t_ms=15303 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=15351 cmd=status lf_to_ack_us=4923
+STATUS t_ms=15353 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=15401 cmd=status lf_to_ack_us=4918
+STATUS t_ms=15403 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=15451 cmd=status lf_to_ack_us=4919
+STATUS t_ms=15453 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=15500 cmd=status lf_to_ack_us=4931
+STATUS t_ms=15502 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=15551 cmd=status lf_to_ack_us=4918
+STATUS t_ms=15553 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=15600 cmd=status lf_to_ack_us=4860
+STATUS t_ms=15601 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=15651 cmd=status lf_to_ack_us=4918
+STATUS t_ms=15653 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=15701 cmd=status lf_to_ack_us=4918
+STATUS t_ms=15703 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=15751 cmd=status lf_to_ack_us=4923
+STATUS t_ms=15753 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=15801 cmd=status lf_to_ack_us=4915
+STATUS t_ms=15803 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=15851 cmd=status lf_to_ack_us=4925
+STATUS t_ms=15852 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=15901 cmd=status lf_to_ack_us=4925
+STATUS t_ms=15903 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=15950 cmd=status lf_to_ack_us=4928
+STATUS t_ms=15951 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=16009 cmd=status lf_to_ack_us=5561
+STATUS t_ms=16010 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+BEAT t_ms=16057 n=16 seq=6 state=CLOSED rx_lost=12 drop=12 rf_fault=2 sd_fault=0 busy_pct=35 stack=644 heap=0
+ACK t_ms=16065 cmd=status lf_to_ack_us=3164
+ACK t_ms=16109 cmd=status lf_to_ack_us=5270
+STATUS t_ms=16110 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=16165 cmd=status lf_to_ack_us=11065
+STATUS t_ms=16166 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=16184 cmd=status lf_to_ack_us=4836
+STATUS t_ms=16185 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=16234 cmd=status lf_to_ack_us=4907
+STATUS t_ms=16235 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=16283 cmd=status lf_to_ack_us=4808
+STATUS t_ms=16285 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=16343 cmd=status lf_to_ack_us=6137
+STATUS t_ms=16344 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=16393 cmd=status lf_to_ack_us=6208
+STATUS t_ms=16394 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=16443 cmd=status lf_to_ack_us=5957
+STATUS t_ms=16444 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=16493 cmd=status lf_to_ack_us=6206
+STATUS t_ms=16494 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=16543 cmd=status lf_to_ack_us=5526
+STATUS t_ms=16544 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=16593 cmd=status lf_to_ack_us=5907
+STATUS t_ms=16594 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=16643 cmd=status lf_to_ack_us=6209
+STATUS t_ms=16644 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=16693 cmd=status lf_to_ack_us=5427
+STATUS t_ms=16694 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=16743 cmd=status lf_to_ack_us=6059
+STATUS t_ms=16744 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=16793 cmd=status lf_to_ack_us=6113
+STATUS t_ms=16794 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=16843 cmd=status lf_to_ack_us=6288
+STATUS t_ms=16844 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=16893 cmd=status lf_to_ack_us=5513
+STATUS t_ms=16894 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=16943 cmd=status lf_to_ack_us=5420
+STATUS t_ms=16944 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=16993 cmd=status lf_to_ack_us=5418
+STATUS t_ms=16994 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=17043 cmd=status lf_to_ack_us=6114
+STATUS t_ms=17044 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+BEAT t_ms=17057 n=17 seq=6 state=CLOSED rx_lost=12 drop=13 rf_fault=2 sd_fault=0 busy_pct=34 stack=644 heap=0
+ACK t_ms=17105 cmd=status lf_to_ack_us=9949
+STATUS t_ms=17106 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=17156 cmd=status lf_to_ack_us=9938
+STATUS t_ms=17158 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=17184 cmd=status lf_to_ack_us=4912
+STATUS t_ms=17185 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=17233 cmd=status lf_to_ack_us=4926
+STATUS t_ms=17235 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=17293 cmd=status lf_to_ack_us=5930
+STATUS t_ms=17294 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=17343 cmd=status lf_to_ack_us=6043
+STATUS t_ms=17344 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=17393 cmd=status lf_to_ack_us=5693
+STATUS t_ms=17394 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=17443 cmd=status lf_to_ack_us=6040
+STATUS t_ms=17444 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=17493 cmd=status lf_to_ack_us=5494
+STATUS t_ms=17494 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=17543 cmd=status lf_to_ack_us=6189
+STATUS t_ms=17544 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=17593 cmd=status lf_to_ack_us=6087
+STATUS t_ms=17594 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=17643 cmd=status lf_to_ack_us=6094
+STATUS t_ms=17644 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=17693 cmd=status lf_to_ack_us=5685
+STATUS t_ms=17694 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=17743 cmd=status lf_to_ack_us=5485
+STATUS t_ms=17744 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=17793 cmd=status lf_to_ack_us=6172
+STATUS t_ms=17794 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=17843 cmd=status lf_to_ack_us=6084
+STATUS t_ms=17844 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=17893 cmd=status lf_to_ack_us=5482
+STATUS t_ms=17894 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=17943 cmd=status lf_to_ack_us=5289
+STATUS t_ms=17944 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=17993 cmd=status lf_to_ack_us=5385
+STATUS t_ms=17994 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=18043 cmd=status lf_to_ack_us=6167
+STATUS t_ms=18044 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+BEAT t_ms=18057 n=18 seq=6 state=CLOSED rx_lost=12 drop=13 rf_fault=2 sd_fault=0 busy_pct=34 stack=644 heap=0
+ACK t_ms=18097 cmd=status lf_to_ack_us=10113
+STATUS t_ms=18099 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=18147 cmd=status lf_to_ack_us=9996
+STATUS t_ms=18149 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=18168 cmd=status lf_to_ack_us=5024
+STATUS t_ms=18169 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=18217 cmd=status lf_to_ack_us=4993
+STATUS t_ms=18219 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=18267 cmd=status lf_to_ack_us=4769
+STATUS t_ms=18269 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=18318 cmd=status lf_to_ack_us=5495
+STATUS t_ms=18319 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=18367 cmd=status lf_to_ack_us=4967
+STATUS t_ms=18369 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=18418 cmd=status lf_to_ack_us=5490
+STATUS t_ms=18419 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=18467 cmd=status lf_to_ack_us=5571
+STATUS t_ms=18469 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=18517 cmd=status lf_to_ack_us=4963
+STATUS t_ms=18519 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=18567 cmd=status lf_to_ack_us=4961
+STATUS t_ms=18569 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=18623 cmd=status lf_to_ack_us=10280
+STATUS t_ms=18624 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=18673 cmd=status lf_to_ack_us=10280
+STATUS t_ms=18674 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=18717 cmd=status lf_to_ack_us=5555
+STATUS t_ms=18719 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=18773 cmd=status lf_to_ack_us=10375
+STATUS t_ms=18774 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=18817 cmd=status lf_to_ack_us=5559
+STATUS t_ms=18819 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=18868 cmd=status lf_to_ack_us=5593
+STATUS t_ms=18869 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=18918 cmd=status lf_to_ack_us=5572
+STATUS t_ms=18919 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=18968 cmd=status lf_to_ack_us=5671
+STATUS t_ms=18969 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=19018 cmd=status lf_to_ack_us=5289
+STATUS t_ms=19019 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+BEAT t_ms=19057 n=19 seq=6 state=CLOSED rx_lost=12 drop=13 rf_fault=2 sd_fault=0 busy_pct=33 stack=644 heap=0
+ACK t_ms=19065 cmd=status lf_to_ack_us=3065
+ACK t_ms=19125 cmd=status lf_to_ack_us=4814
+STATUS t_ms=19127 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=19183 cmd=status lf_to_ack_us=12032
+STATUS t_ms=19184 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=19234 cmd=status lf_to_ack_us=4917
+STATUS t_ms=19235 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=19293 cmd=status lf_to_ack_us=5362
+STATUS t_ms=19294 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=19343 cmd=status lf_to_ack_us=5910
+STATUS t_ms=19344 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+ACK t_ms=19393 cmd=status lf_to_ack_us=5731
+STATUS t_ms=19394 seq=6 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=532 pause_ms=4500
+COMMIT t_ms=19425 accepted_ms=15098 seq=7 action=1 src=rfid store_us=4327261
+ACK t_ms=20178 cmd=status lf_to_ack_us=741296
+ACK t_ms=20213 cmd=status lf_to_ack_us=9859
+ACK t_ms=20256 cmd=status lf_to_ack_us=9911
+STATUS t_ms=20258 seq=11 event=2 state=PAUSED uid=31112233 job=3 active_ms=192 pause_ms=277
+ACK t_ms=20324 cmd=status lf_to_ack_us=19801
+STATUS t_ms=20325 seq=11 event=2 state=PAUSED uid=31112233 job=3 active_ms=192 pause_ms=344
+ACK t_ms=20359 cmd=status lf_to_ack_us=4927
+STATUS t_ms=20360 seq=11 event=2 state=PAUSED uid=31112233 job=3 active_ms=192 pause_ms=380
+ACK t_ms=20409 cmd=status lf_to_ack_us=5020
+STATUS t_ms=20410 seq=11 event=2 state=PAUSED uid=31112233 job=3 active_ms=192 pause_ms=430
+ACK t_ms=20451 cmd=status lf_to_ack_us=4931
+STATUS t_ms=20453 seq=11 event=2 state=PAUSED uid=31112233 job=3 active_ms=192 pause_ms=472
+ACK t_ms=20501 cmd=status lf_to_ack_us=4932
+STATUS t_ms=20503 seq=11 event=2 state=PAUSED uid=31112233 job=3 active_ms=192 pause_ms=522
+ACK t_ms=20551 cmd=status lf_to_ack_us=4923
+STATUS t_ms=20553 seq=11 event=2 state=PAUSED uid=31112233 job=3 active_ms=192 pause_ms=571
+ACK t_ms=20600 cmd=status lf_to_ack_us=4895
+STATUS t_ms=20601 seq=11 event=2 state=PAUSED uid=31112233 job=3 active_ms=192 pause_ms=621
+ACK t_ms=20659 cmd=status lf_to_ack_us=4915
+STATUS t_ms=20660 seq=11 event=2 state=PAUSED uid=31112233 job=3 active_ms=192 pause_ms=680
+ACK t_ms=20709 cmd=status lf_to_ack_us=4922
+STATUS t_ms=20710 seq=11 event=2 state=PAUSED uid=31112233 job=3 active_ms=192 pause_ms=730
+COMMIT t_ms=21009 accepted_ms=20823 seq=12 action=4 src=close_pin store_us=186049
+BEAT t_ms=21057 n=21 seq=12 state=CLOSED rx_lost=25 drop=29 rf_fault=2 sd_fault=0 busy_pct=36 stack=644 heap=0

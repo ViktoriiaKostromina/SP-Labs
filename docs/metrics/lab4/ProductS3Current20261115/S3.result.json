@@ -1,0 +1,113 @@
+{
+  "scenario": "S3",
+  "target_ms": 120000,
+  "elapsed_ms": 0,
+  "first_ms": 1055,
+  "last_ms": 1055,
+  "wall_s": 95.291764417,
+  "started_utc": "2026-11-15T11:50:17.925444+00:00",
+  "finished_utc": "2026-11-15T11:51:53.217468+00:00",
+  "valid_capture": false,
+  "errors": [
+    "No UART progress for 90 s",
+    "MCU duration below target",
+    "Missing timing/memory telemetry",
+    "Missing per-task/OS telemetry"
+  ],
+  "input": {
+    "mode": 3,
+    "trace": true,
+    "bench": false,
+    "quiet_uart": true,
+    "port": 48468,
+    "probes": {
+      "0": "nucleo:PA1",
+      "1": "nucleo:PA6",
+      "2": "nucleo:PA7",
+      "3": "nucleo:PA9",
+      "4": "nucleo:PA10",
+      "5": "nucleo:PA12",
+      "6": "fixture:PRESENT",
+      "7": "nucleo:PA11"
+    },
+    "sha256": {
+      "diagram.json": "88ae322bdac47315715e0b45626178ae690da0348eefcbcbb43802f82745f97e",
+      "shift-fixture.chip.wasm": "ab046b837abb86b66ebebf63fbe11d934e452a716210e443ed5bf4942b6f60d7",
+      "firmware.elf": "8fbd83f43f7150cd833f2cfb946798cec8a87a3d24a2b055579838c83a294eff",
+      "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "firmware.hex": "5bf3838d1bf5e488af94d71f8984b28ffbe4eabddad0efb3684daa189f8a42fc",
+      "firmware.bin": "766951ac592054897d6acb712c93162907f2c070f41178e1fee5ff64edf1bb19",
+      "shift-fixture.chip.json": "47610b01fe6a3ed832e69212e7b0107347e437988ad92da246d4fc18e9008db5",
+      "wokwi.toml": "a0d560e81032860f964c4f33c996334661561d3067c052160f428cc606ab22fe",
+      ".vscode/settings.json": "027efd17cbdfb9d310a03f4cbe8c68badfc27107204a6a0a22487837af882bc9"
+    },
+    "tick_trace": true
+  },
+  "boot": [
+    {
+      "product": "ShiftToken",
+      "lab": "4",
+      "build": "37899b940a93a700",
+      "t_ms": "55"
+    }
+  ],
+  "heartbeat_count": 1,
+  "heartbeat_gap_ms": {
+    "n": 0
+  },
+  "final_beat": {
+    "t_ms": 1055,
+    "n": 1,
+    "seq": 0,
+    "state": "READY",
+    "rx_lost": 0,
+    "drop": 0,
+    "rf_fault": 0,
+    "sd_fault": 0,
+    "busy_pct": 62,
+    "stack": 740,
+    "heap": 0
+  },
+  "records": 0,
+  "bad_tail": null,
+  "commits": [],
+  "stats": {},
+  "mem": null,
+  "os_tasks": {},
+  "os_state": null,
+  "tx_counts": {
+    "status": 31
+  },
+  "rx_ack_n": 3,
+  "faults": [],
+  "recovery": [
+    "RECOVER t_ms=195 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0"
+  ],
+  "ack_us": {
+    "n": 3,
+    "min": 296,
+    "avg": 479,
+    "max": 749,
+    "p99": 749
+  },
+  "store_us": {
+    "n": 0
+  },
+  "export_us": {
+    "n": 0
+  },
+  "cpu_busy_pct": {
+    "n": 1,
+    "min": 62,
+    "avg": 62,
+    "max": 62,
+    "p99": 62
+  },
+  "evidence_sha256": {
+    "uart.raw": "31244927b0ac1d199cb9f199b693c97a1beb042ffd9b22193b0db70b77ffe633",
+    "tx.jsonl": "f7f2737c861581b9e064b1068643a26c5712b4de35ab5681370baa818f3d797e",
+    "signals.vcd": "5045f244088c995372b21407fccbe6792b09f0c2d726d21bd9f6a22f4c9dadc5",
+    "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+    "journal.result.json": "9e2f6b0a21651ee8e3d81ab23d07809ae19207df33ed05daf282a7cc2b63173f"
+  }
+}

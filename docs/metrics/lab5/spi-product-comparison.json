@@ -1,0 +1,112 @@
+{
+  "SpiOwner": {
+    "sha256": "9736aec76c4ad1deb996fe39889bbfd1d8e91675ff24505fc34d0b311531236b",
+    "vcd_available": true,
+    "elapsed_ms": 3000,
+    "samples": [
+      {
+        "t_ms": 1059,
+        "n": 18,
+        "max_us": 58854,
+        "missed": 1,
+        "jitter_us": 8091,
+        "q_peak": 1
+      },
+      {
+        "t_ms": 2059,
+        "n": 38,
+        "max_us": 58854,
+        "missed": 1,
+        "jitter_us": 27085,
+        "q_peak": 2
+      },
+      {
+        "t_ms": 3059,
+        "n": 58,
+        "max_us": 58854,
+        "missed": 1,
+        "jitter_us": 27085,
+        "q_peak": 2
+      },
+      {
+        "t_ms": 4059,
+        "n": 78,
+        "max_us": 58854,
+        "missed": 1,
+        "jitter_us": 27085,
+        "q_peak": 2
+      }
+    ],
+    "records": 31,
+    "errors": [
+      "No UART progress for 90 s",
+      "MCU duration below target",
+      "Missing timing/memory telemetry",
+      "Missing per-task/OS telemetry"
+    ],
+    "input": "docs/metrics/lab5/SpiOwner/S3.result.json",
+    "matched": {
+      "t_ms": 4059,
+      "n": 78,
+      "max_us": 58854,
+      "missed": 1,
+      "jitter_us": 27085,
+      "q_peak": 2
+    }
+  },
+  "SpiMutex": {
+    "sha256": "5ee93957f7597a8d37b97addff76d9c660304b1cc663a6f25676e25865e9fb6f",
+    "vcd_available": true,
+    "elapsed_ms": 3000,
+    "samples": [
+      {
+        "t_ms": 1073,
+        "n": 19,
+        "max_us": 53636,
+        "missed": 1,
+        "jitter_us": 3173,
+        "q_peak": 12
+      },
+      {
+        "t_ms": 2073,
+        "n": 39,
+        "max_us": 53636,
+        "missed": 1,
+        "jitter_us": 3173,
+        "q_peak": 12
+      },
+      {
+        "t_ms": 3073,
+        "n": 59,
+        "max_us": 53636,
+        "missed": 1,
+        "jitter_us": 22326,
+        "q_peak": 12
+      },
+      {
+        "t_ms": 4073,
+        "n": 79,
+        "max_us": 53636,
+        "missed": 1,
+        "jitter_us": 22326,
+        "q_peak": 12
+      }
+    ],
+    "records": 1,
+    "errors": [
+      "Firmware FATAL reason=qf_port task=SpiLedger id=630",
+      "MCU duration below target",
+      "Missing timing/memory telemetry",
+      "Missing per-task/OS telemetry"
+    ],
+    "input": "docs/metrics/lab5/SpiMutex/S3.result.json",
+    "matched": {
+      "t_ms": 4073,
+      "n": 79,
+      "max_us": 53636,
+      "missed": 1,
+      "jitter_us": 22326,
+      "q_peak": 12
+    }
+  }
+}

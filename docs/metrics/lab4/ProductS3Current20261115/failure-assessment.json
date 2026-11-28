@@ -1,0 +1,16 @@
+{
+  "status": "failed",
+  "scope": "currentRTOS S3",
+  "build_id": "37899b940a93a700",
+  "last_UART_ms": 1193,
+  "last_TICK_rising_ns": 1210099975,
+  "TICK_falling_after_last": false,
+  "last_fixture_change_ns": 90100000000,
+  "interpretation": "MCU execution stopped within/after tick entry while fixture callbacks continued. No FATAL captured. Native host app remained alive for Stop/VCD. Exact firmware vs MCU-model cause unresolved. Not a CPU saturation or whole-simulator pause conclusion.",
+  "evidence": [
+    "S3.result.json",
+    "uart.raw",
+    "signals.vcd",
+    "os-analysis.json"
+  ]
+}

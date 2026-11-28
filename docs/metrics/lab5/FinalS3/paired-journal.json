@@ -1,0 +1,197 @@
+{
+  "method": "S3 inputs contain no UART state-changing commands. Pair closed gates to consecutive validated SD records only for closed gates (allow one terminal stored-but-unconfirmed row with an open gate), CRC tail intact, and every available UART action matches the same ordinal and the gate duration within 2.5 ms. For stimulus timing require a unique preceding source in 3400 ms (same criterion as Lab4).",
+  "vcd_sha": "2c8a3e264a3165f8340e4fac10078d9fd75ba68d62831c038d6057aa600112bf",
+  "journal_sha": "02aaa9ae8983964b5a8afb15205c8606cb62c43453a8ad2236cd4469b550db5c",
+  "prefix_rows": 12,
+  "unconfirmed_tail": true,
+  "crosscheck": [
+    {
+      "seq": 1,
+      "action_match": true,
+      "difference_us": 124.05
+    },
+    {
+      "seq": 2,
+      "action_match": true,
+      "difference_us": 118.9
+    },
+    {
+      "seq": 3,
+      "action_match": true,
+      "difference_us": 123.55
+    },
+    {
+      "seq": 4,
+      "action_match": true,
+      "difference_us": 131.0
+    },
+    {
+      "seq": 5,
+      "action_match": true,
+      "difference_us": 212.475
+    },
+    {
+      "seq": 6,
+      "action_match": true,
+      "difference_us": 124.8
+    },
+    {
+      "seq": 7,
+      "action_match": true,
+      "difference_us": 318.5
+    },
+    {
+      "seq": 12,
+      "action_match": true,
+      "difference_us": 119.625
+    }
+  ],
+  "ambiguous_seq": [
+    8
+  ],
+  "unmatched": {
+    "pause_pin": 3,
+    "close_pin": 2,
+    "rfid": 2
+  },
+  "events": [
+    {
+      "seq": 1,
+      "source": "rfid",
+      "edge_ns": 4500000000,
+      "reaction_ns": 5391539500,
+      "durable_ns": 5528894450,
+      "reaction_us": 891539.5,
+      "durable_us": 1028894.45,
+      "commit_vcd_us": 137354.95
+    },
+    {
+      "seq": 2,
+      "source": "pause_pin",
+      "edge_ns": 5431000000,
+      "reaction_ns": 5531002500,
+      "durable_ns": 5775507600,
+      "reaction_us": 100002.5,
+      "durable_us": 344507.6,
+      "commit_vcd_us": 244505.1
+    },
+    {
+      "seq": 3,
+      "source": "close_pin",
+      "edge_ns": 6800000000,
+      "reaction_ns": 6829503250,
+      "durable_ns": 6980912700,
+      "reaction_us": 29503.25,
+      "durable_us": 180912.7,
+      "commit_vcd_us": 151409.45
+    },
+    {
+      "seq": 4,
+      "source": "rfid",
+      "edge_ns": 8000000000,
+      "reaction_ns": 8101602025,
+      "durable_ns": 8630313025,
+      "reaction_us": 101602.025,
+      "durable_us": 630313.025,
+      "commit_vcd_us": 528711.0
+    },
+    {
+      "seq": 5,
+      "source": "pause_pin",
+      "edge_ns": 8188000000,
+      "reaction_ns": 8633062000,
+      "durable_ns": 13130276525,
+      "reaction_us": 445062.0,
+      "durable_us": 4942276.525,
+      "commit_vcd_us": 4497214.525
+    },
+    {
+      "seq": 6,
+      "source": "close_pin",
+      "edge_ns": 10300000000,
+      "reaction_ns": 13133281500,
+      "durable_ns": 13364857700,
+      "reaction_us": 2833281.5,
+      "durable_us": 3064857.7,
+      "commit_vcd_us": 231576.2
+    },
+    {
+      "seq": 7,
+      "source": "rfid",
+      "edge_ns": 15000000000,
+      "reaction_ns": 15103485000,
+      "durable_ns": 19430427500,
+      "reaction_us": 103485.0,
+      "durable_us": 4430427.5,
+      "commit_vcd_us": 4326942.5
+    },
+    {
+      "seq": 9,
+      "source": "close_pin",
+      "edge_ns": 17300000000,
+      "reaction_ns": 19600342500,
+      "durable_ns": 19791084250,
+      "reaction_us": 2300342.5,
+      "durable_us": 2491084.25,
+      "commit_vcd_us": 190741.75
+    },
+    {
+      "seq": 10,
+      "source": "rfid",
+      "edge_ns": 18500000000,
+      "reaction_ns": 19792748775,
+      "durable_ns": 19984675275,
+      "reaction_us": 1292748.775,
+      "durable_us": 1484675.275,
+      "commit_vcd_us": 191926.5
+    },
+    {
+      "seq": 11,
+      "source": "pause_pin",
+      "edge_ns": 19516000000,
+      "reaction_ns": 19985286500,
+      "durable_ns": 20150357500,
+      "reaction_us": 469286.5,
+      "durable_us": 634357.5,
+      "commit_vcd_us": 165071.0
+    },
+    {
+      "seq": 12,
+      "source": "close_pin",
+      "edge_ns": 20800000000,
+      "reaction_ns": 20827694725,
+      "durable_ns": 21013624100,
+      "reaction_us": 27694.725,
+      "durable_us": 213624.1,
+      "commit_vcd_us": 185929.375
+    }
+  ],
+  "button_reaction_us": {
+    "n": 7,
+    "min": 27694.725,
+    "avg": 886453.2821428571,
+    "max": 2833281.5,
+    "p99": 2833281.5
+  },
+  "button_durable_us": {
+    "n": 7,
+    "min": 180912.7,
+    "avg": 1695945.767857143,
+    "max": 4942276.525,
+    "p99": 4942276.525
+  },
+  "rf_reaction_us": {
+    "n": 4,
+    "min": 101602.025,
+    "avg": 597343.825,
+    "max": 1292748.775,
+    "p99": 1292748.775
+  },
+  "rf_durable_us": {
+    "n": 4,
+    "min": 630313.025,
+    "avg": 1893577.5625,
+    "max": 4430427.5,
+    "p99": 4430427.5
+  }
+}

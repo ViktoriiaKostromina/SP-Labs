@@ -1,0 +1,78 @@
+{
+  "entries": [
+    {
+      "seq": 1,
+      "action": 1,
+      "uid": "31112233",
+      "job": 3,
+      "state": 1,
+      "active_ms": 0,
+      "pause_ms": 0
+    },
+    {
+      "seq": 2,
+      "action": 2,
+      "uid": "31112233",
+      "job": 3,
+      "state": 2,
+      "active_ms": 29935,
+      "pause_ms": 0
+    },
+    {
+      "seq": 3,
+      "action": 3,
+      "uid": "31112233",
+      "job": 3,
+      "state": 1,
+      "active_ms": 29935,
+      "pause_ms": 20000
+    },
+    {
+      "seq": 4,
+      "action": 4,
+      "uid": "31112233",
+      "job": 3,
+      "state": 3,
+      "active_ms": 39935,
+      "pause_ms": 20000
+    },
+    {
+      "seq": 5,
+      "action": 1,
+      "uid": "31112233",
+      "job": 3,
+      "state": 1,
+      "active_ms": 0,
+      "pause_ms": 0
+    },
+    {
+      "seq": 6,
+      "action": 2,
+      "uid": "31112233",
+      "job": 3,
+      "state": 2,
+      "active_ms": 29938,
+      "pause_ms": 0
+    },
+    {
+      "seq": 7,
+      "action": 3,
+      "uid": "31112233",
+      "job": 3,
+      "state": 1,
+      "active_ms": 29938,
+      "pause_ms": 20000
+    },
+    {
+      "seq": 8,
+      "action": 4,
+      "uid": "31112233",
+      "job": 3,
+      "state": 3,
+      "active_ms": 39938,
+      "pause_ms": 20000
+    }
+  ],
+  "bad_tail": null,
+  "image_sha256": "b428c730f3a5c46c1941e5fbf7b64bb257e334cce4d5b07396a127d2d3d8e455"
+}

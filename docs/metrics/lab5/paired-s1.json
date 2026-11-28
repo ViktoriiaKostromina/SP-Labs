@@ -1,0 +1,86 @@
+{
+  "MatchLab3Idle": {
+    "label": "Суперцикл",
+    "vcd_sha256": "9fc9452cab4e10462f14bcbfe8dbf1806270968165f7ac4ff173f0983a700006",
+    "input": {
+      "diagram.json": "13b84ca0e0564b9a191ab494cc185f262f7757f7aeff46006e3dc1600ef4b3f1",
+      "shift-fixture.chip.wasm": "ab046b837abb86b66ebebf63fbe11d934e452a716210e443ed5bf4942b6f60d7",
+      "firmware.elf": "4b24d72e112c3baa9b56cf588f3734144db9a257372dac9384150aead97b67bb",
+      "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "firmware.hex": "dbf61f47178dc1f684d472c70336b27e9e2e741aa2651abb0834fa9b3c55668b",
+      "firmware.bin": "da3a9361017905e9749634588eaffe6dce5df535a135b71ee718a84226703b95",
+      "shift-fixture.chip.json": "47610b01fe6a3ed832e69212e7b0107347e437988ad92da246d4fc18e9008db5",
+      "wokwi.toml": "5d2b22b8f01da1f018154c06347ecf25bb28eac15ea49a0e19f8b100a288eef9",
+      ".vscode/settings.json": "027efd17cbdfb9d310a03f4cbe8c68badfc27107204a6a0a22487837af882bc9"
+    },
+    "window_ns": [
+      1100000000,
+      61100000000
+    ],
+    "period_ms": {
+      "n": 5939,
+      "min": 1.71525,
+      "avg": 10.1008166778919,
+      "max": 28.0989,
+      "p99": 23.14865
+    },
+    "median_ms": 9.96775,
+    "raw": "docs/captures/lab5/MatchLab3Idle/signals.vcd.gz"
+  },
+  "MatchLab4Idle": {
+    "label": "FreeRTOS B",
+    "vcd_sha256": "68a228f542e052dc94a05d1eaebde095e082edd9323568ce9e623aa84b102ea6",
+    "input": {
+      "diagram.json": "13b84ca0e0564b9a191ab494cc185f262f7757f7aeff46006e3dc1600ef4b3f1",
+      "shift-fixture.chip.wasm": "ab046b837abb86b66ebebf63fbe11d934e452a716210e443ed5bf4942b6f60d7",
+      "firmware.elf": "8fbd83f43f7150cd833f2cfb946798cec8a87a3d24a2b055579838c83a294eff",
+      "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "firmware.hex": "5bf3838d1bf5e488af94d71f8984b28ffbe4eabddad0efb3684daa189f8a42fc",
+      "firmware.bin": "766951ac592054897d6acb712c93162907f2c070f41178e1fee5ff64edf1bb19",
+      "shift-fixture.chip.json": "47610b01fe6a3ed832e69212e7b0107347e437988ad92da246d4fc18e9008db5",
+      "wokwi.toml": "5d2b22b8f01da1f018154c06347ecf25bb28eac15ea49a0e19f8b100a288eef9",
+      ".vscode/settings.json": "027efd17cbdfb9d310a03f4cbe8c68badfc27107204a6a0a22487837af882bc9"
+    },
+    "window_ns": [
+      1100000000,
+      61100000000
+    ],
+    "period_ms": {
+      "n": 5999,
+      "min": 9.9795,
+      "avg": 9.999791598599767,
+      "max": 10.0175,
+      "p99": 10.0175
+    },
+    "median_ms": 9.999775,
+    "raw": "docs/captures/lab5/MatchLab4Idle/signals.vcd.gz"
+  },
+  "FinalS1": {
+    "label": "QP/C",
+    "vcd_sha256": "79e6f61750341b4719236399780f36672f522bafd6738c73310e55c75b1c4d7c",
+    "input": {
+      "diagram.json": "13b84ca0e0564b9a191ab494cc185f262f7757f7aeff46006e3dc1600ef4b3f1",
+      "shift-fixture.chip.wasm": "ab046b837abb86b66ebebf63fbe11d934e452a716210e443ed5bf4942b6f60d7",
+      "firmware.elf": "7ab0d4753e5d7012bb83e0234b202b80caccb8f685f8983ad3423b02318f030a",
+      "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "firmware.hex": "81431e1859fc5fab94b346095af13c661e5a668c77d960825133bdb330618836",
+      "firmware.bin": "d32515ae663c7f64951ff36dd1114f9ca436ae0e6080c4dfb93fb952f43f216a",
+      "shift-fixture.chip.json": "47610b01fe6a3ed832e69212e7b0107347e437988ad92da246d4fc18e9008db5",
+      "wokwi.toml": "5d2b22b8f01da1f018154c06347ecf25bb28eac15ea49a0e19f8b100a288eef9",
+      ".vscode/settings.json": "027efd17cbdfb9d310a03f4cbe8c68badfc27107204a6a0a22487837af882bc9"
+    },
+    "window_ns": [
+      1100000000,
+      61100000000
+    ],
+    "period_ms": {
+      "n": 5999,
+      "min": 9.91965,
+      "avg": 9.999791594432406,
+      "max": 10.0801,
+      "p99": 10.0406
+    },
+    "median_ms": 9.99975,
+    "raw": "docs/captures/lab5/FinalS1/signals.vcd.gz"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ЛР3": {
+    "lines": 1024,
+    "files": {
+      "Core/Src/main.c": 10,
+      "App/session.c": 39,
+      "App/bringup.c": 147,
+      "App/journal.c": 61,
+      "App/product.c": 348,
+      "Inputs/token_inputs.c": 37,
+      "Devices/sd_sector.c": 99,
+      "Devices/rfid.c": 111,
+      "Board/board.c": 172
+    }
+  },
+  "ЛР4": {
+    "lines": 1341,
+    "files": {
+      "Core/Src/main.c": 17,
+      "App/session.c": 39,
+      "App/bringup.c": 147,
+      "App/journal.c": 61,
+      "App/product.c": 434,
+      "Inputs/token_inputs.c": 37,
+      "Devices/sd_sector.c": 99,
+      "Devices/rfid.c": 111,
+      "Board/board.c": 213,
+      "RTOS/runtime.c": 183
+    }
+  },
+  "ЛР5": {
+    "lines": 1354,
+    "files": {
+      "Core/Src/main.c": 7,
+      "App/session.c": 39,
+      "App/journal.c": 61,
+      "Inputs/token_inputs.c": 37,
+      "Devices/sd_sector.c": 99,
+      "Devices/rfid.c": 111,
+      "Board/board.c": 192,
+      "AO/panel.c": 39,
+      "AO/shift.c": 179,
+      "AO/platform.c": 125,
+      "AO/bus.c": 126,
+      "AO/console.c": 84,
+      "AO/media.c": 231,
+      "AO/measure.c": 24
+    }
+  }
+}

@@ -1,0 +1,10 @@
+digraph G {
+ graph [rankdir=TB, bgcolor=white, nodesep="0.45",ranksep=.55];
+ node [shape=box,style="rounded", fontname="Helvetica",fontsize=13,color="#303b46",margin=".12,.08"];
+ edge [fontname="Helvetica",fontsize=10,arrowsize=.65,color="#303b46"];
+ panel [label="Panel (4)\nGPIO, ADC"]; console [label="Console (1)\nUSART2 TX"];
+ session [label="Shift (3)\nСтан сесії та прийнятий час"]; bus [label="SpiLedger (2)\nSPI1: RFID і microSD"];
+ {rank=same; panel;console;}
+ panel -> session [label="ADC, KEY"]; console -> session [label="COMMAND, RECORD_SENT"]; session -> console [label="PRINT, DIAG"];
+ session -> bus [label="APPEND, READ"]; bus -> session [label="STORED, RECORD, RECOVER\nCARD, RF_STATE"];
+}

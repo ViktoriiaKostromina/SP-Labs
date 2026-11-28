@@ -1,0 +1,5 @@
+{"command": "pause", "last_beat_ms": 8057, "wall_s": 10.383274457999505}
+{"command": "resume", "last_beat_ms": 10057, "wall_s": 12.383372874988709}
+{"command": "close", "last_beat_ms": 11057, "wall_s": 13.367151290993206}
+{"command": "status", "last_beat_ms": 12057, "wall_s": 14.367097875016043}
+{"command": "\nstats", "last_beat_ms": 31057, "wall_s": 33.8824345410103}

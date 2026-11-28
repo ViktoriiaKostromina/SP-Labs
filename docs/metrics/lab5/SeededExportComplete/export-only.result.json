@@ -1,0 +1,358 @@
+{
+  "scenario": "export-only",
+  "target_ms": 20000,
+  "elapsed_ms": 53000,
+  "first_ms": 1057,
+  "after_recovery": true,
+  "recovered_at_ms": 34736,
+  "export_records": 32,
+  "last_ms": 54057,
+  "wall_s": 58.51249383299728,
+  "started_utc": "2026-11-26T22:09:28.335393+00:00",
+  "finished_utc": "2026-11-26T22:10:26.848292+00:00",
+  "valid_capture": true,
+  "errors": [],
+  "input": {
+    "mode": 1,
+    "trace": true,
+    "bench": false,
+    "quiet_uart": false,
+    "port": 48573,
+    "probes": {
+      "0": "nucleo:PA1",
+      "1": "nucleo:PA6",
+      "2": "nucleo:PA7",
+      "3": "nucleo:PA9",
+      "4": "nucleo:PA10",
+      "5": "nucleo:PA2",
+      "6": "fixture:PRESENT",
+      "7": "nucleo:PA11"
+    },
+    "sha256": {
+      "diagram.json": "13b84ca0e0564b9a191ab494cc185f262f7757f7aeff46006e3dc1600ef4b3f1",
+      "shift-fixture.chip.wasm": "ab046b837abb86b66ebebf63fbe11d934e452a716210e443ed5bf4942b6f60d7",
+      "firmware.elf": "7ab0d4753e5d7012bb83e0234b202b80caccb8f685f8983ad3423b02318f030a",
+      "journal.img": "c965e60013a1518090bbb873b80970feff9689286e809344e17f8ad5c221d78c",
+      "firmware.hex": "81431e1859fc5fab94b346095af13c661e5a668c77d960825133bdb330618836",
+      "firmware.bin": "d32515ae663c7f64951ff36dd1114f9ca436ae0e6080c4dfb93fb952f43f216a",
+      "shift-fixture.chip.json": "47610b01fe6a3ed832e69212e7b0107347e437988ad92da246d4fc18e9008db5",
+      "wokwi.toml": "5d2b22b8f01da1f018154c06347ecf25bb28eac15ea49a0e19f8b100a288eef9",
+      ".vscode/settings.json": "027efd17cbdfb9d310a03f4cbe8c68badfc27107204a6a0a22487837af882bc9"
+    },
+    "tick_trace": false,
+    "seed_path": "docs/metrics/lab3/S3/journal.img.gz"
+  },
+  "boot": [
+    {
+      "product": "ShiftToken",
+      "lab": "5",
+      "build": "shift-ao-1",
+      "t_ms": "56"
+    }
+  ],
+  "heartbeat_count": 54,
+  "heartbeat_gap_ms": {
+    "n": 53,
+    "min": 1000,
+    "avg": 1000,
+    "max": 1000,
+    "p99": 1000
+  },
+  "final_beat": {
+    "t_ms": 54057,
+    "n": 54,
+    "seq": 78,
+    "state": "CLOSED",
+    "rx_lost": 0,
+    "drop": 0,
+    "rf_fault": 17,
+    "sd_fault": 0,
+    "busy_pct": 24,
+    "stack": 628,
+    "heap": 0
+  },
+  "records": 78,
+  "bad_tail": null,
+  "commits": [],
+  "stats": {
+    "button": {
+      "name": "button",
+      "n": "10814",
+      "min_us": "30",
+      "avg_us": "34",
+      "max_us": "43",
+      "missed": "0",
+      "jmin_us": "-838",
+      "jmax_us": "901"
+    },
+    "adc": {
+      "name": "adc",
+      "n": "5410",
+      "min_us": "161",
+      "avg_us": "190",
+      "max_us": "299",
+      "missed": "0",
+      "jmin_us": "-549",
+      "jmax_us": "556"
+    },
+    "rfid": {
+      "name": "rfid",
+      "n": "111",
+      "min_us": "14155",
+      "avg_us": "24713",
+      "max_us": "100780",
+      "missed": "940",
+      "jmin_us": "-35630",
+      "jmax_us": "1850005"
+    },
+    "uart": {
+      "name": "uart",
+      "n": "2",
+      "min_us": "283",
+      "avg_us": "283",
+      "max_us": "284",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    },
+    "media": {
+      "name": "media",
+      "n": "0",
+      "min_us": "0",
+      "avg_us": "0",
+      "max_us": "0",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    },
+    "export": {
+      "name": "export",
+      "n": "32",
+      "min_us": "49103",
+      "avg_us": "49609",
+      "max_us": "49767",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    },
+    "beat": {
+      "name": "beat",
+      "n": "54",
+      "min_us": "1468",
+      "avg_us": "1527",
+      "max_us": "1579",
+      "missed": "0",
+      "jmin_us": "-24",
+      "jmax_us": "24"
+    },
+    "loop": {
+      "name": "loop",
+      "n": "11935",
+      "min_us": "38",
+      "avg_us": "372",
+      "max_us": "2749",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    }
+  },
+  "mem": {
+    "t_ms": "54519",
+    "stack_peak": "628",
+    "heap": "0",
+    "busy_pct": "24",
+    "rx_lost": "0",
+    "dropped": "0"
+  },
+  "qstats": [
+    {
+      "bus": "6",
+      "uart": "3",
+      "shift": "1",
+      "panel": "1",
+      "pool_min": "11,4,3",
+      "sample_hz": "1000",
+      "tx_drop": "0"
+    }
+  ],
+  "os_tasks": {
+    "Console": {
+      "name": "Console",
+      "priority": "1",
+      "runtime_hi": "0",
+      "runtime_lo": "95602",
+      "free_min_words": "135"
+    },
+    "IDLE": {
+      "name": "IDLE",
+      "priority": "0",
+      "runtime_hi": "0",
+      "runtime_lo": "41042412",
+      "free_min_words": "109"
+    },
+    "SpiLedger": {
+      "name": "SpiLedger",
+      "priority": "2",
+      "runtime_hi": "0",
+      "runtime_lo": "6785216",
+      "free_min_words": "119"
+    },
+    "Panel": {
+      "name": "Panel",
+      "priority": "4",
+      "runtime_hi": "0",
+      "runtime_lo": "4588289",
+      "free_min_words": "86"
+    },
+    "Shift": {
+      "name": "Shift",
+      "priority": "3",
+      "runtime_hi": "0",
+      "runtime_lo": "1586961",
+      "free_min_words": "143"
+    }
+  },
+  "os_state": {
+    "tick_hz": "1000",
+    "ticks": "54409",
+    "tick_us_hi": "0",
+    "tick_us_lo": "4852661",
+    "tick_max_us": "270",
+    "switches": "28907",
+    "heap_total": "0",
+    "free": "0",
+    "min_free": "0",
+    "q_lost": "0",
+    "q_high": "6",
+    "bus_wait_max": "0",
+    "tx_errors": "0",
+    "clk_back": "7",
+    "clk_max": "771"
+  },
+  "tx_counts": {
+    "export": 1,
+    "\nstats": 1
+  },
+  "rx_ack_n": 2,
+  "faults": [
+    {
+      "t_ms": "3407",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "5059",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "7707",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "9557",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "11407",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "13207",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "15107",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "17007",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "18857",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "21007",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "22557",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "24107",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "25657",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "27207",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "28757",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "30657",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "32007",
+      "device": "rfid",
+      "code": "3"
+    }
+  ],
+  "recovery": [
+    "RECOVER t_ms=34736 seq=78 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=2273 pause_ms=0"
+  ],
+  "ack_us": {
+    "n": 2,
+    "min": 1060,
+    "avg": 1136,
+    "max": 1212,
+    "p99": 1212
+  },
+  "store_us": {
+    "n": 0
+  },
+  "export_us": {
+    "n": 1,
+    "min": 18064377,
+    "avg": 18064377,
+    "max": 18064377,
+    "p99": 18064377
+  },
+  "cpu_busy_pct": {
+    "n": 54,
+    "min": 21,
+    "avg": 26,
+    "max": 83,
+    "p99": 83
+  },
+  "evidence_sha256": {
+    "uart.raw": "091a235e275381ee115b34b623d69a8fa7f44f0b019cc65fb1f6c3d7e1ea30f9",
+    "tx.jsonl": "dcb08ab7c9551ef3c2dae2fa919721b628fec4c7c7f99f1ba178ccc8009809d8",
+    "signals.vcd": "c6e551f6a80cbd21e719823fb3e9acb3e435b7775d4589fcdecf8c3543bbc664",
+    "journal.img": "c965e60013a1518090bbb873b80970feff9689286e809344e17f8ad5c221d78c",
+    "journal.result.json": "e2ec87ef3edde8eeca901f3b4fffc7973181fbaf9d431e5ea4ac47bfe11ae4bc"
+  }
+}

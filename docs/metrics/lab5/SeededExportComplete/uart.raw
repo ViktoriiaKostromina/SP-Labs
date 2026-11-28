@@ -1,0 +1,142 @@
+BOOT product=ShiftToken lab=5 build=shift-ao-1 t_ms=56
+DEVICE t_ms=65 name=rfid ready=1
+BEAT t_ms=1057 n=1 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=83 stack=484 heap=0
+BEAT t_ms=2057 n=2 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=49 stack=508 heap=0
+BEAT t_ms=3057 n=3 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=40 stack=508 heap=0
+FAULT t_ms=3407 device=rfid code=3
+BEAT t_ms=4057 n=4 seq=0 state=READY rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=34 stack=508 heap=0
+DEVICE t_ms=4957 name=rfid ready=1
+BEAT t_ms=5057 n=5 seq=0 state=READY rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=30 stack=508 heap=0
+FAULT t_ms=5059 device=rfid code=3
+BEAT t_ms=6057 n=6 seq=0 state=READY rx_lost=0 drop=0 rf_fault=2 sd_fault=0 busy_pct=28 stack=508 heap=0
+DEVICE t_ms=6414 name=rfid ready=1
+BEAT t_ms=7057 n=7 seq=0 state=READY rx_lost=0 drop=0 rf_fault=2 sd_fault=0 busy_pct=32 stack=524 heap=0
+FAULT t_ms=7707 device=rfid code=3
+BEAT t_ms=8057 n=8 seq=0 state=READY rx_lost=0 drop=0 rf_fault=3 sd_fault=0 busy_pct=30 stack=524 heap=0
+BEAT t_ms=9057 n=9 seq=0 state=READY rx_lost=0 drop=0 rf_fault=3 sd_fault=0 busy_pct=29 stack=524 heap=0
+DEVICE t_ms=9458 name=rfid ready=1
+FAULT t_ms=9557 device=rfid code=3
+BEAT t_ms=10057 n=10 seq=0 state=READY rx_lost=0 drop=0 rf_fault=4 sd_fault=0 busy_pct=28 stack=524 heap=0
+BEAT t_ms=11057 n=11 seq=0 state=READY rx_lost=0 drop=0 rf_fault=4 sd_fault=0 busy_pct=27 stack=524 heap=0
+DEVICE t_ms=11308 name=rfid ready=1
+FAULT t_ms=11407 device=rfid code=3
+BEAT t_ms=12057 n=12 seq=0 state=READY rx_lost=0 drop=0 rf_fault=5 sd_fault=0 busy_pct=26 stack=524 heap=0
+BEAT t_ms=13057 n=13 seq=0 state=READY rx_lost=0 drop=0 rf_fault=5 sd_fault=0 busy_pct=25 stack=524 heap=0
+DEVICE t_ms=13157 name=rfid ready=1
+FAULT t_ms=13207 device=rfid code=3
+BEAT t_ms=14057 n=14 seq=0 state=READY rx_lost=0 drop=0 rf_fault=6 sd_fault=0 busy_pct=25 stack=524 heap=0
+DEVICE t_ms=15008 name=rfid ready=1
+BEAT t_ms=15057 n=15 seq=0 state=READY rx_lost=0 drop=0 rf_fault=6 sd_fault=0 busy_pct=24 stack=524 heap=0
+FAULT t_ms=15107 device=rfid code=3
+BEAT t_ms=16057 n=16 seq=0 state=READY rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=24 stack=524 heap=0
+DEVICE t_ms=16908 name=rfid ready=1
+FAULT t_ms=17007 device=rfid code=3
+BEAT t_ms=17057 n=17 seq=0 state=READY rx_lost=0 drop=0 rf_fault=8 sd_fault=0 busy_pct=23 stack=524 heap=0
+BEAT t_ms=18057 n=18 seq=0 state=READY rx_lost=0 drop=0 rf_fault=8 sd_fault=0 busy_pct=23 stack=524 heap=0
+DEVICE t_ms=18758 name=rfid ready=1
+FAULT t_ms=18857 device=rfid code=3
+BEAT t_ms=19057 n=19 seq=0 state=READY rx_lost=0 drop=0 rf_fault=9 sd_fault=0 busy_pct=22 stack=524 heap=0
+BEAT t_ms=20057 n=20 seq=0 state=READY rx_lost=0 drop=0 rf_fault=9 sd_fault=0 busy_pct=22 stack=524 heap=0
+DEVICE t_ms=20515 name=rfid ready=1
+FAULT t_ms=21007 device=rfid code=3
+BEAT t_ms=21057 n=21 seq=0 state=READY rx_lost=0 drop=0 rf_fault=10 sd_fault=0 busy_pct=22 stack=524 heap=0
+BEAT t_ms=22057 n=22 seq=0 state=READY rx_lost=0 drop=0 rf_fault=10 sd_fault=0 busy_pct=22 stack=524 heap=0
+DEVICE t_ms=22458 name=rfid ready=1
+FAULT t_ms=22557 device=rfid code=3
+BEAT t_ms=23057 n=23 seq=0 state=READY rx_lost=0 drop=0 rf_fault=11 sd_fault=0 busy_pct=22 stack=524 heap=0
+BEAT t_ms=24057 n=24 seq=0 state=READY rx_lost=0 drop=0 rf_fault=11 sd_fault=0 busy_pct=22 stack=524 heap=0
+DEVICE t_ms=24059 name=rfid ready=1
+FAULT t_ms=24107 device=rfid code=3
+BEAT t_ms=25057 n=25 seq=0 state=READY rx_lost=0 drop=0 rf_fault=12 sd_fault=0 busy_pct=21 stack=524 heap=0
+DEVICE t_ms=25607 name=rfid ready=1
+FAULT t_ms=25657 device=rfid code=3
+BEAT t_ms=26057 n=26 seq=0 state=READY rx_lost=0 drop=0 rf_fault=13 sd_fault=0 busy_pct=21 stack=524 heap=0
+BEAT t_ms=27057 n=27 seq=0 state=READY rx_lost=0 drop=0 rf_fault=13 sd_fault=0 busy_pct=21 stack=524 heap=0
+DEVICE t_ms=27108 name=rfid ready=1
+FAULT t_ms=27207 device=rfid code=3
+BEAT t_ms=28057 n=28 seq=0 state=READY rx_lost=0 drop=0 rf_fault=14 sd_fault=0 busy_pct=21 stack=524 heap=0
+DEVICE t_ms=28707 name=rfid ready=1
+FAULT t_ms=28757 device=rfid code=3
+BEAT t_ms=29057 n=29 seq=0 state=READY rx_lost=0 drop=0 rf_fault=15 sd_fault=0 busy_pct=21 stack=524 heap=0
+BEAT t_ms=30057 n=30 seq=0 state=READY rx_lost=0 drop=0 rf_fault=15 sd_fault=0 busy_pct=21 stack=524 heap=0
+DEVICE t_ms=30163 name=rfid ready=1
+FAULT t_ms=30657 device=rfid code=3
+BEAT t_ms=31057 n=31 seq=0 state=READY rx_lost=0 drop=0 rf_fault=16 sd_fault=0 busy_pct=21 stack=524 heap=0
+DEVICE t_ms=31913 name=rfid ready=1
+FAULT t_ms=32007 device=rfid code=3
+BEAT t_ms=32057 n=32 seq=0 state=READY rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=21 stack=524 heap=0
+BEAT t_ms=33057 n=33 seq=0 state=READY rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=21 stack=524 heap=0
+DEVICE t_ms=33213 name=rfid ready=1
+BEAT t_ms=34057 n=34 seq=0 state=READY rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=23 stack=524 heap=0
+RECOVER t_ms=34736 seq=78 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=2273 pause_ms=0
+BEAT t_ms=35057 n=35 seq=78 state=CLOSED rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=24 stack=524 heap=0
+ACK t_ms=35522 cmd=export lf_to_ack_us=1212
+RECORD t_ms=35876 seq=47 event=4 state=CLOSED uid=31112233 job=3 active_ms=2240 pause_ms=0
+BEAT t_ms=36057 n=36 seq=78 state=CLOSED rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=24 stack=524 heap=0
+RECORD t_ms=36425 seq=48 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=0 pause_ms=0
+RECORD t_ms=37026 seq=49 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=2451 pause_ms=0
+BEAT t_ms=37057 n=37 seq=78 state=CLOSED rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=24 stack=524 heap=0
+RECORD t_ms=37575 seq=50 event=1 state=ACTIVE uid=31112233 job=3 active_ms=0 pause_ms=0
+BEAT t_ms=38057 n=38 seq=78 state=CLOSED rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=24 stack=532 heap=0
+RECORD t_ms=38131 seq=51 event=4 state=CLOSED uid=31112233 job=3 active_ms=2272 pause_ms=0
+RECORD t_ms=38726 seq=52 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=0 pause_ms=0
+BEAT t_ms=39057 n=39 seq=78 state=CLOSED rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=24 stack=532 heap=0
+RECORD t_ms=39276 seq=53 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=2409 pause_ms=0
+RECORD t_ms=39875 seq=54 event=1 state=ACTIVE uid=31112233 job=3 active_ms=0 pause_ms=0
+BEAT t_ms=40057 n=40 seq=78 state=CLOSED rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=24 stack=532 heap=0
+RECORD t_ms=40426 seq=55 event=2 state=PAUSED uid=31112233 job=3 active_ms=217 pause_ms=0
+RECORD t_ms=41026 seq=56 event=4 state=CLOSED uid=31112233 job=3 active_ms=217 pause_ms=2077
+BEAT t_ms=41057 n=41 seq=78 state=CLOSED rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=24 stack=628 heap=0
+RECORD t_ms=41575 seq=57 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=0 pause_ms=0
+BEAT t_ms=42057 n=42 seq=78 state=CLOSED rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=24 stack=628 heap=0
+RECORD t_ms=42131 seq=58 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=2379 pause_ms=0
+RECORD t_ms=42726 seq=59 event=1 state=ACTIVE uid=31112233 job=3 active_ms=0 pause_ms=0
+BEAT t_ms=43057 n=43 seq=78 state=CLOSED rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=24 stack=628 heap=0
+RECORD t_ms=43276 seq=60 event=2 state=PAUSED uid=31112233 job=3 active_ms=217 pause_ms=0
+RECORD t_ms=43876 seq=61 event=4 state=CLOSED uid=31112233 job=3 active_ms=217 pause_ms=2190
+BEAT t_ms=44057 n=44 seq=78 state=CLOSED rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=24 stack=628 heap=0
+RECORD t_ms=44425 seq=62 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=0 pause_ms=0
+RECORD t_ms=45026 seq=63 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=2314 pause_ms=0
+BEAT t_ms=45057 n=45 seq=78 state=CLOSED rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=24 stack=628 heap=0
+RECORD t_ms=45575 seq=64 event=1 state=ACTIVE uid=31112233 job=3 active_ms=0 pause_ms=0
+BEAT t_ms=46057 n=46 seq=78 state=CLOSED rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=24 stack=628 heap=0
+RECORD t_ms=46131 seq=65 event=2 state=PAUSED uid=31112233 job=3 active_ms=217 pause_ms=0
+RECORD t_ms=46726 seq=66 event=4 state=CLOSED uid=31112233 job=3 active_ms=217 pause_ms=2198
+BEAT t_ms=47057 n=47 seq=78 state=CLOSED rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=24 stack=628 heap=0
+RECORD t_ms=47275 seq=67 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=0 pause_ms=0
+RECORD t_ms=47876 seq=68 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=2272 pause_ms=0
+BEAT t_ms=48057 n=48 seq=78 state=CLOSED rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=24 stack=628 heap=0
+RECORD t_ms=48426 seq=69 event=1 state=ACTIVE uid=31112233 job=3 active_ms=0 pause_ms=0
+RECORD t_ms=49025 seq=70 event=2 state=PAUSED uid=31112233 job=3 active_ms=217 pause_ms=0
+BEAT t_ms=49057 n=49 seq=78 state=CLOSED rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=24 stack=628 heap=0
+RECORD t_ms=49576 seq=71 event=4 state=CLOSED uid=31112233 job=3 active_ms=217 pause_ms=2142
+BEAT t_ms=50057 n=50 seq=78 state=CLOSED rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=24 stack=628 heap=0
+RECORD t_ms=50131 seq=72 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=0 pause_ms=0
+RECORD t_ms=50726 seq=73 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=2223 pause_ms=0
+BEAT t_ms=51057 n=51 seq=78 state=CLOSED rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=24 stack=628 heap=0
+RECORD t_ms=51276 seq=74 event=1 state=ACTIVE uid=31112233 job=3 active_ms=0 pause_ms=0
+RECORD t_ms=51875 seq=75 event=2 state=PAUSED uid=31112233 job=3 active_ms=218 pause_ms=0
+BEAT t_ms=52057 n=52 seq=78 state=CLOSED rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=24 stack=628 heap=0
+RECORD t_ms=52426 seq=76 event=4 state=CLOSED uid=31112233 job=3 active_ms=218 pause_ms=2208
+RECORD t_ms=53026 seq=77 event=1 state=ACTIVE uid=0419A7C34285D8 job=3 active_ms=0 pause_ms=0
+BEAT t_ms=53057 n=53 seq=78 state=CLOSED rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=24 stack=628 heap=0
+RECORD t_ms=53576 seq=78 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=2273 pause_ms=0
+EXPORT t_ms=53587 result=OK elapsed_us=18064377
+BEAT t_ms=54057 n=54 seq=78 state=CLOSED rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=24 stack=628 heap=0
+ACK t_ms=54097 cmd=stats lf_to_ack_us=1060
+STAT name=button n=10814 min_us=30 avg_us=34 max_us=43 missed=0 jmin_us=-838 jmax_us=901
+STAT name=adc n=5410 min_us=161 avg_us=190 max_us=299 missed=0 jmin_us=-549 jmax_us=556
+STAT name=rfid n=111 min_us=14155 avg_us=24713 max_us=100780 missed=940 jmin_us=-35630 jmax_us=1850005
+STAT name=uart n=2 min_us=283 avg_us=283 max_us=284 missed=0 jmin_us=0 jmax_us=0
+STAT name=media n=0 min_us=0 avg_us=0 max_us=0 missed=0 jmin_us=0 jmax_us=0
+STAT name=export n=32 min_us=49103 avg_us=49609 max_us=49767 missed=0 jmin_us=0 jmax_us=0
+STAT name=beat n=54 min_us=1468 avg_us=1527 max_us=1579 missed=0 jmin_us=-24 jmax_us=24
+STAT name=loop n=11935 min_us=38 avg_us=372 max_us=2749 missed=0 jmin_us=0 jmax_us=0
+TASK name=Console priority=1 runtime_hi=0 runtime_lo=95602 free_min_words=135
+TASK name=IDLE priority=0 runtime_hi=0 runtime_lo=41042412 free_min_words=109
+TASK name=SpiLedger priority=2 runtime_hi=0 runtime_lo=6785216 free_min_words=119
+TASK name=Panel priority=4 runtime_hi=0 runtime_lo=4588289 free_min_words=86
+TASK name=Shift priority=3 runtime_hi=0 runtime_lo=1586961 free_min_words=143
+OS tick_hz=1000 ticks=54409 tick_us_hi=0 tick_us_lo=4852661 tick_max_us=270 switches=28907 heap_total=0 free=0 min_free=0 q_lost=0 q_high=6 bus_wait_max=0 tx_errors=0 clk_back=7 clk_max=771
+QSTAT bus=6 uart=3 shift=1 panel=1 pool_min=11,4,3 sample_hz=1000 tx_drop=0
+MEM t_ms=54519 stack_peak=628 heap=0 busy_pct=24 rx_lost=0 dropped=0

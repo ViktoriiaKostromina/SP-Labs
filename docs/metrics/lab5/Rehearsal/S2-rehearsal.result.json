@@ -1,0 +1,374 @@
+{
+  "scenario": "S2-rehearsal",
+  "target_ms": 240000,
+  "elapsed_ms": 241000,
+  "first_ms": 1057,
+  "after_recovery": false,
+  "recovered_at_ms": 141,
+  "export_records": 0,
+  "last_ms": 242057,
+  "wall_s": 248.42783804200008,
+  "started_utc": "2026-11-26T21:37:25.570741+00:00",
+  "finished_utc": "2026-11-26T21:41:33.999359+00:00",
+  "valid_capture": false,
+  "errors": [
+    "Nonzero fault/overflow counters in S2"
+  ],
+  "input": {
+    "mode": 2,
+    "trace": true,
+    "bench": false,
+    "quiet_uart": false,
+    "port": 48573,
+    "probes": {
+      "0": "nucleo:PA1",
+      "1": "nucleo:PA6",
+      "2": "nucleo:PA7",
+      "3": "nucleo:PA9",
+      "4": "nucleo:PA10",
+      "5": "nucleo:PA5",
+      "6": "fixture:PRESENT",
+      "7": "nucleo:PA11"
+    },
+    "sha256": {
+      "diagram.json": "53d20e0daa2247a3267d94ffd025b2c61f29eacc3f1ef87b645808904484e854",
+      "shift-fixture.chip.wasm": "ab046b837abb86b66ebebf63fbe11d934e452a716210e443ed5bf4942b6f60d7",
+      "firmware.elf": "7ab0d4753e5d7012bb83e0234b202b80caccb8f685f8983ad3423b02318f030a",
+      "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "firmware.hex": "81431e1859fc5fab94b346095af13c661e5a668c77d960825133bdb330618836",
+      "firmware.bin": "d32515ae663c7f64951ff36dd1114f9ca436ae0e6080c4dfb93fb952f43f216a",
+      "shift-fixture.chip.json": "47610b01fe6a3ed832e69212e7b0107347e437988ad92da246d4fc18e9008db5",
+      "wokwi.toml": "5d2b22b8f01da1f018154c06347ecf25bb28eac15ea49a0e19f8b100a288eef9",
+      ".vscode/settings.json": "027efd17cbdfb9d310a03f4cbe8c68badfc27107204a6a0a22487837af882bc9"
+    },
+    "tick_trace": false
+  },
+  "boot": [
+    {
+      "product": "ShiftToken",
+      "lab": "5",
+      "build": "shift-ao-1",
+      "t_ms": "56"
+    }
+  ],
+  "heartbeat_count": 242,
+  "heartbeat_gap_ms": {
+    "n": 241,
+    "min": 1000,
+    "avg": 1000,
+    "max": 1000,
+    "p99": 1000
+  },
+  "final_beat": {
+    "t_ms": 242057,
+    "n": 242,
+    "seq": 8,
+    "state": "CLOSED",
+    "rx_lost": 0,
+    "drop": 0,
+    "rf_fault": 7,
+    "sd_fault": 0,
+    "busy_pct": 22,
+    "stack": 628,
+    "heap": 0
+  },
+  "records": 8,
+  "bad_tail": null,
+  "commits": [
+    {
+      "t_ms": "5225",
+      "accepted_ms": "5088",
+      "seq": "1",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "136864"
+    },
+    {
+      "t_ms": "35176",
+      "accepted_ms": "35023",
+      "seq": "2",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "153809"
+    },
+    {
+      "t_ms": "55176",
+      "accepted_ms": "55023",
+      "seq": "3",
+      "action": "3",
+      "src": "pause_pin",
+      "store_us": "153618"
+    },
+    {
+      "t_ms": "65210",
+      "accepted_ms": "65023",
+      "seq": "4",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "187172"
+    },
+    {
+      "t_ms": "129425",
+      "accepted_ms": "125089",
+      "seq": "5",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "4335890"
+    },
+    {
+      "t_ms": "155210",
+      "accepted_ms": "155027",
+      "seq": "6",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "182417"
+    },
+    {
+      "t_ms": "175210",
+      "accepted_ms": "175027",
+      "seq": "7",
+      "action": "3",
+      "src": "pause_pin",
+      "store_us": "182886"
+    },
+    {
+      "t_ms": "185210",
+      "accepted_ms": "185027",
+      "seq": "8",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "182576"
+    }
+  ],
+  "stats": {
+    "button": {
+      "name": "button",
+      "n": "48311",
+      "min_us": "32",
+      "avg_us": "34",
+      "max_us": "158",
+      "missed": "0",
+      "jmin_us": "-369",
+      "jmax_us": "380"
+    },
+    "adc": {
+      "name": "adc",
+      "n": "24158",
+      "min_us": "161",
+      "avg_us": "189",
+      "max_us": "300",
+      "missed": "0",
+      "jmin_us": "-112",
+      "jmax_us": "127"
+    },
+    "rfid": {
+      "name": "rfid",
+      "n": "1794",
+      "min_us": "14203",
+      "avg_us": "15879",
+      "max_us": "148938",
+      "missed": "2445",
+      "jmin_us": "-35401",
+      "jmax_us": "4315161"
+    },
+    "uart": {
+      "name": "uart",
+      "n": "24",
+      "min_us": "272",
+      "avg_us": "3421",
+      "max_us": "8253",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    },
+    "media": {
+      "name": "media",
+      "n": "8",
+      "min_us": "136805",
+      "avg_us": "689339",
+      "max_us": "4335824",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    },
+    "export": {
+      "name": "export",
+      "n": "0",
+      "min_us": "0",
+      "avg_us": "0",
+      "max_us": "0",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    },
+    "beat": {
+      "name": "beat",
+      "n": "241",
+      "min_us": "1443",
+      "avg_us": "1555",
+      "max_us": "1593",
+      "missed": "0",
+      "jmin_us": "-19",
+      "jmax_us": "19"
+    },
+    "loop": {
+      "name": "loop",
+      "n": "40791",
+      "min_us": "43",
+      "avg_us": "491",
+      "max_us": "2769",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    }
+  },
+  "mem": {
+    "t_ms": "242026",
+    "stack_peak": "628",
+    "heap": "0",
+    "busy_pct": "22",
+    "rx_lost": "0",
+    "dropped": "0"
+  },
+  "qstats": [
+    {
+      "bus": "2",
+      "uart": "3",
+      "shift": "1",
+      "panel": "1",
+      "pool_min": "11,4,3",
+      "sample_hz": "1000",
+      "tx_drop": "0"
+    }
+  ],
+  "os_tasks": {
+    "Console": {
+      "name": "Console",
+      "priority": "1",
+      "runtime_hi": "0",
+      "runtime_lo": "203728",
+      "free_min_words": "141"
+    },
+    "IDLE": {
+      "name": "IDLE",
+      "priority": "0",
+      "runtime_hi": "0",
+      "runtime_lo": "186717154",
+      "free_min_words": "109"
+    },
+    "SpiLedger": {
+      "name": "SpiLedger",
+      "priority": "2",
+      "runtime_hi": "0",
+      "runtime_lo": "27603591",
+      "free_min_words": "119"
+    },
+    "Panel": {
+      "name": "Panel",
+      "priority": "4",
+      "runtime_hi": "0",
+      "runtime_lo": "20302938",
+      "free_min_words": "86"
+    },
+    "Shift": {
+      "name": "Shift",
+      "priority": "3",
+      "runtime_hi": "0",
+      "runtime_lo": "6755837",
+      "free_min_words": "152"
+    }
+  },
+  "os_state": {
+    "tick_hz": "1000",
+    "ticks": "241916",
+    "tick_us_hi": "0",
+    "tick_us_lo": "21574116",
+    "tick_max_us": "256",
+    "switches": "127053",
+    "heap_total": "0",
+    "free": "0",
+    "min_free": "0",
+    "q_lost": "0",
+    "q_high": "3",
+    "bus_wait_max": "51542",
+    "tx_errors": "0",
+    "clk_back": "24",
+    "clk_max": "700"
+  },
+  "tx_counts": {
+    "status": 23,
+    "\nstats": 1
+  },
+  "rx_ack_n": 24,
+  "faults": [
+    {
+      "t_ms": "2107",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "129557",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "130857",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "132107",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "133407",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "134707",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "136007",
+      "device": "rfid",
+      "code": "3"
+    }
+  ],
+  "recovery": [
+    "RECOVER t_ms=141 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0"
+  ],
+  "ack_us": {
+    "n": 24,
+    "min": 509,
+    "avg": 3720.2083333333335,
+    "max": 8478,
+    "p99": 8478
+  },
+  "store_us": {
+    "n": 8,
+    "min": 136864,
+    "avg": 689404,
+    "max": 4335890,
+    "p99": 4335890
+  },
+  "export_us": {
+    "n": 0
+  },
+  "cpu_busy_pct": {
+    "n": 242,
+    "min": 22,
+    "avg": 24.623966942148762,
+    "max": 48,
+    "p99": 33
+  },
+  "evidence_sha256": {
+    "uart.raw": "8fed2a66e22a82f2cd3645ac5e150a64b0a39852a335d22f8f7bb32246df4cec",
+    "tx.jsonl": "5f0b3173c6485ef4cfc60f39babd0726d8dbf409650869d641225b3d0bce5e31",
+    "signals.vcd": "53be58f1b362b6a1da6f10a09f92130fd7036117c5ac64132c27e647d6eec4f5",
+    "journal.img": "b428c730f3a5c46c1941e5fbf7b64bb257e334cce4d5b07396a127d2d3d8e455",
+    "journal.result.json": "a1eb31492d955f4f270dcfe9aafb92a020a64173aff20f3058749d3723da5ede"
+  }
+}

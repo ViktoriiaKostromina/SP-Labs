@@ -1,0 +1,2361 @@
+BOOT product=ShiftToken lab=4 build=adae03ebfe176ebd t_ms=55
+DEVICE t_ms=63 name=rfid ready=1 id=146
+FAULT t_ms=93 device=sd code=3
+DEVICE t_ms=133 name=adc ready=1 raw=2050 job=3
+BEAT t_ms=1073 n=1 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=43 stack=740 heap=0
+DEVICE t_ms=1103 name=sd ready=1
+FAULT t_ms=1123 device=sd code=3
+ACK t_ms=1133 cmd=status lf_to_ack_us=39014
+STATUS t_ms=1133 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1153 cmd=status lf_to_ack_us=584
+STATUS t_ms=1153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1193 cmd=status lf_to_ack_us=366
+STATUS t_ms=1193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1253 cmd=status lf_to_ack_us=185
+STATUS t_ms=1253 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1303 cmd=status lf_to_ack_us=427
+STATUS t_ms=1303 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1343 cmd=status lf_to_ack_us=363
+STATUS t_ms=1343 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1403 cmd=status lf_to_ack_us=293
+STATUS t_ms=1403 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1453 cmd=status lf_to_ack_us=850
+STATUS t_ms=1453 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1503 cmd=status lf_to_ack_us=80
+STATUS t_ms=1503 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1543 cmd=status lf_to_ack_us=361
+STATUS t_ms=1543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1603 cmd=status lf_to_ack_us=849
+STATUS t_ms=1603 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1643 cmd=status lf_to_ack_us=362
+STATUS t_ms=1643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1703 cmd=status lf_to_ack_us=484
+STATUS t_ms=1703 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1743 cmd=status lf_to_ack_us=361
+STATUS t_ms=1743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1803 cmd=status lf_to_ack_us=75
+STATUS t_ms=1803 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1843 cmd=status lf_to_ack_us=360
+STATUS t_ms=1843 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1903 cmd=status lf_to_ack_us=843
+STATUS t_ms=1903 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1953 cmd=status lf_to_ack_us=535
+STATUS t_ms=1953 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1993 cmd=status lf_to_ack_us=362
+STATUS t_ms=1993 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2053 cmd=status lf_to_ack_us=72
+STATUS t_ms=2053 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=2083 n=2 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=55 stack=740 heap=0
+ACK t_ms=2103 cmd=status lf_to_ack_us=72
+STATUS t_ms=2103 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=2143 device=sd code=3
+ACK t_ms=2143 cmd=status lf_to_ack_us=2714
+STATUS t_ms=2153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2193 cmd=status lf_to_ack_us=359
+STATUS t_ms=2193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2253 cmd=status lf_to_ack_us=891
+STATUS t_ms=2253 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2303 cmd=status lf_to_ack_us=569
+STATUS t_ms=2303 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2343 cmd=status lf_to_ack_us=361
+STATUS t_ms=2343 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2403 cmd=status lf_to_ack_us=393
+STATUS t_ms=2403 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2443 cmd=status lf_to_ack_us=360
+STATUS t_ms=2443 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2503 cmd=status lf_to_ack_us=65
+STATUS t_ms=2503 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2553 cmd=status lf_to_ack_us=426
+STATUS t_ms=2553 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2603 cmd=status lf_to_ack_us=567
+STATUS t_ms=2603 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2643 cmd=status lf_to_ack_us=362
+STATUS t_ms=2643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2693 cmd=status lf_to_ack_us=362
+STATUS t_ms=2693 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2753 cmd=status lf_to_ack_us=476
+STATUS t_ms=2753 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2803 cmd=status lf_to_ack_us=965
+STATUS t_ms=2803 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2843 cmd=status lf_to_ack_us=362
+STATUS t_ms=2843 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2903 cmd=status lf_to_ack_us=386
+STATUS t_ms=2903 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=2953 cmd=status lf_to_ack_us=224
+STATUS t_ms=2953 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3003 cmd=status lf_to_ack_us=484
+STATUS t_ms=3003 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3043 cmd=status lf_to_ack_us=361
+STATUS t_ms=3043 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=3073 n=3 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=59 stack=740 heap=0
+ACK t_ms=3093 cmd=status lf_to_ack_us=363
+STATUS t_ms=3093 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=3143 device=sd code=8
+ACK t_ms=3153 cmd=status lf_to_ack_us=58
+STATUS t_ms=3153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3193 cmd=status lf_to_ack_us=361
+STATUS t_ms=3193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3253 cmd=status lf_to_ack_us=57
+STATUS t_ms=3253 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3293 cmd=status lf_to_ack_us=361
+STATUS t_ms=3293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3353 cmd=status lf_to_ack_us=57
+STATUS t_ms=3353 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3403 cmd=status lf_to_ack_us=859
+STATUS t_ms=3403 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3443 cmd=status lf_to_ack_us=362
+STATUS t_ms=3443 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3503 cmd=status lf_to_ack_us=272
+STATUS t_ms=3503 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3543 cmd=status lf_to_ack_us=358
+STATUS t_ms=3543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3603 cmd=status lf_to_ack_us=152
+STATUS t_ms=3603 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3643 cmd=status lf_to_ack_us=361
+STATUS t_ms=3643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3703 cmd=status lf_to_ack_us=233
+STATUS t_ms=3703 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3743 cmd=status lf_to_ack_us=359
+STATUS t_ms=3743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3803 cmd=status lf_to_ack_us=264
+STATUS t_ms=3803 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3853 cmd=status lf_to_ack_us=246
+STATUS t_ms=3853 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3893 cmd=status lf_to_ack_us=361
+STATUS t_ms=3893 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=3953 cmd=status lf_to_ack_us=145
+STATUS t_ms=3953 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4003 cmd=status lf_to_ack_us=566
+STATUS t_ms=4003 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4043 cmd=status lf_to_ack_us=361
+STATUS t_ms=4043 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=4073 n=4 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=61 stack=740 heap=0
+ACK t_ms=4093 cmd=status lf_to_ack_us=361
+STATUS t_ms=4093 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=4153 name=sd ready=1
+FAULT t_ms=4203 device=sd code=3
+ACK t_ms=4223 cmd=status lf_to_ack_us=76305
+STATUS t_ms=4233 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4243 cmd=status lf_to_ack_us=41914
+STATUS t_ms=4243 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4273 cmd=status lf_to_ack_us=33986
+STATUS t_ms=4283 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4293 cmd=status lf_to_ack_us=362
+STATUS t_ms=4293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4353 cmd=status lf_to_ack_us=255
+STATUS t_ms=4353 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4393 cmd=status lf_to_ack_us=361
+STATUS t_ms=4393 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4453 cmd=status lf_to_ack_us=446
+STATUS t_ms=4453 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4493 cmd=status lf_to_ack_us=360
+STATUS t_ms=4493 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+REJECT t_ms=4543 src=rfid reason=STORAGE_UNAVAILABLE
+ACK t_ms=4553 cmd=status lf_to_ack_us=1973
+STATUS t_ms=4553 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4603 cmd=status lf_to_ack_us=11433
+STATUS t_ms=4603 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4653 cmd=status lf_to_ack_us=12827
+STATUS t_ms=4693 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4703 cmd=status lf_to_ack_us=13797
+STATUS t_ms=4743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4753 cmd=status lf_to_ack_us=14881
+STATUS t_ms=4793 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4803 cmd=status lf_to_ack_us=16321
+STATUS t_ms=4843 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4893 cmd=status lf_to_ack_us=53537
+STATUS t_ms=4903 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4943 cmd=status lf_to_ack_us=54945
+STATUS t_ms=4953 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=4993 cmd=status lf_to_ack_us=56408
+STATUS t_ms=5003 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5053 cmd=status lf_to_ack_us=57370
+STATUS t_ms=5053 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=5103 n=5 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=67 stack=740 heap=0
+ACK t_ms=5153 cmd=status lf_to_ack_us=108448
+STATUS t_ms=5153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=5233 device=sd code=3
+ACK t_ms=5233 cmd=status lf_to_ack_us=134299
+STATUS t_ms=5243 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5293 cmd=status lf_to_ack_us=145534
+STATUS t_ms=5303 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5343 cmd=status lf_to_ack_us=117069
+STATUS t_ms=5343 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5393 cmd=status lf_to_ack_us=106885
+STATUS t_ms=5393 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5443 cmd=status lf_to_ack_us=115190
+STATUS t_ms=5443 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5493 cmd=status lf_to_ack_us=107083
+STATUS t_ms=5493 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5543 cmd=status lf_to_ack_us=106878
+STATUS t_ms=5543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5593 cmd=status lf_to_ack_us=107091
+STATUS t_ms=5593 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5643 cmd=status lf_to_ack_us=106986
+STATUS t_ms=5643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5693 cmd=status lf_to_ack_us=106878
+STATUS t_ms=5693 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5743 cmd=status lf_to_ack_us=112116
+STATUS t_ms=5753 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5793 cmd=status lf_to_ack_us=108404
+STATUS t_ms=5793 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5843 cmd=status lf_to_ack_us=112114
+STATUS t_ms=5853 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5893 cmd=status lf_to_ack_us=116695
+STATUS t_ms=5893 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5943 cmd=status lf_to_ack_us=113013
+STATUS t_ms=5953 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=5993 cmd=status lf_to_ack_us=108293
+STATUS t_ms=5993 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=6043 cmd=status lf_to_ack_us=112122
+STATUS t_ms=6053 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=6093 n=6 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=71 stack=740 heap=0
+ACK t_ms=6103 cmd=status lf_to_ack_us=129783
+STATUS t_ms=6123 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=6133 cmd=status lf_to_ack_us=103159
+STATUS t_ms=6143 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=6153 cmd=status lf_to_ack_us=69364
+STATUS t_ms=6153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=6193 cmd=status lf_to_ack_us=81636
+STATUS t_ms=6193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=6203 cmd=status lf_to_ack_us=63482
+STATUS t_ms=6223 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=6243 device=sd code=8
+ACK t_ms=6243 cmd=status lf_to_ack_us=53190
+STATUS t_ms=6253 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=6283 cmd=status lf_to_ack_us=38235
+STATUS t_ms=6283 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=6293 cmd=status lf_to_ack_us=3575
+STATUS t_ms=6303 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=6343 cmd=status lf_to_ack_us=359
+STATUS t_ms=6343 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=6403 cmd=status lf_to_ack_us=110
+STATUS t_ms=6403 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=6443 cmd=status lf_to_ack_us=361
+STATUS t_ms=6443 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=6503 cmd=status lf_to_ack_us=108
+STATUS t_ms=6503 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=6543 cmd=status lf_to_ack_us=361
+STATUS t_ms=6543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=6623 cmd=status lf_to_ack_us=25360
+STATUS t_ms=6633 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=6643 cmd=status lf_to_ack_us=360
+STATUS t_ms=6643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=6703 cmd=status lf_to_ack_us=799
+STATUS t_ms=6703 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=6753 cmd=status lf_to_ack_us=529
+STATUS t_ms=6753 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=6793 cmd=status lf_to_ack_us=361
+STATUS t_ms=6793 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+REJECT t_ms=6833 src=close_pin action=4 reason=STATE
+ACK t_ms=6843 cmd=status lf_to_ack_us=361
+STATUS t_ms=6843 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=6903 cmd=status lf_to_ack_us=215
+STATUS t_ms=6903 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=6953 cmd=status lf_to_ack_us=968
+STATUS t_ms=6953 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=6993 cmd=status lf_to_ack_us=359
+STATUS t_ms=6993 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=7053 cmd=status lf_to_ack_us=212
+STATUS t_ms=7053 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=7083 n=7 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=72 stack=740 heap=0
+ACK t_ms=7093 cmd=status lf_to_ack_us=3082
+STATUS t_ms=7103 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=7143 cmd=status lf_to_ack_us=361
+STATUS t_ms=7143 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=7203 cmd=status lf_to_ack_us=211
+STATUS t_ms=7203 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=7253 name=sd ready=1
+FAULT t_ms=7303 device=sd code=3
+ACK t_ms=7323 cmd=status lf_to_ack_us=85163
+STATUS t_ms=7333 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=7343 cmd=status lf_to_ack_us=42163
+STATUS t_ms=7343 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=7373 cmd=status lf_to_ack_us=33840
+STATUS t_ms=7383 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=7393 cmd=status lf_to_ack_us=362
+STATUS t_ms=7393 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=7453 cmd=status lf_to_ack_us=207
+STATUS t_ms=7453 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=7503 cmd=status lf_to_ack_us=890
+STATUS t_ms=7503 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=7543 cmd=status lf_to_ack_us=361
+STATUS t_ms=7543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=7603 cmd=status lf_to_ack_us=195
+STATUS t_ms=7603 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=7643 cmd=status lf_to_ack_us=362
+STATUS t_ms=7643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=7703 cmd=status lf_to_ack_us=93
+STATUS t_ms=7703 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=7753 cmd=status lf_to_ack_us=433
+STATUS t_ms=7753 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=7793 cmd=status lf_to_ack_us=359
+STATUS t_ms=7793 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=7853 cmd=status lf_to_ack_us=91
+STATUS t_ms=7853 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=7893 cmd=status lf_to_ack_us=361
+STATUS t_ms=7893 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=7953 cmd=status lf_to_ack_us=90
+STATUS t_ms=7953 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=8003 cmd=status lf_to_ack_us=151
+STATUS t_ms=8003 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=8193 device=rfid code=3
+BEAT t_ms=8193 n=8 seq=0 state=READY rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=72 stack=740 heap=0
+REJECT t_ms=8213 src=rfid reason=STORAGE_UNAVAILABLE
+ACK t_ms=8213 cmd=status lf_to_ack_us=176889
+STATUS t_ms=8223 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=8233 cmd=status lf_to_ack_us=142868
+STATUS t_ms=8243 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=8253 cmd=status lf_to_ack_us=109343
+STATUS t_ms=8253 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=8273 cmd=status lf_to_ack_us=78309
+STATUS t_ms=8273 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=8293 cmd=status lf_to_ack_us=40008
+STATUS t_ms=8293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=8313 name=sd ready=1
+FAULT t_ms=8353 device=sd code=3
+ACK t_ms=8353 cmd=status lf_to_ack_us=54233
+STATUS t_ms=8363 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=8383 cmd=status lf_to_ack_us=30006
+STATUS t_ms=8383 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=8403 cmd=status lf_to_ack_us=82
+STATUS t_ms=8403 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=8453 cmd=status lf_to_ack_us=380
+STATUS t_ms=8463 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=8503 cmd=status lf_to_ack_us=313
+STATUS t_ms=8503 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=8553 cmd=status lf_to_ack_us=80
+STATUS t_ms=8553 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=8603 cmd=status lf_to_ack_us=381
+STATUS t_ms=8613 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=8653 cmd=status lf_to_ack_us=78
+STATUS t_ms=8653 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=8703 cmd=status lf_to_ack_us=381
+STATUS t_ms=8713 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=8753 cmd=status lf_to_ack_us=77
+STATUS t_ms=8753 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=8803 cmd=status lf_to_ack_us=380
+STATUS t_ms=8813 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=8853 cmd=status lf_to_ack_us=77
+STATUS t_ms=8853 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=8903 cmd=status lf_to_ack_us=382
+STATUS t_ms=8913 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=8953 cmd=status lf_to_ack_us=289
+STATUS t_ms=8953 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=9003 cmd=status lf_to_ack_us=381
+STATUS t_ms=9013 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=9053 cmd=status lf_to_ack_us=382
+STATUS t_ms=9063 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=9073 n=9 seq=0 state=READY rx_lost=0 drop=0 rf_fault=1 sd_fault=0 busy_pct=70 stack=740 heap=0
+ACK t_ms=9093 cmd=status lf_to_ack_us=360
+STATUS t_ms=9093 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=9153 cmd=status lf_to_ack_us=73
+STATUS t_ms=9153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=9193 cmd=status lf_to_ack_us=361
+STATUS t_ms=9193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=9213 name=rfid ready=1 id=146
+FAULT t_ms=9223 device=rfid code=3
+ACK t_ms=9253 cmd=status lf_to_ack_us=73
+STATUS t_ms=9253 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=9293 cmd=status lf_to_ack_us=361
+STATUS t_ms=9293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=9353 cmd=status lf_to_ack_us=882
+STATUS t_ms=9353 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=9373 device=sd code=3
+ACK t_ms=9403 cmd=status lf_to_ack_us=881
+STATUS t_ms=9403 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=9443 cmd=status lf_to_ack_us=361
+STATUS t_ms=9443 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=9503 cmd=status lf_to_ack_us=267
+STATUS t_ms=9503 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=9543 cmd=status lf_to_ack_us=359
+STATUS t_ms=9543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=9603 cmd=status lf_to_ack_us=754
+STATUS t_ms=9603 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=9643 cmd=status lf_to_ack_us=360
+STATUS t_ms=9643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=9693 cmd=status lf_to_ack_us=361
+STATUS t_ms=9693 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=9743 cmd=status lf_to_ack_us=361
+STATUS t_ms=9743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=9803 cmd=status lf_to_ack_us=395
+STATUS t_ms=9803 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=9843 cmd=status lf_to_ack_us=362
+STATUS t_ms=9843 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=9903 cmd=status lf_to_ack_us=65
+STATUS t_ms=9903 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=9943 cmd=status lf_to_ack_us=362
+STATUS t_ms=9943 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=10003 cmd=status lf_to_ack_us=476
+STATUS t_ms=10003 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=10043 cmd=status lf_to_ack_us=361
+STATUS t_ms=10043 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=10063 n=10 seq=0 state=READY rx_lost=0 drop=0 rf_fault=2 sd_fault=0 busy_pct=67 stack=740 heap=0
+ACK t_ms=10093 cmd=status lf_to_ack_us=362
+STATUS t_ms=10093 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=10153 cmd=status lf_to_ack_us=284
+STATUS t_ms=10153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=10193 cmd=status lf_to_ack_us=362
+STATUS t_ms=10193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=10253 cmd=status lf_to_ack_us=60
+STATUS t_ms=10253 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=10263 name=rfid ready=1 id=146
+FAULT t_ms=10283 device=rfid code=3
+ACK t_ms=10293 cmd=status lf_to_ack_us=363
+STATUS t_ms=10293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+REJECT t_ms=10333 src=close_pin action=4 reason=STATE
+ACK t_ms=10343 cmd=status lf_to_ack_us=359
+STATUS t_ms=10343 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=10373 device=sd code=8
+ACK t_ms=10393 cmd=status lf_to_ack_us=364
+STATUS t_ms=10393 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=10453 cmd=status lf_to_ack_us=58
+STATUS t_ms=10453 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=10493 cmd=status lf_to_ack_us=358
+STATUS t_ms=10493 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=10533 cmd=status lf_to_ack_us=378
+STATUS t_ms=10533 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=10593 cmd=status lf_to_ack_us=362
+STATUS t_ms=10593 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=10633 cmd=status lf_to_ack_us=378
+STATUS t_ms=10633 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=10683 cmd=status lf_to_ack_us=378
+STATUS t_ms=10683 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=10743 cmd=status lf_to_ack_us=361
+STATUS t_ms=10743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=10783 cmd=status lf_to_ack_us=363
+STATUS t_ms=10783 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=10843 cmd=status lf_to_ack_us=362
+STATUS t_ms=10843 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=10883 cmd=status lf_to_ack_us=362
+STATUS t_ms=10883 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=10943 cmd=status lf_to_ack_us=359
+STATUS t_ms=10943 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=10983 cmd=status lf_to_ack_us=377
+STATUS t_ms=10983 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=11043 cmd=status lf_to_ack_us=360
+STATUS t_ms=11043 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=11063 n=11 seq=0 state=READY rx_lost=0 drop=0 rf_fault=3 sd_fault=0 busy_pct=64 stack=740 heap=0
+ACK t_ms=11093 cmd=status lf_to_ack_us=361
+STATUS t_ms=11093 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=11153 cmd=status lf_to_ack_us=272
+STATUS t_ms=11153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=11193 cmd=status lf_to_ack_us=360
+STATUS t_ms=11193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=11253 cmd=status lf_to_ack_us=261
+STATUS t_ms=11253 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=11293 cmd=status lf_to_ack_us=363
+STATUS t_ms=11293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=11313 name=rfid ready=1 id=146
+FAULT t_ms=11323 device=rfid code=3
+ACK t_ms=11343 cmd=status lf_to_ack_us=344
+STATUS t_ms=11343 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=11383 name=sd ready=1
+FAULT t_ms=11423 device=sd code=3
+ACK t_ms=11423 cmd=status lf_to_ack_us=33117
+STATUS t_ms=11433 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=11443 cmd=status lf_to_ack_us=362
+STATUS t_ms=11443 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=11503 cmd=status lf_to_ack_us=457
+STATUS t_ms=11503 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=11543 cmd=status lf_to_ack_us=360
+STATUS t_ms=11543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=11583 cmd=status lf_to_ack_us=378
+STATUS t_ms=11583 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=11643 cmd=status lf_to_ack_us=359
+STATUS t_ms=11643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=11683 cmd=status lf_to_ack_us=365
+STATUS t_ms=11683 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=11743 cmd=status lf_to_ack_us=361
+STATUS t_ms=11743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=11783 cmd=status lf_to_ack_us=380
+STATUS t_ms=11783 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=11843 cmd=status lf_to_ack_us=361
+STATUS t_ms=11843 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=11883 cmd=status lf_to_ack_us=379
+STATUS t_ms=11883 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=11943 cmd=status lf_to_ack_us=361
+STATUS t_ms=11943 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=11983 cmd=status lf_to_ack_us=379
+STATUS t_ms=11983 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=12043 cmd=status lf_to_ack_us=361
+STATUS t_ms=12043 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=12063 n=12 seq=0 state=READY rx_lost=0 drop=0 rf_fault=4 sd_fault=0 busy_pct=63 stack=740 heap=0
+ACK t_ms=12093 cmd=status lf_to_ack_us=345
+STATUS t_ms=12093 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=12153 cmd=status lf_to_ack_us=255
+STATUS t_ms=12153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=12193 cmd=status lf_to_ack_us=361
+STATUS t_ms=12193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=12233 cmd=status lf_to_ack_us=380
+STATUS t_ms=12233 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=12293 cmd=status lf_to_ack_us=362
+STATUS t_ms=12293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=12353 cmd=status lf_to_ack_us=205
+STATUS t_ms=12353 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=12363 name=rfid ready=1 id=146
+REJECT t_ms=12403 src=rfid reason=STORAGE_UNAVAILABLE
+ACK t_ms=12403 cmd=status lf_to_ack_us=15254
+STATUS t_ms=12443 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=12493 name=sd ready=1
+FAULT t_ms=12563 device=sd code=3
+ACK t_ms=12563 cmd=status lf_to_ack_us=123211
+STATUS t_ms=12573 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=12593 cmd=status lf_to_ack_us=107160
+STATUS t_ms=12593 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=12603 cmd=status lf_to_ack_us=55600
+STATUS t_ms=12643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=12653 cmd=status lf_to_ack_us=65472
+STATUS t_ms=12693 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=12703 cmd=status lf_to_ack_us=67114
+STATUS t_ms=12753 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=12793 cmd=status lf_to_ack_us=104552
+STATUS t_ms=12803 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=12843 cmd=status lf_to_ack_us=106011
+STATUS t_ms=12853 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=12903 cmd=status lf_to_ack_us=109064
+STATUS t_ms=12903 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=12953 cmd=status lf_to_ack_us=109755
+STATUS t_ms=12953 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=13003 cmd=status lf_to_ack_us=112127
+STATUS t_ms=13003 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=13053 cmd=status lf_to_ack_us=113101
+STATUS t_ms=13093 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=13103 n=13 seq=0 state=READY rx_lost=0 drop=0 rf_fault=4 sd_fault=0 busy_pct=64 stack=740 heap=0
+ACK t_ms=13133 cmd=status lf_to_ack_us=144378
+STATUS t_ms=13143 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=13153 cmd=status lf_to_ack_us=111340
+STATUS t_ms=13153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=13193 cmd=status lf_to_ack_us=98349
+STATUS t_ms=13193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=13223 cmd=status lf_to_ack_us=84344
+STATUS t_ms=13233 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=13253 cmd=status lf_to_ack_us=33348
+STATUS t_ms=13253 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=13283 cmd=status lf_to_ack_us=14940
+STATUS t_ms=13283 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=13323 cmd=status lf_to_ack_us=9551
+STATUS t_ms=13333 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=13373 cmd=status lf_to_ack_us=660
+STATUS t_ms=13383 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=13423 cmd=status lf_to_ack_us=662
+STATUS t_ms=13433 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=13473 cmd=status lf_to_ack_us=658
+STATUS t_ms=13483 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=13523 cmd=status lf_to_ack_us=865
+STATUS t_ms=13533 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=13573 cmd=status lf_to_ack_us=658
+STATUS t_ms=13583 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=13603 device=sd code=3
+ACK t_ms=13623 cmd=status lf_to_ack_us=1805
+STATUS t_ms=13633 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=13673 cmd=status lf_to_ack_us=756
+STATUS t_ms=13683 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=13723 cmd=status lf_to_ack_us=655
+STATUS t_ms=13733 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=13773 cmd=status lf_to_ack_us=949
+STATUS t_ms=13783 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=13823 cmd=status lf_to_ack_us=758
+STATUS t_ms=13833 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+REJECT t_ms=13843 src=close_pin action=4 reason=STATE
+ACK t_ms=13873 cmd=status lf_to_ack_us=653
+STATUS t_ms=13883 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=13923 cmd=status lf_to_ack_us=953
+STATUS t_ms=13933 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=13973 cmd=status lf_to_ack_us=755
+STATUS t_ms=13983 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=14023 cmd=status lf_to_ack_us=858
+STATUS t_ms=14033 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=14073 cmd=status lf_to_ack_us=854
+STATUS t_ms=14083 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=14093 n=14 seq=0 state=READY rx_lost=0 drop=0 rf_fault=4 sd_fault=0 busy_pct=65 stack=740 heap=0
+ACK t_ms=14103 cmd=status lf_to_ack_us=382
+STATUS t_ms=14133 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=14143 cmd=status lf_to_ack_us=360
+STATUS t_ms=14143 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=14203 cmd=status lf_to_ack_us=113
+STATUS t_ms=14203 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=14253 cmd=status lf_to_ack_us=158
+STATUS t_ms=14253 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=14293 cmd=status lf_to_ack_us=360
+STATUS t_ms=14293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=14353 cmd=status lf_to_ack_us=222
+STATUS t_ms=14353 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=14403 cmd=status lf_to_ack_us=351
+STATUS t_ms=14403 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=14453 cmd=status lf_to_ack_us=713
+STATUS t_ms=14453 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=14503 cmd=status lf_to_ack_us=10878
+STATUS t_ms=14503 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=14543 cmd=status lf_to_ack_us=361
+STATUS t_ms=14543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=14603 cmd=status lf_to_ack_us=108
+STATUS t_ms=14603 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=14643 device=sd code=3
+ACK t_ms=14643 cmd=status lf_to_ack_us=2490
+STATUS t_ms=14653 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=14693 cmd=status lf_to_ack_us=360
+STATUS t_ms=14693 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=14753 cmd=status lf_to_ack_us=217
+STATUS t_ms=14753 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=14793 cmd=status lf_to_ack_us=362
+STATUS t_ms=14793 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=14853 cmd=status lf_to_ack_us=217
+STATUS t_ms=14853 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=14903 cmd=status lf_to_ack_us=298
+STATUS t_ms=14903 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=14943 cmd=status lf_to_ack_us=361
+STATUS t_ms=14943 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=15003 cmd=status lf_to_ack_us=215
+STATUS t_ms=15003 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=15143 device=rfid code=3
+BEAT t_ms=15153 n=15 seq=0 state=READY rx_lost=0 drop=0 rf_fault=5 sd_fault=0 busy_pct=65 stack=740 heap=0
+REJECT t_ms=15163 src=rfid reason=STORAGE_UNAVAILABLE
+ACK t_ms=15173 cmd=status lf_to_ack_us=128627
+STATUS t_ms=15173 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=15183 cmd=status lf_to_ack_us=94360
+STATUS t_ms=15193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=15203 cmd=status lf_to_ack_us=60612
+STATUS t_ms=15203 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=15223 cmd=status lf_to_ack_us=29123
+STATUS t_ms=15223 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=15243 cmd=status lf_to_ack_us=362
+STATUS t_ms=15243 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=15293 cmd=status lf_to_ack_us=362
+STATUS t_ms=15293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=15353 cmd=status lf_to_ack_us=210
+STATUS t_ms=15353 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=15393 cmd=status lf_to_ack_us=361
+STATUS t_ms=15393 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=15453 cmd=status lf_to_ack_us=196
+STATUS t_ms=15453 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=15493 cmd=status lf_to_ack_us=362
+STATUS t_ms=15493 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=15553 cmd=status lf_to_ack_us=96
+STATUS t_ms=15553 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=15593 cmd=status lf_to_ack_us=362
+STATUS t_ms=15593 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=15653 name=sd ready=1
+FAULT t_ms=15683 device=sd code=3
+ACK t_ms=15683 cmd=status lf_to_ack_us=34975
+STATUS t_ms=15693 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=15703 cmd=status lf_to_ack_us=8742
+STATUS t_ms=15703 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=15743 cmd=status lf_to_ack_us=359
+STATUS t_ms=15743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=15803 cmd=status lf_to_ack_us=413
+STATUS t_ms=15803 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=15843 cmd=status lf_to_ack_us=364
+STATUS t_ms=15843 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=15903 cmd=status lf_to_ack_us=93
+STATUS t_ms=15903 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=15943 cmd=status lf_to_ack_us=362
+STATUS t_ms=15943 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=16003 cmd=status lf_to_ack_us=686
+STATUS t_ms=16003 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=16043 cmd=status lf_to_ack_us=361
+STATUS t_ms=16043 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=16063 n=16 seq=0 state=READY rx_lost=0 drop=0 rf_fault=5 sd_fault=0 busy_pct=64 stack=740 heap=0
+ACK t_ms=16093 cmd=status lf_to_ack_us=359
+STATUS t_ms=16093 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=16133 cmd=status lf_to_ack_us=376
+STATUS t_ms=16133 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=16163 name=rfid ready=1 id=146
+FAULT t_ms=16173 device=rfid code=3
+ACK t_ms=16193 cmd=status lf_to_ack_us=361
+STATUS t_ms=16193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=16253 cmd=status lf_to_ack_us=90
+STATUS t_ms=16253 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=16293 cmd=status lf_to_ack_us=363
+STATUS t_ms=16293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=16333 cmd=status lf_to_ack_us=378
+STATUS t_ms=16333 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=16393 cmd=status lf_to_ack_us=360
+STATUS t_ms=16393 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=16453 cmd=status lf_to_ack_us=318
+STATUS t_ms=16453 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=16493 cmd=status lf_to_ack_us=360
+STATUS t_ms=16493 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=16533 cmd=status lf_to_ack_us=378
+STATUS t_ms=16533 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=16593 cmd=status lf_to_ack_us=360
+STATUS t_ms=16593 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=16633 cmd=status lf_to_ack_us=379
+STATUS t_ms=16633 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=16693 name=sd ready=1
+FAULT t_ms=16713 device=sd code=3
+ACK t_ms=16713 cmd=status lf_to_ack_us=23107
+STATUS t_ms=16723 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=16753 cmd=status lf_to_ack_us=679
+STATUS t_ms=16753 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=16793 cmd=status lf_to_ack_us=361
+STATUS t_ms=16793 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=16833 cmd=status lf_to_ack_us=379
+STATUS t_ms=16833 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=16893 cmd=status lf_to_ack_us=362
+STATUS t_ms=16893 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=16933 cmd=status lf_to_ack_us=377
+STATUS t_ms=16933 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=16993 cmd=status lf_to_ack_us=360
+STATUS t_ms=16993 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=17033 cmd=status lf_to_ack_us=380
+STATUS t_ms=17033 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=17063 n=17 seq=0 state=READY rx_lost=0 drop=0 rf_fault=6 sd_fault=0 busy_pct=63 stack=740 heap=0
+ACK t_ms=17093 cmd=status lf_to_ack_us=362
+STATUS t_ms=17093 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=17153 cmd=status lf_to_ack_us=412
+STATUS t_ms=17153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=17193 cmd=status lf_to_ack_us=360
+STATUS t_ms=17193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=17213 name=rfid ready=1 id=146
+FAULT t_ms=17223 device=rfid code=3
+ACK t_ms=17243 cmd=status lf_to_ack_us=362
+STATUS t_ms=17243 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=17303 cmd=status lf_to_ack_us=81
+STATUS t_ms=17303 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+REJECT t_ms=17333 src=close_pin action=4 reason=STATE
+ACK t_ms=17343 cmd=status lf_to_ack_us=360
+STATUS t_ms=17343 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=17383 cmd=status lf_to_ack_us=363
+STATUS t_ms=17383 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=17443 cmd=status lf_to_ack_us=361
+STATUS t_ms=17443 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=17483 cmd=status lf_to_ack_us=379
+STATUS t_ms=17483 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=17543 cmd=status lf_to_ack_us=361
+STATUS t_ms=17543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=17583 cmd=status lf_to_ack_us=379
+STATUS t_ms=17583 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=17643 cmd=status lf_to_ack_us=361
+STATUS t_ms=17643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=17683 cmd=status lf_to_ack_us=379
+STATUS t_ms=17683 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=17723 device=sd code=3
+ACK t_ms=17743 cmd=status lf_to_ack_us=311
+STATUS t_ms=17743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=17783 cmd=status lf_to_ack_us=363
+STATUS t_ms=17783 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=17843 cmd=status lf_to_ack_us=357
+STATUS t_ms=17843 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=17883 cmd=status lf_to_ack_us=364
+STATUS t_ms=17883 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=17943 cmd=status lf_to_ack_us=362
+STATUS t_ms=17943 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=17983 cmd=status lf_to_ack_us=382
+STATUS t_ms=17983 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=18043 cmd=status lf_to_ack_us=361
+STATUS t_ms=18043 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=18063 n=18 seq=0 state=READY rx_lost=0 drop=0 rf_fault=7 sd_fault=0 busy_pct=62 stack=740 heap=0
+ACK t_ms=18093 cmd=status lf_to_ack_us=360
+STATUS t_ms=18093 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=18133 cmd=status lf_to_ack_us=380
+STATUS t_ms=18133 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=18193 cmd=status lf_to_ack_us=359
+STATUS t_ms=18193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=18233 cmd=status lf_to_ack_us=380
+STATUS t_ms=18233 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=18263 name=rfid ready=1 id=146
+FAULT t_ms=18273 device=rfid code=3
+ACK t_ms=18293 cmd=status lf_to_ack_us=362
+STATUS t_ms=18293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=18333 cmd=status lf_to_ack_us=380
+STATUS t_ms=18333 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=18393 cmd=status lf_to_ack_us=361
+STATUS t_ms=18393 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=18443 cmd=status lf_to_ack_us=360
+STATUS t_ms=18443 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=18483 cmd=status lf_to_ack_us=381
+STATUS t_ms=18483 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=18543 cmd=status lf_to_ack_us=362
+STATUS t_ms=18543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=18583 cmd=status lf_to_ack_us=380
+STATUS t_ms=18583 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=18643 cmd=status lf_to_ack_us=362
+STATUS t_ms=18643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=18683 cmd=status lf_to_ack_us=365
+STATUS t_ms=18683 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=18733 name=sd ready=1
+FAULT t_ms=18763 device=sd code=3
+ACK t_ms=18763 cmd=status lf_to_ack_us=22784
+STATUS t_ms=18773 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=18793 cmd=status lf_to_ack_us=363
+STATUS t_ms=18793 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=18833 cmd=status lf_to_ack_us=379
+STATUS t_ms=18833 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=18893 cmd=status lf_to_ack_us=362
+STATUS t_ms=18893 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=18943 cmd=status lf_to_ack_us=363
+STATUS t_ms=18943 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=18993 cmd=status lf_to_ack_us=344
+STATUS t_ms=18993 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=19043 cmd=status lf_to_ack_us=344
+STATUS t_ms=19043 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=19063 n=19 seq=0 state=READY rx_lost=0 drop=0 rf_fault=8 sd_fault=0 busy_pct=61 stack=740 heap=0
+ACK t_ms=19093 cmd=status lf_to_ack_us=363
+STATUS t_ms=19093 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=19153 cmd=status lf_to_ack_us=829
+STATUS t_ms=19153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=19193 cmd=status lf_to_ack_us=363
+STATUS t_ms=19193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=19253 cmd=status lf_to_ack_us=259
+STATUS t_ms=19253 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=19293 cmd=status lf_to_ack_us=361
+STATUS t_ms=19293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=19313 name=rfid ready=1 id=146
+FAULT t_ms=19323 device=rfid code=3
+ACK t_ms=19343 cmd=status lf_to_ack_us=361
+STATUS t_ms=19343 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=19403 cmd=status lf_to_ack_us=58
+STATUS t_ms=19403 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=19443 cmd=status lf_to_ack_us=363
+STATUS t_ms=19443 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=19503 cmd=status lf_to_ack_us=58
+STATUS t_ms=19503 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=19543 cmd=status lf_to_ack_us=362
+STATUS t_ms=19543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=19603 cmd=status lf_to_ack_us=256
+STATUS t_ms=19603 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=19643 cmd=status lf_to_ack_us=362
+STATUS t_ms=19643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=19683 cmd=status lf_to_ack_us=379
+STATUS t_ms=19683 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=19743 cmd=status lf_to_ack_us=361
+STATUS t_ms=19743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=19773 device=sd code=3
+ACK t_ms=19793 cmd=status lf_to_ack_us=361
+STATUS t_ms=19793 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=19833 cmd=status lf_to_ack_us=378
+STATUS t_ms=19833 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=19893 cmd=status lf_to_ack_us=361
+STATUS t_ms=19893 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=19953 cmd=status lf_to_ack_us=739
+STATUS t_ms=19953 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=19993 cmd=status lf_to_ack_us=361
+STATUS t_ms=19993 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=20033 cmd=status lf_to_ack_us=380
+STATUS t_ms=20033 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=20063 n=20 seq=0 state=READY rx_lost=0 drop=0 rf_fault=9 sd_fault=0 busy_pct=60 stack=740 heap=0
+ACK t_ms=20093 cmd=status lf_to_ack_us=360
+STATUS t_ms=20093 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=20153 cmd=status lf_to_ack_us=217
+STATUS t_ms=20153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=20193 cmd=status lf_to_ack_us=360
+STATUS t_ms=20193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=20253 cmd=status lf_to_ack_us=261
+STATUS t_ms=20253 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=20283 cmd=status lf_to_ack_us=381
+STATUS t_ms=20283 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=20333 cmd=status lf_to_ack_us=378
+STATUS t_ms=20333 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=20363 name=rfid ready=1 id=146
+FAULT t_ms=20373 device=rfid code=3
+ACK t_ms=20393 cmd=status lf_to_ack_us=344
+STATUS t_ms=20393 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=20453 cmd=status lf_to_ack_us=259
+STATUS t_ms=20453 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=20483 cmd=status lf_to_ack_us=379
+STATUS t_ms=20483 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=20543 cmd=status lf_to_ack_us=361
+STATUS t_ms=20543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=20603 cmd=status lf_to_ack_us=670
+STATUS t_ms=20603 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=20643 cmd=status lf_to_ack_us=359
+STATUS t_ms=20643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=20703 cmd=status lf_to_ack_us=257
+STATUS t_ms=20703 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=20743 cmd=status lf_to_ack_us=361
+STATUS t_ms=20743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=20783 name=sd ready=1
+FAULT t_ms=20813 device=sd code=3
+ACK t_ms=20813 cmd=status lf_to_ack_us=22757
+STATUS t_ms=20823 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+REJECT t_ms=20833 src=close_pin action=4 reason=STATE
+ACK t_ms=20843 cmd=status lf_to_ack_us=362
+STATUS t_ms=20843 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=20903 cmd=status lf_to_ack_us=141
+STATUS t_ms=20903 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=20943 cmd=status lf_to_ack_us=360
+STATUS t_ms=20943 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=21003 cmd=status lf_to_ack_us=262
+STATUS t_ms=21003 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=21033 cmd=status lf_to_ack_us=363
+STATUS t_ms=21033 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=21063 n=21 seq=0 state=READY rx_lost=0 drop=0 rf_fault=10 sd_fault=0 busy_pct=59 stack=740 heap=0
+ACK t_ms=21093 cmd=status lf_to_ack_us=362
+STATUS t_ms=21093 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=21153 cmd=status lf_to_ack_us=255
+STATUS t_ms=21153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=21193 cmd=status lf_to_ack_us=361
+STATUS t_ms=21193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=21253 cmd=status lf_to_ack_us=825
+STATUS t_ms=21253 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=21293 cmd=status lf_to_ack_us=362
+STATUS t_ms=21293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=21333 cmd=status lf_to_ack_us=378
+STATUS t_ms=21333 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=21393 cmd=status lf_to_ack_us=361
+STATUS t_ms=21393 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=21413 name=rfid ready=1 id=146
+FAULT t_ms=21423 device=rfid code=3
+ACK t_ms=21443 cmd=status lf_to_ack_us=277
+STATUS t_ms=21443 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=21483 cmd=status lf_to_ack_us=381
+STATUS t_ms=21483 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=21543 cmd=status lf_to_ack_us=362
+STATUS t_ms=21543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=21583 cmd=status lf_to_ack_us=365
+STATUS t_ms=21583 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=21643 cmd=status lf_to_ack_us=361
+STATUS t_ms=21643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=21683 cmd=status lf_to_ack_us=381
+STATUS t_ms=21683 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=21743 cmd=status lf_to_ack_us=362
+STATUS t_ms=21743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=21783 cmd=status lf_to_ack_us=379
+STATUS t_ms=21783 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=21823 device=sd code=3
+ACK t_ms=21833 cmd=status lf_to_ack_us=382
+STATUS t_ms=21833 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=21893 cmd=status lf_to_ack_us=361
+STATUS t_ms=21893 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=21953 cmd=status lf_to_ack_us=247
+STATUS t_ms=21953 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=21983 cmd=status lf_to_ack_us=381
+STATUS t_ms=21983 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=22043 cmd=status lf_to_ack_us=361
+STATUS t_ms=22043 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=22063 n=22 seq=0 state=READY rx_lost=0 drop=0 rf_fault=11 sd_fault=0 busy_pct=58 stack=740 heap=0
+ACK t_ms=22093 cmd=status lf_to_ack_us=361
+STATUS t_ms=22093 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=22153 cmd=status lf_to_ack_us=126
+STATUS t_ms=22153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=22193 cmd=status lf_to_ack_us=359
+STATUS t_ms=22193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=22253 cmd=status lf_to_ack_us=245
+STATUS t_ms=22253 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=22293 cmd=status lf_to_ack_us=362
+STATUS t_ms=22293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=22353 cmd=status lf_to_ack_us=244
+STATUS t_ms=22353 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=22393 cmd=status lf_to_ack_us=362
+STATUS t_ms=22393 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=22453 cmd=status lf_to_ack_us=243
+STATUS t_ms=22453 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=22463 name=rfid ready=1 id=146
+ACK t_ms=22513 cmd=status lf_to_ack_us=18591
+STATUS t_ms=22513 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=22553 cmd=status lf_to_ack_us=241
+STATUS t_ms=22553 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=22593 device=rfid code=3
+ACK t_ms=22603 cmd=status lf_to_ack_us=8947
+STATUS t_ms=22603 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=22643 cmd=status lf_to_ack_us=361
+STATUS t_ms=22643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=22703 cmd=status lf_to_ack_us=223
+STATUS t_ms=22703 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=22743 cmd=status lf_to_ack_us=364
+STATUS t_ms=22743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=22803 cmd=status lf_to_ack_us=238
+STATUS t_ms=22803 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=22833 name=sd ready=1
+FAULT t_ms=22863 device=sd code=3
+ACK t_ms=22863 cmd=status lf_to_ack_us=23547
+STATUS t_ms=22873 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=22893 cmd=status lf_to_ack_us=361
+STATUS t_ms=22893 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=22953 cmd=status lf_to_ack_us=237
+STATUS t_ms=22953 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=22993 cmd=status lf_to_ack_us=362
+STATUS t_ms=22993 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=23053 cmd=status lf_to_ack_us=714
+STATUS t_ms=23053 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=23063 n=23 seq=0 state=READY rx_lost=0 drop=0 rf_fault=12 sd_fault=0 busy_pct=58 stack=740 heap=0
+ACK t_ms=23103 cmd=status lf_to_ack_us=714
+STATUS t_ms=23103 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=23153 cmd=status lf_to_ack_us=379
+STATUS t_ms=23163 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=23203 cmd=status lf_to_ack_us=426
+STATUS t_ms=23203 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=23253 cmd=status lf_to_ack_us=380
+STATUS t_ms=23263 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=23303 cmd=status lf_to_ack_us=439
+STATUS t_ms=23303 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=23353 cmd=status lf_to_ack_us=382
+STATUS t_ms=23363 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=23403 cmd=status lf_to_ack_us=424
+STATUS t_ms=23403 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=23453 cmd=status lf_to_ack_us=381
+STATUS t_ms=23463 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=23503 cmd=status lf_to_ack_us=327
+STATUS t_ms=23503 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=23553 cmd=status lf_to_ack_us=382
+STATUS t_ms=23563 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=23593 cmd=status lf_to_ack_us=361
+STATUS t_ms=23593 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=23613 name=rfid ready=1 id=146
+FAULT t_ms=23623 device=rfid code=3
+ACK t_ms=23653 cmd=status lf_to_ack_us=228
+STATUS t_ms=23653 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=23703 cmd=status lf_to_ack_us=383
+STATUS t_ms=23713 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=23743 cmd=status lf_to_ack_us=360
+STATUS t_ms=23743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=23803 cmd=status lf_to_ack_us=705
+STATUS t_ms=23803 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=23853 cmd=status lf_to_ack_us=382
+STATUS t_ms=23863 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=23883 name=sd ready=1
+FAULT t_ms=23893 device=sd code=3
+ACK t_ms=23903 cmd=status lf_to_ack_us=225
+STATUS t_ms=23903 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=23953 cmd=status lf_to_ack_us=382
+STATUS t_ms=23963 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=23993 cmd=status lf_to_ack_us=361
+STATUS t_ms=23993 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=24053 cmd=status lf_to_ack_us=10879
+STATUS t_ms=24053 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=24063 n=24 seq=0 state=READY rx_lost=0 drop=0 rf_fault=13 sd_fault=0 busy_pct=57 stack=740 heap=0
+ACK t_ms=24103 cmd=status lf_to_ack_us=10878
+STATUS t_ms=24103 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=24153 cmd=status lf_to_ack_us=221
+STATUS t_ms=24153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=24203 cmd=status lf_to_ack_us=383
+STATUS t_ms=24213 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=24243 cmd=status lf_to_ack_us=360
+STATUS t_ms=24243 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=24293 cmd=status lf_to_ack_us=360
+STATUS t_ms=24293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+REJECT t_ms=24333 src=close_pin action=4 reason=STATE
+ACK t_ms=24353 cmd=status lf_to_ack_us=217
+STATUS t_ms=24353 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=24403 cmd=status lf_to_ack_us=217
+STATUS t_ms=24403 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=24453 cmd=status lf_to_ack_us=384
+STATUS t_ms=24463 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=24503 cmd=status lf_to_ack_us=698
+STATUS t_ms=24503 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=24553 cmd=status lf_to_ack_us=380
+STATUS t_ms=24563 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=24593 cmd=status lf_to_ack_us=360
+STATUS t_ms=24593 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=24653 cmd=status lf_to_ack_us=215
+STATUS t_ms=24653 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=24663 name=rfid ready=1 id=146
+ACK t_ms=24703 cmd=status lf_to_ack_us=214
+STATUS t_ms=24703 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=24743 cmd=status lf_to_ack_us=359
+STATUS t_ms=24743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=24803 cmd=status lf_to_ack_us=102
+STATUS t_ms=24803 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=24853 cmd=status lf_to_ack_us=295
+STATUS t_ms=24853 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=24893 device=sd code=8
+ACK t_ms=24893 cmd=status lf_to_ack_us=6036
+STATUS t_ms=24903 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=24943 cmd=status lf_to_ack_us=362
+STATUS t_ms=24943 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=25003 cmd=status lf_to_ack_us=790
+STATUS t_ms=25003 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=25053 cmd=status lf_to_ack_us=788
+STATUS t_ms=25053 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=25083 n=25 seq=0 state=READY rx_lost=0 drop=0 rf_fault=13 sd_fault=0 busy_pct=57 stack=740 heap=0
+ACK t_ms=25103 cmd=status lf_to_ack_us=209
+STATUS t_ms=25103 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=25153 cmd=status lf_to_ack_us=209
+STATUS t_ms=25153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=25203 cmd=status lf_to_ack_us=596
+STATUS t_ms=25203 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=25253 cmd=status lf_to_ack_us=75
+STATUS t_ms=25253 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=25293 cmd=status lf_to_ack_us=362
+STATUS t_ms=25293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=25353 cmd=status lf_to_ack_us=94
+STATUS t_ms=25353 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=25393 cmd=status lf_to_ack_us=362
+STATUS t_ms=25393 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=25453 cmd=status lf_to_ack_us=301
+STATUS t_ms=25453 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=25493 cmd=status lf_to_ack_us=361
+STATUS t_ms=25493 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+REJECT t_ms=25543 src=rfid reason=STORAGE_UNAVAILABLE
+ACK t_ms=25553 cmd=status lf_to_ack_us=2088
+STATUS t_ms=25553 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=25603 cmd=status lf_to_ack_us=11785
+STATUS t_ms=25603 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=25653 cmd=status lf_to_ack_us=13258
+STATUS t_ms=25693 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=25703 cmd=status lf_to_ack_us=15337
+STATUS t_ms=25743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=25753 cmd=status lf_to_ack_us=16776
+STATUS t_ms=25803 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=25843 cmd=status lf_to_ack_us=53923
+STATUS t_ms=25853 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=25903 name=sd ready=1
+FAULT t_ms=25993 device=sd code=3
+ACK t_ms=26003 cmd=status lf_to_ack_us=158874
+STATUS t_ms=26003 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=26053 cmd=status lf_to_ack_us=160402
+STATUS t_ms=26053 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=26103 n=26 seq=0 state=READY rx_lost=0 drop=0 rf_fault=13 sd_fault=0 busy_pct=58 stack=740 heap=0
+ACK t_ms=26153 cmd=status lf_to_ack_us=211671
+STATUS t_ms=26153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=26243 cmd=status lf_to_ack_us=245396
+STATUS t_ms=26253 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=26293 cmd=status lf_to_ack_us=255305
+STATUS t_ms=26303 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=26343 cmd=status lf_to_ack_us=257873
+STATUS t_ms=26353 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=26403 cmd=status lf_to_ack_us=259219
+STATUS t_ms=26403 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=26453 cmd=status lf_to_ack_us=219186
+STATUS t_ms=26453 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=26503 cmd=status lf_to_ack_us=212473
+STATUS t_ms=26543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=26553 cmd=status lf_to_ack_us=214543
+STATUS t_ms=26593 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=26603 cmd=status lf_to_ack_us=215908
+STATUS t_ms=26643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=26693 cmd=status lf_to_ack_us=253628
+STATUS t_ms=26703 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=26743 cmd=status lf_to_ack_us=255174
+STATUS t_ms=26753 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=26793 cmd=status lf_to_ack_us=256823
+STATUS t_ms=26803 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=26853 cmd=status lf_to_ack_us=259015
+STATUS t_ms=26853 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=26903 cmd=status lf_to_ack_us=260587
+STATUS t_ms=26903 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=26953 cmd=status lf_to_ack_us=262269
+STATUS t_ms=26993 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=27053 device=sd code=3
+ACK t_ms=27053 cmd=status lf_to_ack_us=313344
+STATUS t_ms=27093 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=27103 n=27 seq=0 state=READY rx_lost=0 drop=0 rf_fault=13 sd_fault=0 busy_pct=59 stack=740 heap=0
+ACK t_ms=27133 cmd=status lf_to_ack_us=344030
+STATUS t_ms=27143 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27153 cmd=status lf_to_ack_us=310389
+STATUS t_ms=27153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27183 cmd=status lf_to_ack_us=292164
+STATUS t_ms=27193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27223 cmd=status lf_to_ack_us=284204
+STATUS t_ms=27233 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27253 cmd=status lf_to_ack_us=258293
+STATUS t_ms=27253 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27283 cmd=status lf_to_ack_us=231885
+STATUS t_ms=27283 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27303 cmd=status lf_to_ack_us=208992
+STATUS t_ms=27303 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27333 cmd=status lf_to_ack_us=190083
+STATUS t_ms=27333 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27353 cmd=status lf_to_ack_us=183291
+STATUS t_ms=27353 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27383 cmd=status lf_to_ack_us=165086
+STATUS t_ms=27383 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27403 cmd=status lf_to_ack_us=133590
+STATUS t_ms=27403 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27433 cmd=status lf_to_ack_us=115682
+STATUS t_ms=27433 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27453 cmd=status lf_to_ack_us=83288
+STATUS t_ms=27453 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27483 cmd=status lf_to_ack_us=64983
+STATUS t_ms=27483 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27503 cmd=status lf_to_ack_us=33587
+STATUS t_ms=27503 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27533 cmd=status lf_to_ack_us=15081
+STATUS t_ms=27533 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27573 cmd=status lf_to_ack_us=694
+STATUS t_ms=27583 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27623 cmd=status lf_to_ack_us=692
+STATUS t_ms=27633 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27673 cmd=status lf_to_ack_us=699
+STATUS t_ms=27683 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27723 cmd=status lf_to_ack_us=597
+STATUS t_ms=27733 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27773 cmd=status lf_to_ack_us=697
+STATUS t_ms=27783 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27823 cmd=status lf_to_ack_us=996
+STATUS t_ms=27833 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+REJECT t_ms=27843 src=close_pin action=4 reason=STATE
+ACK t_ms=27873 cmd=status lf_to_ack_us=796
+STATUS t_ms=27883 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27923 cmd=status lf_to_ack_us=694
+STATUS t_ms=27933 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=27973 cmd=status lf_to_ack_us=693
+STATUS t_ms=27983 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=28023 cmd=status lf_to_ack_us=597
+STATUS t_ms=28033 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=28053 device=sd code=8
+ACK t_ms=28073 cmd=status lf_to_ack_us=1019
+STATUS t_ms=28083 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=28093 n=28 seq=0 state=READY rx_lost=0 drop=0 rf_fault=13 sd_fault=0 busy_pct=60 stack=740 heap=0
+ACK t_ms=28103 cmd=status lf_to_ack_us=379
+STATUS t_ms=28133 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=28143 cmd=status lf_to_ack_us=360
+STATUS t_ms=28143 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=28203 cmd=status lf_to_ack_us=274
+STATUS t_ms=28203 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=28243 cmd=status lf_to_ack_us=359
+STATUS t_ms=28243 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=28293 cmd=status lf_to_ack_us=364
+STATUS t_ms=28293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=28353 cmd=status lf_to_ack_us=267
+STATUS t_ms=28353 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=28393 cmd=status lf_to_ack_us=360
+STATUS t_ms=28393 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=28453 cmd=status lf_to_ack_us=249
+STATUS t_ms=28453 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=28493 cmd=status lf_to_ack_us=360
+STATUS t_ms=28493 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=28553 cmd=status lf_to_ack_us=261
+STATUS t_ms=28553 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=28603 cmd=status lf_to_ack_us=571
+STATUS t_ms=28603 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=28643 cmd=status lf_to_ack_us=361
+STATUS t_ms=28643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=28703 cmd=status lf_to_ack_us=269
+STATUS t_ms=28703 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=28743 cmd=status lf_to_ack_us=360
+STATUS t_ms=28743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=28793 cmd=status lf_to_ack_us=361
+STATUS t_ms=28793 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=28853 cmd=status lf_to_ack_us=257
+STATUS t_ms=28853 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=28893 cmd=status lf_to_ack_us=360
+STATUS t_ms=28893 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=28933 cmd=status lf_to_ack_us=381
+STATUS t_ms=28933 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=28993 cmd=status lf_to_ack_us=361
+STATUS t_ms=28993 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=29033 device=rfid code=3
+ACK t_ms=29043 cmd=status lf_to_ack_us=361
+STATUS t_ms=29043 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=29063 device=sd code=3
+BEAT t_ms=29063 n=29 seq=0 state=READY rx_lost=0 drop=0 rf_fault=14 sd_fault=0 busy_pct=60 stack=740 heap=0
+ACK t_ms=29103 cmd=status lf_to_ack_us=451
+STATUS t_ms=29103 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=29143 cmd=status lf_to_ack_us=360
+STATUS t_ms=29143 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=29203 cmd=status lf_to_ack_us=141
+STATUS t_ms=29203 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=29243 cmd=status lf_to_ack_us=360
+STATUS t_ms=29243 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=29303 cmd=status lf_to_ack_us=355
+STATUS t_ms=29303 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=29353 cmd=status lf_to_ack_us=256
+STATUS t_ms=29353 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=29393 cmd=status lf_to_ack_us=381
+STATUS t_ms=29403 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=29443 cmd=status lf_to_ack_us=386
+STATUS t_ms=29453 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=29493 cmd=status lf_to_ack_us=383
+STATUS t_ms=29503 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=29543 cmd=status lf_to_ack_us=382
+STATUS t_ms=29553 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=29593 cmd=status lf_to_ack_us=384
+STATUS t_ms=29603 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=29643 cmd=status lf_to_ack_us=385
+STATUS t_ms=29653 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=29703 cmd=status lf_to_ack_us=380
+STATUS t_ms=29713 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=29743 cmd=status lf_to_ack_us=384
+STATUS t_ms=29753 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=29793 cmd=status lf_to_ack_us=380
+STATUS t_ms=29803 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=29853 cmd=status lf_to_ack_us=383
+STATUS t_ms=29863 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=29903 cmd=status lf_to_ack_us=381
+STATUS t_ms=29913 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=29933 cmd=status lf_to_ack_us=379
+STATUS t_ms=29943 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=30003 cmd=status lf_to_ack_us=381
+STATUS t_ms=30013 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=30033 cmd=status lf_to_ack_us=379
+STATUS t_ms=30043 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=30063 name=rfid ready=1 id=146
+FAULT t_ms=30073 device=rfid code=3
+DEVICE t_ms=30083 name=sd ready=1
+FAULT t_ms=30103 device=sd code=3
+BEAT t_ms=30103 n=30 seq=0 state=READY rx_lost=0 drop=0 rf_fault=15 sd_fault=0 busy_pct=60 stack=740 heap=0
+ACK t_ms=30113 cmd=status lf_to_ack_us=22478
+STATUS t_ms=30123 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=30143 cmd=status lf_to_ack_us=380
+STATUS t_ms=30153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=30203 cmd=status lf_to_ack_us=383
+STATUS t_ms=30213 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=30243 cmd=status lf_to_ack_us=382
+STATUS t_ms=30253 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=30293 cmd=status lf_to_ack_us=382
+STATUS t_ms=30303 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=30343 cmd=status lf_to_ack_us=382
+STATUS t_ms=30353 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=30393 cmd=status lf_to_ack_us=381
+STATUS t_ms=30403 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=30453 cmd=status lf_to_ack_us=380
+STATUS t_ms=30463 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=30483 cmd=status lf_to_ack_us=379
+STATUS t_ms=30493 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=30543 cmd=status lf_to_ack_us=380
+STATUS t_ms=30553 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=30593 cmd=status lf_to_ack_us=384
+STATUS t_ms=30603 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=30643 cmd=status lf_to_ack_us=382
+STATUS t_ms=30653 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=30693 cmd=status lf_to_ack_us=382
+STATUS t_ms=30703 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=30743 cmd=status lf_to_ack_us=381
+STATUS t_ms=30753 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=30803 cmd=status lf_to_ack_us=381
+STATUS t_ms=30803 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=30843 cmd=status lf_to_ack_us=381
+STATUS t_ms=30853 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=30893 cmd=status lf_to_ack_us=379
+STATUS t_ms=30903 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=30953 cmd=status lf_to_ack_us=376
+STATUS t_ms=30953 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=30993 cmd=status lf_to_ack_us=381
+STATUS t_ms=31003 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=31053 cmd=status lf_to_ack_us=380
+STATUS t_ms=31063 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=31073 n=31 seq=0 state=READY rx_lost=0 drop=0 rf_fault=15 sd_fault=0 busy_pct=59 stack=740 heap=0
+ACK t_ms=31083 cmd=status lf_to_ack_us=379
+STATUS t_ms=31093 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=31113 name=rfid ready=1 id=146
+FAULT t_ms=31123 device=rfid code=3
+FAULT t_ms=31123 device=sd code=3
+ACK t_ms=31133 cmd=status lf_to_ack_us=379
+STATUS t_ms=31143 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=31193 cmd=status lf_to_ack_us=380
+STATUS t_ms=31203 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=31233 cmd=status lf_to_ack_us=379
+STATUS t_ms=31243 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=31293 cmd=status lf_to_ack_us=383
+STATUS t_ms=31303 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+REJECT t_ms=31333 src=close_pin action=4 reason=STATE
+ACK t_ms=31333 cmd=status lf_to_ack_us=379
+STATUS t_ms=31343 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=31383 cmd=status lf_to_ack_us=384
+STATUS t_ms=31393 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=31433 cmd=status lf_to_ack_us=381
+STATUS t_ms=31443 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=31493 cmd=status lf_to_ack_us=382
+STATUS t_ms=31503 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=31533 cmd=status lf_to_ack_us=381
+STATUS t_ms=31543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=31593 cmd=status lf_to_ack_us=366
+STATUS t_ms=31603 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=31643 cmd=status lf_to_ack_us=382
+STATUS t_ms=31653 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=31693 cmd=status lf_to_ack_us=383
+STATUS t_ms=31703 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=31733 cmd=status lf_to_ack_us=379
+STATUS t_ms=31743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=31793 cmd=status lf_to_ack_us=383
+STATUS t_ms=31803 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=31843 cmd=status lf_to_ack_us=384
+STATUS t_ms=31853 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=31893 cmd=status lf_to_ack_us=383
+STATUS t_ms=31903 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=31943 cmd=status lf_to_ack_us=384
+STATUS t_ms=31953 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=31983 cmd=status lf_to_ack_us=386
+STATUS t_ms=31993 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=32043 cmd=status lf_to_ack_us=383
+STATUS t_ms=32053 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=32063 n=32 seq=0 state=READY rx_lost=0 drop=0 rf_fault=16 sd_fault=0 busy_pct=58 stack=740 heap=0
+ACK t_ms=32093 cmd=status lf_to_ack_us=332
+STATUS t_ms=32103 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=32123 device=sd code=3
+ACK t_ms=32143 cmd=status lf_to_ack_us=381
+STATUS t_ms=32153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=32163 name=rfid ready=1 id=146
+FAULT t_ms=32183 device=rfid code=3
+ACK t_ms=32193 cmd=status lf_to_ack_us=381
+STATUS t_ms=32203 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=32253 cmd=status lf_to_ack_us=348
+STATUS t_ms=32263 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=32293 cmd=status lf_to_ack_us=380
+STATUS t_ms=32303 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=32353 cmd=status lf_to_ack_us=380
+STATUS t_ms=32363 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=32383 cmd=status lf_to_ack_us=383
+STATUS t_ms=32393 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=32453 cmd=status lf_to_ack_us=381
+STATUS t_ms=32463 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=32493 cmd=status lf_to_ack_us=381
+STATUS t_ms=32503 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=32533 cmd=status lf_to_ack_us=381
+STATUS t_ms=32543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=32593 cmd=status lf_to_ack_us=382
+STATUS t_ms=32603 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=32633 cmd=status lf_to_ack_us=379
+STATUS t_ms=32643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=32683 cmd=status lf_to_ack_us=381
+STATUS t_ms=32693 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=32743 cmd=status lf_to_ack_us=383
+STATUS t_ms=32753 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=32793 cmd=status lf_to_ack_us=384
+STATUS t_ms=32803 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=32843 cmd=status lf_to_ack_us=384
+STATUS t_ms=32853 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=32893 cmd=status lf_to_ack_us=384
+STATUS t_ms=32903 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=32943 cmd=status lf_to_ack_us=383
+STATUS t_ms=32953 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=32993 cmd=status lf_to_ack_us=383
+STATUS t_ms=33003 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=33043 cmd=status lf_to_ack_us=384
+STATUS t_ms=33053 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=33063 n=33 seq=0 state=READY rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=58 stack=740 heap=0
+ACK t_ms=33093 cmd=status lf_to_ack_us=332
+STATUS t_ms=33103 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=33123 device=sd code=3
+ACK t_ms=33143 cmd=status lf_to_ack_us=382
+STATUS t_ms=33153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=33193 cmd=status lf_to_ack_us=379
+STATUS t_ms=33203 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=33213 name=rfid ready=1 id=146
+REJECT t_ms=33253 src=rfid reason=STORAGE_UNAVAILABLE
+ACK t_ms=33293 cmd=status lf_to_ack_us=48526
+STATUS t_ms=33293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=33343 cmd=status lf_to_ack_us=57531
+STATUS t_ms=33353 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=33393 cmd=status lf_to_ack_us=37278
+STATUS t_ms=33393 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=33443 cmd=status lf_to_ack_us=53467
+STATUS t_ms=33443 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=33493 cmd=status lf_to_ack_us=57800
+STATUS t_ms=33503 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=33543 cmd=status lf_to_ack_us=37681
+STATUS t_ms=33543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=33593 cmd=status lf_to_ack_us=57890
+STATUS t_ms=33603 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=33643 cmd=status lf_to_ack_us=59334
+STATUS t_ms=33653 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=33693 cmd=status lf_to_ack_us=47347
+STATUS t_ms=33693 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=33743 cmd=status lf_to_ack_us=57891
+STATUS t_ms=33753 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=33793 cmd=status lf_to_ack_us=54174
+STATUS t_ms=33793 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=33843 cmd=status lf_to_ack_us=57895
+STATUS t_ms=33853 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=33893 cmd=status lf_to_ack_us=37977
+STATUS t_ms=33893 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=33943 cmd=status lf_to_ack_us=57885
+STATUS t_ms=33953 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=33993 cmd=status lf_to_ack_us=54171
+STATUS t_ms=33993 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=34043 cmd=status lf_to_ack_us=52658
+STATUS t_ms=34043 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=34093 cmd=status lf_to_ack_us=57792
+STATUS t_ms=34103 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=34133 name=sd ready=1
+FAULT t_ms=34183 device=sd code=3
+BEAT t_ms=34193 n=34 seq=0 state=READY rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=59 stack=740 heap=0
+ACK t_ms=34203 cmd=status lf_to_ack_us=108076
+STATUS t_ms=34223 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=34243 cmd=status lf_to_ack_us=102410
+STATUS t_ms=34243 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=34253 cmd=status lf_to_ack_us=59850
+STATUS t_ms=34273 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=34293 cmd=status lf_to_ack_us=44108
+STATUS t_ms=34293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=34303 cmd=status lf_to_ack_us=9743
+STATUS t_ms=34323 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=34343 cmd=status lf_to_ack_us=382
+STATUS t_ms=34353 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=34403 cmd=status lf_to_ack_us=381
+STATUS t_ms=34403 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=34443 cmd=status lf_to_ack_us=381
+STATUS t_ms=34453 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=34503 cmd=status lf_to_ack_us=382
+STATUS t_ms=34523 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=34543 cmd=status lf_to_ack_us=382
+STATUS t_ms=34553 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=34603 cmd=status lf_to_ack_us=380
+STATUS t_ms=34623 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=34653 cmd=status lf_to_ack_us=302
+STATUS t_ms=34653 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=34703 cmd=status lf_to_ack_us=362
+STATUS t_ms=34703 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=34743 cmd=status lf_to_ack_us=383
+STATUS t_ms=34753 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=34803 cmd=status lf_to_ack_us=381
+STATUS t_ms=34823 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+REJECT t_ms=34833 src=close_pin action=4 reason=STATE
+ACK t_ms=34843 cmd=status lf_to_ack_us=384
+STATUS t_ms=34853 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=34903 cmd=status lf_to_ack_us=382
+STATUS t_ms=34923 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=34953 cmd=status lf_to_ack_us=294
+STATUS t_ms=34953 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=34993 cmd=status lf_to_ack_us=384
+STATUS t_ms=35003 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=35053 cmd=status lf_to_ack_us=382
+STATUS t_ms=35073 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=35083 n=35 seq=0 state=READY rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=59 stack=740 heap=0
+ACK t_ms=35103 cmd=status lf_to_ack_us=4425
+STATUS t_ms=35103 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=35143 cmd=status lf_to_ack_us=383
+STATUS t_ms=35153 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=35193 name=sd ready=1
+FAULT t_ms=35243 device=sd code=3
+ACK t_ms=35253 cmd=status lf_to_ack_us=54609
+STATUS t_ms=35253 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=35293 cmd=status lf_to_ack_us=44796
+STATUS t_ms=35293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=35303 cmd=status lf_to_ack_us=9832
+STATUS t_ms=35323 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=35343 cmd=status lf_to_ack_us=379
+STATUS t_ms=35353 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=35403 cmd=status lf_to_ack_us=382
+STATUS t_ms=35423 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=35443 cmd=status lf_to_ack_us=382
+STATUS t_ms=35453 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=35503 cmd=status lf_to_ack_us=382
+STATUS t_ms=35523 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=35553 cmd=status lf_to_ack_us=294
+STATUS t_ms=35553 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=35603 cmd=status lf_to_ack_us=378
+STATUS t_ms=35623 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=35643 cmd=status lf_to_ack_us=383
+STATUS t_ms=35653 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=35703 cmd=status lf_to_ack_us=382
+STATUS t_ms=35723 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=35753 cmd=status lf_to_ack_us=313
+STATUS t_ms=35753 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=35793 cmd=status lf_to_ack_us=382
+STATUS t_ms=35803 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=35853 cmd=status lf_to_ack_us=383
+STATUS t_ms=35873 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=35903 cmd=status lf_to_ack_us=280
+STATUS t_ms=35903 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=35943 cmd=status lf_to_ack_us=382
+STATUS t_ms=35953 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=36003 cmd=status lf_to_ack_us=382
+STATUS t_ms=36103 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=36203 n=36 seq=0 state=READY rx_lost=0 drop=0 rf_fault=17 sd_fault=0 busy_pct=60 stack=740 heap=0
+REJECT t_ms=36753 src=rfid reason=STORAGE_UNAVAILABLE
+FAULT t_ms=37133 device=rfid code=3
+ACK t_ms=37133 cmd=status lf_to_ack_us=1083297
+STATUS t_ms=37143 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=37163 device=sd code=3
+BEAT t_ms=37163 n=37 seq=0 state=READY rx_lost=0 drop=0 rf_fault=18 sd_fault=0 busy_pct=61 stack=740 heap=0
+ACK t_ms=37173 cmd=status lf_to_ack_us=1074271
+STATUS t_ms=37183 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37193 cmd=status lf_to_ack_us=1048453
+STATUS t_ms=37203 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37223 cmd=status lf_to_ack_us=1015683
+STATUS t_ms=37223 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37233 cmd=status lf_to_ack_us=981518
+STATUS t_ms=37243 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37263 cmd=status lf_to_ack_us=956911
+STATUS t_ms=37263 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37273 cmd=status lf_to_ack_us=921721
+STATUS t_ms=37283 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37293 cmd=status lf_to_ack_us=892347
+STATUS t_ms=37303 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37323 cmd=status lf_to_ack_us=865678
+STATUS t_ms=37323 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37333 cmd=status lf_to_ack_us=834256
+STATUS t_ms=37343 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37363 cmd=status lf_to_ack_us=805907
+STATUS t_ms=37363 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37383 cmd=status lf_to_ack_us=775943
+STATUS t_ms=37383 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37403 cmd=status lf_to_ack_us=220668
+STATUS t_ms=37403 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37423 cmd=status lf_to_ack_us=232766
+STATUS t_ms=37423 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37433 cmd=status lf_to_ack_us=214904
+STATUS t_ms=37443 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37453 cmd=status lf_to_ack_us=192485
+STATUS t_ms=37463 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37483 cmd=status lf_to_ack_us=184064
+STATUS t_ms=37483 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37493 cmd=status lf_to_ack_us=158688
+STATUS t_ms=37503 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37523 cmd=status lf_to_ack_us=140662
+STATUS t_ms=37523 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37533 cmd=status lf_to_ack_us=117082
+STATUS t_ms=37543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37563 cmd=status lf_to_ack_us=105991
+STATUS t_ms=37563 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37583 cmd=status lf_to_ack_us=84126
+STATUS t_ms=37583 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37603 cmd=status lf_to_ack_us=62362
+STATUS t_ms=37603 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37613 cmd=status lf_to_ack_us=36516
+STATUS t_ms=37623 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37643 cmd=status lf_to_ack_us=27559
+STATUS t_ms=37643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37653 cmd=status lf_to_ack_us=1815
+STATUS t_ms=37663 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37683 cmd=status lf_to_ack_us=378
+STATUS t_ms=37693 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37723 cmd=status lf_to_ack_us=381
+STATUS t_ms=37733 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37773 cmd=status lf_to_ack_us=362
+STATUS t_ms=37773 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37813 cmd=status lf_to_ack_us=364
+STATUS t_ms=37813 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37853 cmd=status lf_to_ack_us=384
+STATUS t_ms=37863 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37893 cmd=status lf_to_ack_us=383
+STATUS t_ms=37903 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37913 cmd=export lf_to_ack_us=7980
+EXPORT t_ms=37913 result=UNAVAILABLE
+ACK t_ms=37933 cmd=status lf_to_ack_us=732
+STATUS t_ms=37933 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=37973 cmd=status lf_to_ack_us=362
+STATUS t_ms=37973 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=38013 cmd=status lf_to_ack_us=365
+STATUS t_ms=38013 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=38053 cmd=status lf_to_ack_us=382
+STATUS t_ms=38063 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=38073 n=38 seq=0 state=READY rx_lost=0 drop=0 rf_fault=18 sd_fault=0 busy_pct=61 stack=740 heap=0
+ACK t_ms=38083 cmd=status lf_to_ack_us=381
+STATUS t_ms=38093 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=38163 name=rfid ready=1 id=146
+FAULT t_ms=38173 device=rfid code=3
+FAULT t_ms=38183 device=sd code=3
+REJECT t_ms=38333 src=close_pin action=4 reason=STATE
+ACK t_ms=38333 cmd=status lf_to_ack_us=7079
+STATUS t_ms=38343 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=38363 cmd=status lf_to_ack_us=366
+STATUS t_ms=38363 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=38423 cmd=status lf_to_ack_us=240
+STATUS t_ms=38423 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=38443 cmd=status lf_to_ack_us=381
+STATUS t_ms=38453 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=38493 cmd=status lf_to_ack_us=382
+STATUS t_ms=38503 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=38533 cmd=status lf_to_ack_us=379
+STATUS t_ms=38543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=38583 cmd=status lf_to_ack_us=379
+STATUS t_ms=38593 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=38623 cmd=status lf_to_ack_us=365
+STATUS t_ms=38623 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=38663 cmd=status lf_to_ack_us=363
+STATUS t_ms=38663 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=38713 cmd=status lf_to_ack_us=365
+STATUS t_ms=38713 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=38733 cmd=status lf_to_ack_us=381
+STATUS t_ms=38743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=38793 cmd=status lf_to_ack_us=380
+STATUS t_ms=38803 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=38833 cmd=status lf_to_ack_us=812
+STATUS t_ms=38833 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=38873 cmd=status lf_to_ack_us=363
+STATUS t_ms=38873 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=38913 cmd=status lf_to_ack_us=363
+STATUS t_ms=38913 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=38953 cmd=status lf_to_ack_us=381
+STATUS t_ms=38963 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=39003 cmd=status lf_to_ack_us=380
+STATUS t_ms=39013 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=39043 cmd=status lf_to_ack_us=312
+STATUS t_ms=39043 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=39063 n=39 seq=0 state=READY rx_lost=0 drop=0 rf_fault=19 sd_fault=0 busy_pct=60 stack=740 heap=0
+ACK t_ms=39073 cmd=status lf_to_ack_us=383
+STATUS t_ms=39083 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=39183 device=sd code=3
+DEVICE t_ms=39213 name=rfid ready=1 id=146
+FAULT t_ms=39223 device=rfid code=3
+ACK t_ms=39293 cmd=status lf_to_ack_us=362
+STATUS t_ms=39293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=39333 cmd=status lf_to_ack_us=379
+STATUS t_ms=39333 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=39383 cmd=status lf_to_ack_us=363
+STATUS t_ms=39383 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=39423 cmd=status lf_to_ack_us=382
+STATUS t_ms=39433 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=39463 cmd=status lf_to_ack_us=385
+STATUS t_ms=39473 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=39503 cmd=status lf_to_ack_us=382
+STATUS t_ms=39513 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=39553 cmd=status lf_to_ack_us=382
+STATUS t_ms=39563 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=39593 cmd=status lf_to_ack_us=362
+STATUS t_ms=39593 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=39653 cmd=status lf_to_ack_us=227
+STATUS t_ms=39653 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=39693 cmd=status lf_to_ack_us=362
+STATUS t_ms=39693 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=39733 cmd=status lf_to_ack_us=379
+STATUS t_ms=39733 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=39773 cmd=status lf_to_ack_us=384
+STATUS t_ms=39783 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=39813 cmd=status lf_to_ack_us=384
+STATUS t_ms=39823 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=39863 cmd=status lf_to_ack_us=385
+STATUS t_ms=39873 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=39903 cmd=status lf_to_ack_us=228
+STATUS t_ms=39903 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=39943 cmd=status lf_to_ack_us=361
+STATUS t_ms=39943 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=40003 cmd=status lf_to_ack_us=613
+STATUS t_ms=40003 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=40033 cmd=status lf_to_ack_us=327
+STATUS t_ms=40033 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=40063 n=40 seq=0 state=READY rx_lost=0 drop=0 rf_fault=20 sd_fault=0 busy_pct=60 stack=740 heap=0
+ACK t_ms=40073 cmd=status lf_to_ack_us=383
+STATUS t_ms=40083 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=40193 name=sd ready=1
+FAULT t_ms=40213 device=sd code=3
+DEVICE t_ms=40263 name=rfid ready=1 id=146
+FAULT t_ms=40273 device=rfid code=3
+ACK t_ms=40253 cmd=status lf_to_ack_us=381
+STATUS t_ms=40273 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=40303 cmd=status lf_to_ack_us=108
+STATUS t_ms=40303 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=40343 cmd=status lf_to_ack_us=361
+STATUS t_ms=40343 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=40403 cmd=status lf_to_ack_us=800
+STATUS t_ms=40403 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=40443 cmd=status lf_to_ack_us=360
+STATUS t_ms=40443 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=40483 cmd=status lf_to_ack_us=380
+STATUS t_ms=40483 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=40533 cmd=status lf_to_ack_us=380
+STATUS t_ms=40533 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=40573 cmd=status lf_to_ack_us=386
+STATUS t_ms=40583 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=40613 cmd=status lf_to_ack_us=383
+STATUS t_ms=40623 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=40653 cmd=status lf_to_ack_us=380
+STATUS t_ms=40663 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=40703 cmd=status lf_to_ack_us=381
+STATUS t_ms=40713 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=40753 cmd=status lf_to_ack_us=380
+STATUS t_ms=40763 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=40793 cmd=status lf_to_ack_us=360
+STATUS t_ms=40793 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=40853 cmd=status lf_to_ack_us=214
+STATUS t_ms=40853 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=40893 cmd=status lf_to_ack_us=360
+STATUS t_ms=40893 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=40933 cmd=status lf_to_ack_us=378
+STATUS t_ms=40933 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=40973 cmd=status lf_to_ack_us=385
+STATUS t_ms=40983 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=41013 cmd=status lf_to_ack_us=383
+STATUS t_ms=41023 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=41063 n=41 seq=0 state=READY rx_lost=0 drop=0 rf_fault=21 sd_fault=0 busy_pct=59 stack=740 heap=0
+ACK t_ms=41073 cmd=status lf_to_ack_us=7289
+STATUS t_ms=41083 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=41223 device=sd code=3
+ACK t_ms=41223 cmd=status lf_to_ack_us=7495
+STATUS t_ms=41233 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=41253 cmd=status lf_to_ack_us=377
+STATUS t_ms=41263 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=41313 name=rfid ready=1 id=146
+FAULT t_ms=41323 device=rfid code=3
+ACK t_ms=41323 cmd=status lf_to_ack_us=7577
+STATUS t_ms=41333 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=41353 cmd=status lf_to_ack_us=378
+STATUS t_ms=41363 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=41403 cmd=status lf_to_ack_us=213
+STATUS t_ms=41403 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=41443 cmd=status lf_to_ack_us=361
+STATUS t_ms=41443 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=41513 cmd=status lf_to_ack_us=9969
+STATUS t_ms=41513 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=41533 cmd=status lf_to_ack_us=364
+STATUS t_ms=41533 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=41593 cmd=status lf_to_ack_us=359
+STATUS t_ms=41593 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=41633 cmd=status lf_to_ack_us=378
+STATUS t_ms=41633 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=41673 cmd=status lf_to_ack_us=380
+STATUS t_ms=41683 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=41713 cmd=status lf_to_ack_us=384
+STATUS t_ms=41723 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=41773 cmd=status lf_to_ack_us=381
+STATUS t_ms=41783 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=41813 cmd=status lf_to_ack_us=383
+STATUS t_ms=41823 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+REJECT t_ms=41833 src=close_pin action=4 reason=STATE
+ACK t_ms=41853 cmd=status lf_to_ack_us=364
+STATUS t_ms=41863 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=41903 cmd=status lf_to_ack_us=382
+STATUS t_ms=41913 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=41953 cmd=status lf_to_ack_us=381
+STATUS t_ms=41963 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=41993 cmd=status lf_to_ack_us=364
+STATUS t_ms=41993 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=42053 cmd=status lf_to_ack_us=207
+STATUS t_ms=42053 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=42063 n=42 seq=0 state=READY rx_lost=0 drop=0 rf_fault=22 sd_fault=0 busy_pct=59 stack=740 heap=0
+ACK t_ms=42173 cmd=status lf_to_ack_us=381
+STATUS t_ms=42183 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=42233 name=sd ready=1
+FAULT t_ms=42243 device=sd code=3
+ACK t_ms=42243 cmd=status lf_to_ack_us=10894
+STATUS t_ms=42253 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=42273 cmd=status lf_to_ack_us=382
+STATUS t_ms=42283 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=42313 cmd=status lf_to_ack_us=384
+STATUS t_ms=42323 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=42363 name=rfid ready=1 id=146
+FAULT t_ms=42373 device=rfid code=3
+ACK t_ms=42373 cmd=status lf_to_ack_us=7666
+STATUS t_ms=42383 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=42413 cmd=status lf_to_ack_us=383
+STATUS t_ms=42423 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=42453 cmd=status lf_to_ack_us=380
+STATUS t_ms=42463 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=42503 cmd=status lf_to_ack_us=380
+STATUS t_ms=42513 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=42553 cmd=status lf_to_ack_us=379
+STATUS t_ms=42563 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=42603 cmd=status lf_to_ack_us=379
+STATUS t_ms=42613 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=42643 cmd=status lf_to_ack_us=361
+STATUS t_ms=42643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=42703 cmd=status lf_to_ack_us=316
+STATUS t_ms=42703 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=42743 cmd=status lf_to_ack_us=360
+STATUS t_ms=42743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=42803 cmd=status lf_to_ack_us=296
+STATUS t_ms=42803 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=42843 cmd=status lf_to_ack_us=361
+STATUS t_ms=42843 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=42893 cmd=status lf_to_ack_us=363
+STATUS t_ms=42893 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=42933 cmd=status lf_to_ack_us=365
+STATUS t_ms=42933 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=42973 cmd=status lf_to_ack_us=382
+STATUS t_ms=42983 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=43023 cmd=status lf_to_ack_us=383
+STATUS t_ms=43033 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=43063 n=43 seq=0 state=READY rx_lost=0 drop=0 rf_fault=23 sd_fault=0 busy_pct=58 stack=740 heap=0
+ACK t_ms=43073 cmd=status lf_to_ack_us=382
+STATUS t_ms=43083 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=43173 cmd=status lf_to_ack_us=381
+STATUS t_ms=43183 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=43223 cmd=status lf_to_ack_us=382
+STATUS t_ms=43233 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=43253 device=sd code=3
+ACK t_ms=43263 cmd=status lf_to_ack_us=385
+STATUS t_ms=43273 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=43323 cmd=status lf_to_ack_us=383
+STATUS t_ms=43333 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=43363 cmd=status lf_to_ack_us=384
+STATUS t_ms=43373 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=43403 cmd=status lf_to_ack_us=383
+DEVICE t_ms=43413 name=rfid ready=1 id=146
+STATUS t_ms=43473 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=43483 cmd=status lf_to_ack_us=17370
+STATUS t_ms=43483 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=43523 device=rfid code=3
+ACK t_ms=43523 cmd=status lf_to_ack_us=7819
+STATUS t_ms=43533 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=43553 cmd=status lf_to_ack_us=307
+STATUS t_ms=43553 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=43603 cmd=status lf_to_ack_us=306
+STATUS t_ms=43603 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=43653 cmd=status lf_to_ack_us=379
+STATUS t_ms=43663 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=43703 cmd=status lf_to_ack_us=573
+STATUS t_ms=43703 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=43743 cmd=status lf_to_ack_us=360
+STATUS t_ms=43743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=43803 cmd=status lf_to_ack_us=571
+STATUS t_ms=43803 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=43843 cmd=status lf_to_ack_us=362
+STATUS t_ms=43843 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=43883 cmd=status lf_to_ack_us=380
+STATUS t_ms=43883 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=43943 cmd=status lf_to_ack_us=361
+STATUS t_ms=43943 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=43983 cmd=status lf_to_ack_us=364
+STATUS t_ms=43983 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=44023 cmd=status lf_to_ack_us=385
+STATUS t_ms=44033 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=44063 n=44 seq=0 state=READY rx_lost=0 drop=0 rf_fault=24 sd_fault=0 busy_pct=58 stack=740 heap=0
+ACK t_ms=44073 cmd=status lf_to_ack_us=383
+STATUS t_ms=44083 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=44163 cmd=status lf_to_ack_us=382
+STATUS t_ms=44173 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=44223 cmd=status lf_to_ack_us=382
+STATUS t_ms=44233 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=44253 device=sd code=8
+ACK t_ms=44263 cmd=status lf_to_ack_us=383
+STATUS t_ms=44273 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=44323 cmd=status lf_to_ack_us=385
+STATUS t_ms=44333 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=44363 cmd=status lf_to_ack_us=384
+STATUS t_ms=44373 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=44413 cmd=status lf_to_ack_us=384
+STATUS t_ms=44423 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=44453 cmd=status lf_to_ack_us=377
+STATUS t_ms=44463 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=44503 cmd=status lf_to_ack_us=378
+STATUS t_ms=44513 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=44563 name=rfid ready=1 id=146
+FAULT t_ms=44573 device=rfid code=3
+ACK t_ms=44553 cmd=status lf_to_ack_us=379
+STATUS t_ms=44573 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=44583 cmd=export lf_to_ack_us=14032
+EXPORT t_ms=44593 result=UNAVAILABLE
+ACK t_ms=44613 cmd=status lf_to_ack_us=383
+STATUS t_ms=44623 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=44653 cmd=status lf_to_ack_us=380
+STATUS t_ms=44663 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=44703 cmd=status lf_to_ack_us=381
+STATUS t_ms=44713 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=44753 cmd=status lf_to_ack_us=381
+STATUS t_ms=44763 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=44803 cmd=status lf_to_ack_us=378
+STATUS t_ms=44813 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=44853 cmd=status lf_to_ack_us=282
+STATUS t_ms=44853 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=44893 cmd=status lf_to_ack_us=362
+STATUS t_ms=44893 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=44953 cmd=status lf_to_ack_us=386
+STATUS t_ms=44953 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=44993 cmd=status lf_to_ack_us=364
+STATUS t_ms=44993 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=45053 cmd=status lf_to_ack_us=282
+STATUS t_ms=45053 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=45063 n=45 seq=0 state=READY rx_lost=0 drop=0 rf_fault=25 sd_fault=0 busy_pct=58 stack=740 heap=0
+ACK t_ms=45133 cmd=status lf_to_ack_us=364
+STATUS t_ms=45133 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=45193 cmd=status lf_to_ack_us=361
+STATUS t_ms=45193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=45233 cmd=status lf_to_ack_us=364
+STATUS t_ms=45233 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=45263 name=sd ready=1
+FAULT t_ms=45273 device=sd code=3
+ACK t_ms=45273 cmd=status lf_to_ack_us=383
+STATUS t_ms=45283 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+REJECT t_ms=45333 src=close_pin action=4 reason=STATE
+ACK t_ms=45333 cmd=status lf_to_ack_us=3155
+STATUS t_ms=45343 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=45383 cmd=status lf_to_ack_us=379
+STATUS t_ms=45383 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=45423 cmd=status lf_to_ack_us=383
+STATUS t_ms=45433 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=45483 cmd=status lf_to_ack_us=379
+STATUS t_ms=45483 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=45523 cmd=status lf_to_ack_us=383
+STATUS t_ms=45533 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=45573 cmd=status lf_to_ack_us=383
+STATUS t_ms=45583 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=45613 name=rfid ready=1 id=146
+FAULT t_ms=45623 device=rfid code=3
+ACK t_ms=45623 cmd=status lf_to_ack_us=7848
+STATUS t_ms=45633 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=45663 cmd=status lf_to_ack_us=383
+STATUS t_ms=45673 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=45723 cmd=status lf_to_ack_us=381
+STATUS t_ms=45733 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=45763 cmd=status lf_to_ack_us=385
+STATUS t_ms=45773 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=45823 cmd=status lf_to_ack_us=382
+STATUS t_ms=45833 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=45863 cmd=status lf_to_ack_us=384
+STATUS t_ms=45873 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=45903 cmd=status lf_to_ack_us=381
+STATUS t_ms=45913 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=45953 cmd=status lf_to_ack_us=381
+STATUS t_ms=45963 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=46003 cmd=status lf_to_ack_us=381
+STATUS t_ms=46013 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=46053 cmd=status lf_to_ack_us=381
+STATUS t_ms=46063 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=46073 n=46 seq=0 state=READY rx_lost=0 drop=0 rf_fault=26 sd_fault=0 busy_pct=57 stack=740 heap=0
+ACK t_ms=46133 cmd=status lf_to_ack_us=379
+STATUS t_ms=46133 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=46183 cmd=status lf_to_ack_us=378
+STATUS t_ms=46183 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=46223 cmd=status lf_to_ack_us=383
+STATUS t_ms=46233 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=46283 name=sd ready=1
+FAULT t_ms=46313 device=sd code=3
+ACK t_ms=46313 cmd=status lf_to_ack_us=39477
+STATUS t_ms=46323 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=46333 cmd=status lf_to_ack_us=5383
+STATUS t_ms=46333 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=46373 cmd=status lf_to_ack_us=381
+STATUS t_ms=46383 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=46433 cmd=status lf_to_ack_us=380
+STATUS t_ms=46433 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=46473 cmd=status lf_to_ack_us=384
+STATUS t_ms=46483 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=46533 cmd=status lf_to_ack_us=379
+STATUS t_ms=46533 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=46573 cmd=status lf_to_ack_us=381
+STATUS t_ms=46583 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=46613 cmd=status lf_to_ack_us=384
+STATUS t_ms=46623 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=46663 name=rfid ready=1 id=146
+REJECT t_ms=46703 src=rfid reason=STORAGE_UNAVAILABLE
+ACK t_ms=46743 cmd=status lf_to_ack_us=66594
+STATUS t_ms=46743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=46753 cmd=status lf_to_ack_us=41268
+STATUS t_ms=46783 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=46793 cmd=status lf_to_ack_us=27038
+STATUS t_ms=46793 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=46843 cmd=status lf_to_ack_us=23491
+STATUS t_ms=46843 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=46873 device=rfid code=3
+ACK t_ms=46873 cmd=status lf_to_ack_us=7507
+STATUS t_ms=46883 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=46913 cmd=status lf_to_ack_us=382
+STATUS t_ms=46923 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=46973 cmd=status lf_to_ack_us=379
+STATUS t_ms=46983 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=47003 cmd=status lf_to_ack_us=380
+STATUS t_ms=47013 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=47063 n=47 seq=0 state=READY rx_lost=0 drop=0 rf_fault=27 sd_fault=0 busy_pct=57 stack=740 heap=0
+ACK t_ms=47073 cmd=status lf_to_ack_us=7626
+STATUS t_ms=47083 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=47133 cmd=status lf_to_ack_us=381
+STATUS t_ms=47133 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=47173 cmd=status lf_to_ack_us=383
+STATUS t_ms=47183 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=47233 cmd=status lf_to_ack_us=380
+STATUS t_ms=47233 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=47273 cmd=status lf_to_ack_us=379
+STATUS t_ms=47283 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=47323 name=sd ready=1
+FAULT t_ms=47343 device=sd code=3
+ACK t_ms=47343 cmd=status lf_to_ack_us=27414
+STATUS t_ms=47353 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=47373 cmd=status lf_to_ack_us=382
+STATUS t_ms=47383 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=47413 cmd=status lf_to_ack_us=382
+STATUS t_ms=47423 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=47473 cmd=status lf_to_ack_us=381
+STATUS t_ms=47483 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=47523 cmd=status lf_to_ack_us=378
+STATUS t_ms=47533 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=47563 cmd=status lf_to_ack_us=383
+STATUS t_ms=47573 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=47623 cmd=status lf_to_ack_us=384
+STATUS t_ms=47633 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=47663 cmd=status lf_to_ack_us=382
+STATUS t_ms=47673 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=47723 cmd=status lf_to_ack_us=380
+STATUS t_ms=47733 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=47763 cmd=status lf_to_ack_us=383
+STATUS t_ms=47773 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=47823 cmd=status lf_to_ack_us=386
+STATUS t_ms=47833 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=47863 cmd=status lf_to_ack_us=383
+STATUS t_ms=47873 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=47913 name=rfid ready=1 id=146
+FAULT t_ms=47923 device=rfid code=3
+ACK t_ms=47903 cmd=status lf_to_ack_us=380
+STATUS t_ms=47923 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=47963 cmd=status lf_to_ack_us=384
+STATUS t_ms=47973 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=48003 cmd=status lf_to_ack_us=380
+STATUS t_ms=48013 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=48053 cmd=status lf_to_ack_us=382
+STATUS t_ms=48063 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=48073 n=48 seq=0 state=READY rx_lost=0 drop=0 rf_fault=28 sd_fault=0 busy_pct=57 stack=740 heap=0
+ACK t_ms=48133 cmd=status lf_to_ack_us=372
+STATUS t_ms=48133 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=48193 cmd=status lf_to_ack_us=364
+STATUS t_ms=48193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=48233 cmd=status lf_to_ack_us=358
+STATUS t_ms=48233 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=48283 cmd=status lf_to_ack_us=721
+STATUS t_ms=48283 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=48333 cmd=status lf_to_ack_us=381
+STATUS t_ms=48343 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=48363 name=sd ready=1
+FAULT t_ms=48403 device=sd code=3
+ACK t_ms=48403 cmd=status lf_to_ack_us=16890
+STATUS t_ms=48413 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=48433 cmd=status lf_to_ack_us=389
+STATUS t_ms=48443 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=48483 cmd=status lf_to_ack_us=814
+STATUS t_ms=48483 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=48533 cmd=status lf_to_ack_us=380
+STATUS t_ms=48543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=48573 cmd=status lf_to_ack_us=364
+STATUS t_ms=48573 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=48633 cmd=status lf_to_ack_us=891
+STATUS t_ms=48633 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=48673 cmd=status lf_to_ack_us=308
+STATUS t_ms=48673 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=48733 cmd=status lf_to_ack_us=815
+STATUS t_ms=48733 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=48773 cmd=status lf_to_ack_us=308
+STATUS t_ms=48773 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+REJECT t_ms=48833 src=close_pin action=4 reason=STATE
+ACK t_ms=48833 cmd=status lf_to_ack_us=7089
+STATUS t_ms=48843 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=48883 cmd=status lf_to_ack_us=710
+STATUS t_ms=48883 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=48923 cmd=status lf_to_ack_us=343
+STATUS t_ms=48923 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=48963 name=rfid ready=1 id=146
+FAULT t_ms=48973 device=rfid code=3
+ACK t_ms=48973 cmd=status lf_to_ack_us=3383
+STATUS t_ms=48983 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=49023 cmd=status lf_to_ack_us=361
+STATUS t_ms=49023 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=49063 n=49 seq=0 state=READY rx_lost=0 drop=0 rf_fault=29 sd_fault=0 busy_pct=57 stack=740 heap=0
+ACK t_ms=49073 cmd=status lf_to_ack_us=3486
+STATUS t_ms=49083 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=49133 cmd=status lf_to_ack_us=813
+STATUS t_ms=49133 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=49183 cmd=status lf_to_ack_us=382
+STATUS t_ms=49193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=49233 cmd=status lf_to_ack_us=960
+STATUS t_ms=49233 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=49283 cmd=status lf_to_ack_us=380
+STATUS t_ms=49293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=49333 cmd=status lf_to_ack_us=969
+STATUS t_ms=49333 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=49373 cmd=status lf_to_ack_us=359
+STATUS t_ms=49373 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=49413 name=sd ready=1
+FAULT t_ms=49423 device=sd code=3
+ACK t_ms=49433 cmd=status lf_to_ack_us=807
+STATUS t_ms=49433 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=49483 cmd=status lf_to_ack_us=807
+STATUS t_ms=49483 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=49523 cmd=status lf_to_ack_us=361
+STATUS t_ms=49523 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=49573 cmd=status lf_to_ack_us=381
+STATUS t_ms=49583 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=49623 cmd=status lf_to_ack_us=361
+STATUS t_ms=49623 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=49683 cmd=status lf_to_ack_us=797
+STATUS t_ms=49683 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=49723 cmd=status lf_to_ack_us=362
+STATUS t_ms=49723 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=49783 cmd=status lf_to_ack_us=700
+STATUS t_ms=49783 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=49823 cmd=status lf_to_ack_us=381
+STATUS t_ms=49833 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=49863 cmd=status lf_to_ack_us=383
+STATUS t_ms=49873 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=49923 cmd=status lf_to_ack_us=380
+STATUS t_ms=49933 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=49963 cmd=status lf_to_ack_us=384
+STATUS t_ms=49973 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=50013 name=rfid ready=1 id=146
+FAULT t_ms=50023 device=rfid code=3
+ACK t_ms=50023 cmd=status lf_to_ack_us=7582
+STATUS t_ms=50033 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=50063 n=50 seq=0 state=READY rx_lost=0 drop=0 rf_fault=30 sd_fault=0 busy_pct=56 stack=740 heap=0
+ACK t_ms=50073 cmd=status lf_to_ack_us=7184
+STATUS t_ms=50083 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=50133 cmd=status lf_to_ack_us=365
+STATUS t_ms=50133 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=50173 cmd=status lf_to_ack_us=383
+STATUS t_ms=50183 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=50223 cmd=status lf_to_ack_us=384
+STATUS t_ms=50233 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=50283 cmd=status lf_to_ack_us=382
+STATUS t_ms=50283 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=50323 cmd=status lf_to_ack_us=381
+STATUS t_ms=50333 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=50373 cmd=status lf_to_ack_us=379
+STATUS t_ms=50383 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=50433 name=sd ready=1
+FAULT t_ms=50443 device=sd code=3
+ACK t_ms=50443 cmd=status lf_to_ack_us=11195
+STATUS t_ms=50453 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=50473 cmd=status lf_to_ack_us=381
+STATUS t_ms=50483 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=50513 cmd=status lf_to_ack_us=384
+STATUS t_ms=50523 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=50573 cmd=status lf_to_ack_us=382
+STATUS t_ms=50583 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=50613 cmd=status lf_to_ack_us=385
+STATUS t_ms=50623 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=50673 cmd=status lf_to_ack_us=380
+STATUS t_ms=50683 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=50723 cmd=status lf_to_ack_us=384
+STATUS t_ms=50733 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=50763 cmd=status lf_to_ack_us=381
+STATUS t_ms=50773 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=50823 cmd=status lf_to_ack_us=379
+STATUS t_ms=50833 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=50863 cmd=status lf_to_ack_us=384
+STATUS t_ms=50873 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=50923 cmd=status lf_to_ack_us=381
+STATUS t_ms=50933 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=50973 cmd=status lf_to_ack_us=382
+STATUS t_ms=50983 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=51023 cmd=status lf_to_ack_us=380
+STATUS t_ms=51033 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=51063 name=rfid ready=1 id=146
+FAULT t_ms=51073 device=rfid code=3
+ACK t_ms=51073 cmd=status lf_to_ack_us=7671
+STATUS t_ms=51083 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=51093 n=51 seq=0 state=READY rx_lost=0 drop=0 rf_fault=31 sd_fault=0 busy_pct=56 stack=740 heap=0
+ACK t_ms=51103 cmd=export lf_to_ack_us=20784
+EXPORT t_ms=51113 result=UNAVAILABLE
+ACK t_ms=51133 cmd=status lf_to_ack_us=379
+STATUS t_ms=51133 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=51173 cmd=status lf_to_ack_us=382
+STATUS t_ms=51183 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=51223 cmd=status lf_to_ack_us=382
+STATUS t_ms=51233 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=51283 cmd=status lf_to_ack_us=382
+STATUS t_ms=51283 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=51323 cmd=status lf_to_ack_us=384
+STATUS t_ms=51333 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=51383 cmd=status lf_to_ack_us=379
+STATUS t_ms=51383 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=51423 cmd=status lf_to_ack_us=383
+STATUS t_ms=51433 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=51453 device=sd code=3
+ACK t_ms=51483 cmd=status lf_to_ack_us=379
+STATUS t_ms=51483 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=51523 cmd=status lf_to_ack_us=382
+STATUS t_ms=51533 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=51573 cmd=status lf_to_ack_us=382
+STATUS t_ms=51583 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=51633 cmd=status lf_to_ack_us=381
+STATUS t_ms=51633 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=51673 cmd=status lf_to_ack_us=383
+STATUS t_ms=51683 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=51733 cmd=status lf_to_ack_us=380
+STATUS t_ms=51733 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=51783 cmd=status lf_to_ack_us=675
+STATUS t_ms=51783 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=51823 cmd=status lf_to_ack_us=362
+STATUS t_ms=51823 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=51883 cmd=status lf_to_ack_us=959
+STATUS t_ms=51883 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=51923 cmd=status lf_to_ack_us=362
+STATUS t_ms=51923 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=51983 cmd=status lf_to_ack_us=675
+STATUS t_ms=51983 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=52033 cmd=status lf_to_ack_us=675
+STATUS t_ms=52033 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=52063 n=52 seq=0 state=READY rx_lost=0 drop=0 rf_fault=31 sd_fault=0 busy_pct=56 stack=740 heap=0
+ACK t_ms=52073 cmd=status lf_to_ack_us=3673
+STATUS t_ms=52083 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=52113 name=rfid ready=1 id=146
+FAULT t_ms=52123 device=rfid code=3
+ACK t_ms=52133 cmd=status lf_to_ack_us=766
+STATUS t_ms=52133 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=52183 cmd=status lf_to_ack_us=386
+STATUS t_ms=52193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=52233 cmd=status lf_to_ack_us=764
+STATUS t_ms=52233 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=52283 cmd=status lf_to_ack_us=380
+STATUS t_ms=52293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=52333 cmd=status lf_to_ack_us=1063
+STATUS t_ms=52333 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+REJECT t_ms=52343 src=close_pin action=4 reason=STATE
+ACK t_ms=52383 cmd=status lf_to_ack_us=762
+STATUS t_ms=52383 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=52433 cmd=status lf_to_ack_us=386
+STATUS t_ms=52443 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=52453 device=sd code=8
+ACK t_ms=52473 cmd=status lf_to_ack_us=361
+STATUS t_ms=52473 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=52533 cmd=status lf_to_ack_us=762
+STATUS t_ms=52533 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=52583 cmd=status lf_to_ack_us=378
+STATUS t_ms=52593 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=52623 cmd=status lf_to_ack_us=362
+STATUS t_ms=52623 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=52683 cmd=status lf_to_ack_us=844
+STATUS t_ms=52683 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=52733 cmd=status lf_to_ack_us=383
+STATUS t_ms=52743 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=52783 cmd=status lf_to_ack_us=842
+STATUS t_ms=52783 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=52833 cmd=status lf_to_ack_us=758
+STATUS t_ms=52833 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=52883 cmd=status lf_to_ack_us=382
+STATUS t_ms=52893 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=52933 cmd=status lf_to_ack_us=757
+STATUS t_ms=52933 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=52973 cmd=status lf_to_ack_us=361
+STATUS t_ms=52973 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=53033 cmd=status lf_to_ack_us=756
+STATUS t_ms=53033 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=53063 n=53 seq=0 state=READY rx_lost=0 drop=0 rf_fault=32 sd_fault=0 busy_pct=56 stack=740 heap=0
+ACK t_ms=53083 cmd=status lf_to_ack_us=968
+STATUS t_ms=53083 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=53133 cmd=status lf_to_ack_us=380
+STATUS t_ms=53143 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=53163 name=rfid ready=1 id=146
+FAULT t_ms=53173 device=rfid code=3
+ACK t_ms=53183 cmd=status lf_to_ack_us=755
+STATUS t_ms=53183 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=53233 cmd=status lf_to_ack_us=380
+STATUS t_ms=53243 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=53283 cmd=status lf_to_ack_us=754
+STATUS t_ms=53283 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=53333 cmd=status lf_to_ack_us=380
+STATUS t_ms=53343 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=53383 cmd=status lf_to_ack_us=753
+STATUS t_ms=53383 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=53433 cmd=status lf_to_ack_us=377
+STATUS t_ms=53443 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=53463 device=sd code=3
+ACK t_ms=53473 cmd=status lf_to_ack_us=381
+STATUS t_ms=53483 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=53533 cmd=status lf_to_ack_us=376
+STATUS t_ms=53543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=53583 cmd=status lf_to_ack_us=751
+STATUS t_ms=53583 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=53633 cmd=status lf_to_ack_us=378
+STATUS t_ms=53643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=53683 cmd=status lf_to_ack_us=750
+STATUS t_ms=53683 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=53723 cmd=status lf_to_ack_us=293
+STATUS t_ms=53723 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=53773 cmd=status lf_to_ack_us=380
+STATUS t_ms=53783 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=53833 cmd=status lf_to_ack_us=383
+STATUS t_ms=53843 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=53883 cmd=status lf_to_ack_us=832
+STATUS t_ms=53883 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=53933 cmd=status lf_to_ack_us=382
+STATUS t_ms=53943 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=53983 cmd=status lf_to_ack_us=831
+STATUS t_ms=53983 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=54023 cmd=status lf_to_ack_us=363
+STATUS t_ms=54023 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=54063 n=54 seq=0 state=READY rx_lost=0 drop=0 rf_fault=33 sd_fault=0 busy_pct=55 stack=740 heap=0
+ACK t_ms=54083 cmd=status lf_to_ack_us=830
+STATUS t_ms=54083 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=54133 cmd=status lf_to_ack_us=387
+STATUS t_ms=54143 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=54183 cmd=status lf_to_ack_us=830
+STATUS t_ms=54183 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+DEVICE t_ms=54213 name=rfid ready=1 id=146
+FAULT t_ms=54223 device=rfid code=3
+ACK t_ms=54233 cmd=status lf_to_ack_us=891
+STATUS t_ms=54233 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=54283 cmd=status lf_to_ack_us=380
+STATUS t_ms=54293 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=54323 cmd=status lf_to_ack_us=381
+STATUS t_ms=54333 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=54383 cmd=status lf_to_ack_us=380
+STATUS t_ms=54393 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=54423 cmd=status lf_to_ack_us=360
+STATUS t_ms=54423 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+FAULT t_ms=54463 device=sd code=3
+ACK t_ms=54483 cmd=status lf_to_ack_us=743
+STATUS t_ms=54483 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=54533 cmd=status lf_to_ack_us=379
+STATUS t_ms=54543 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=54583 cmd=status lf_to_ack_us=968
+STATUS t_ms=54583 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=54633 cmd=status lf_to_ack_us=381
+STATUS t_ms=54643 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=54673 cmd=status lf_to_ack_us=364
+STATUS t_ms=54673 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=54733 cmd=status lf_to_ack_us=740
+STATUS t_ms=54733 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=54783 cmd=status lf_to_ack_us=385
+STATUS t_ms=54793 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=54833 cmd=status lf_to_ack_us=839
+STATUS t_ms=54833 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0

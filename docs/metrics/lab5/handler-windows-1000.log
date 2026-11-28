@@ -1,0 +1,7 @@
+mkdir -p build/host5
+cc -std=gnu11 -O1 -g -pthread -DST_TICK_HZ=1000 -Itests/diagnostic -Ifirmware/AO -Ifirmware/Middlewares/QPC/include -Ifirmware/Middlewares/QPC/ports/freertos -Ifirmware/Middlewares/FreeRTOS/include -Itests/rtos-posix/Posix -Itests/rtos-posix/Posix/utils tests/diagnostic/handler_windows.c firmware/Middlewares/FreeRTOS/tasks.c firmware/Middlewares/FreeRTOS/queue.c firmware/Middlewares/FreeRTOS/list.c tests/rtos-posix/Posix/port.c tests/rtos-posix/Posix/utils/wait_for_event.c firmware/Middlewares/QPC/ports/freertos/qf_port.c firmware/Middlewares/QPC/src/qf/qep_hsm.c firmware/Middlewares/QPC/src/qf/qf_qact.c firmware/Middlewares/QPC/src/qf/qf_act.c firmware/Middlewares/QPC/src/qf/qf_dyn.c firmware/Middlewares/QPC/src/qf/qf_mem.c firmware/Middlewares/QPC/src/qf/qf_time.c firmware/Middlewares/QPC/src/qf/qf_ps.c -o build/host5/experiments-1000-handlers
+for mode in flash-block flash-poll bus-delay controller-busy; do timeout 6 build/host5/experiments-1000-handlers $mode || exit $?; done
+test=flash-block tick_hz=1000 flash_or_rtc_ticks=20 alarm_lag_ticks=19 request_lag_ticks=19 device_queue_peak=2 timer_1ms_ticks=1
+test=flash-poll tick_hz=1000 flash_or_rtc_ticks=20 alarm_lag_ticks=0 request_lag_ticks=0 device_queue_peak=3 timer_1ms_ticks=1
+test=bus-delay tick_hz=1000 flash_or_rtc_ticks=5 alarm_lag_ticks=4 request_lag_ticks=4 device_queue_peak=2 timer_1ms_ticks=1
+test=controller-busy tick_hz=1000 flash_or_rtc_ticks=30 alarm_lag_ticks=29 request_lag_ticks=29 device_queue_peak=2 timer_1ms_ticks=1

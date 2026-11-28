@@ -1,0 +1,13 @@
+mkdir -p build/host5
+cc -std=gnu11 -O1 -g -pthread -DST_TICK_HZ=1000 -Itests/diagnostic -Ifirmware/AO -Ifirmware/Middlewares/QPC/include -Ifirmware/Middlewares/QPC/ports/freertos -Ifirmware/Middlewares/FreeRTOS/include -Itests/rtos-posix/Posix -Itests/rtos-posix/Posix/utils tests/diagnostic/experiments.c firmware/Middlewares/FreeRTOS/tasks.c firmware/Middlewares/FreeRTOS/queue.c firmware/Middlewares/FreeRTOS/list.c tests/rtos-posix/Posix/port.c tests/rtos-posix/Posix/utils/wait_for_event.c firmware/Middlewares/QPC/ports/freertos/qf_port.c firmware/Middlewares/QPC/src/qf/qep_hsm.c firmware/Middlewares/QPC/src/qf/qf_qact.c firmware/Middlewares/QPC/src/qf/qf_act.c firmware/Middlewares/QPC/src/qf/qf_dyn.c firmware/Middlewares/QPC/src/qf/qf_mem.c firmware/Middlewares/QPC/src/qf/qf_time.c firmware/Middlewares/QPC/src/qf/qf_ps.c -o build/host5/experiments-1000
+for m in owner mutex blocking rtc split starve queue-strict queue-margin pool-strict pool-margin; do timeout 6 build/host5/experiments-1000 $m || exit $?; done
+mode=owner tick_hz=1000 time_ticks=55 service_ticks=19 deadline_lag_ticks=0 accepted=0 lost=0 medium_runs=24147 low_runs=12
+mode=mutex tick_hz=1000 time_ticks=55 service_ticks=17 deadline_lag_ticks=0 accepted=0 lost=0 medium_runs=24456 low_runs=0
+mode=blocking tick_hz=1000 time_ticks=55 service_ticks=19 deadline_lag_ticks=0 accepted=0 lost=0 medium_runs=23138 low_runs=0
+mode=rtc tick_hz=1000 time_ticks=55 service_ticks=0 deadline_lag_ticks=25 accepted=0 lost=0 medium_runs=21682 low_runs=0
+mode=split tick_hz=1000 time_ticks=55 service_ticks=0 deadline_lag_ticks=17 accepted=0 lost=0 medium_runs=22881 low_runs=13
+mode=starve tick_hz=1000 time_ticks=55 service_ticks=0 deadline_lag_ticks=0 accepted=0 lost=0 medium_runs=1 low_runs=0
+mode=queue-strict Q_onError module=qf_port id=630 tick=6
+mode=queue-margin tick_hz=1000 time_ticks=55 service_ticks=0 deadline_lag_ticks=0 accepted=3 lost=17 medium_runs=0 low_runs=0
+mode=pool-strict Q_onError module=qf_dyn id=630 tick=3
+mode=pool-margin tick_hz=1000 time_ticks=55 service_ticks=0 deadline_lag_ticks=0 accepted=0 lost=1 medium_runs=0 low_runs=0

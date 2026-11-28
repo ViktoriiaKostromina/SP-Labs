@@ -1,0 +1,50 @@
+{
+  "source_sha256": "63d614919242d41db882e6beb68c37a9fbcab5035f9d923500a6bb45b6b21df9",
+  "last_ns": 62178797250,
+  "commit_gate_n": 0,
+  "uart_commit_n": 0,
+  "adc_pulse_us": {
+    "n": 6131,
+    "min": 64.925,
+    "avg": 65.27941200456695,
+    "max": 67.675,
+    "p99": 67.625
+  },
+  "adc_period_us": {
+    "n": 6130,
+    "min": 728.75,
+    "avg": 10132.427014681893,
+    "max": 97348.675,
+    "p99": 23155.8
+  },
+  "unmatched_stimuli": {
+    "pause_pin": 0,
+    "close_pin": 0,
+    "rfid": 0
+  },
+  "overlap_buttons": 0,
+  "overlap_stimuli": {
+    "pause_pin": 0,
+    "close_pin": 0,
+    "rfid": 0
+  },
+  "button_reaction_us": {
+    "n": 0
+  },
+  "button_durable_us": {
+    "n": 0
+  },
+  "rf_reaction_us": {
+    "n": 0
+  },
+  "rf_durable_us": {
+    "n": 0
+  },
+  "commit_vcd_us": {
+    "n": 0
+  },
+  "commit_disagreement_us": {
+    "n": 0
+  },
+  "events": []
+}

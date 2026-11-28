@@ -1,0 +1,5 @@
+{"command": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\r", "last_beat_ms": 3057, "wall_s": 4.388651041983394}
+{"command": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB", "last_beat_ms": 4057, "wall_s": 5.4055166249745525}
+{"command": "selftest", "last_beat_ms": 5057, "wall_s": 6.405626791995019}
+{"command": "QSTAT", "last_beat_ms": 6057, "wall_s": 7.406607499986421}
+{"command": "TASKS", "last_beat_ms": 8057, "wall_s": 9.40549641699181}

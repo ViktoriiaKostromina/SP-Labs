@@ -1,0 +1,123 @@
+{
+  "entries": [
+    {
+      "seq": 1,
+      "action": 1,
+      "uid": "31112233",
+      "job": 3,
+      "state": 1,
+      "active_ms": 0,
+      "pause_ms": 0
+    },
+    {
+      "seq": 2,
+      "action": 2,
+      "uid": "31112233",
+      "job": 3,
+      "state": 2,
+      "active_ms": 140,
+      "pause_ms": 0
+    },
+    {
+      "seq": 3,
+      "action": 4,
+      "uid": "31112233",
+      "job": 3,
+      "state": 3,
+      "active_ms": 140,
+      "pause_ms": 1298
+    },
+    {
+      "seq": 4,
+      "action": 1,
+      "uid": "0419A7C34285D8",
+      "job": 3,
+      "state": 1,
+      "active_ms": 0,
+      "pause_ms": 0
+    },
+    {
+      "seq": 5,
+      "action": 2,
+      "uid": "0419A7C34285D8",
+      "job": 3,
+      "state": 2,
+      "active_ms": 532,
+      "pause_ms": 0
+    },
+    {
+      "seq": 6,
+      "action": 4,
+      "uid": "0419A7C34285D8",
+      "job": 3,
+      "state": 3,
+      "active_ms": 532,
+      "pause_ms": 4500
+    },
+    {
+      "seq": 7,
+      "action": 1,
+      "uid": "0419A7C34285D8",
+      "job": 3,
+      "state": 1,
+      "active_ms": 0,
+      "pause_ms": 0
+    },
+    {
+      "seq": 8,
+      "action": 2,
+      "uid": "0419A7C34285D8",
+      "job": 3,
+      "state": 2,
+      "active_ms": 4330,
+      "pause_ms": 0
+    },
+    {
+      "seq": 9,
+      "action": 4,
+      "uid": "0419A7C34285D8",
+      "job": 3,
+      "state": 3,
+      "active_ms": 4330,
+      "pause_ms": 167
+    },
+    {
+      "seq": 10,
+      "action": 1,
+      "uid": "31112233",
+      "job": 3,
+      "state": 1,
+      "active_ms": 0,
+      "pause_ms": 0
+    },
+    {
+      "seq": 11,
+      "action": 2,
+      "uid": "31112233",
+      "job": 3,
+      "state": 2,
+      "active_ms": 192,
+      "pause_ms": 0
+    },
+    {
+      "seq": 12,
+      "action": 4,
+      "uid": "31112233",
+      "job": 3,
+      "state": 3,
+      "active_ms": 192,
+      "pause_ms": 843
+    },
+    {
+      "seq": 13,
+      "action": 1,
+      "uid": "0419A7C34285D8",
+      "job": 3,
+      "state": 1,
+      "active_ms": 0,
+      "pause_ms": 0
+    }
+  ],
+  "bad_tail": null,
+  "image_sha256": "02aaa9ae8983964b5a8afb15205c8606cb62c43453a8ad2236cd4469b550db5c"
+}

@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "63_ASCII_received": true,
+    "unknown_rejected": true,
+    "64_ASCII_discarded": true,
+    "selftest_after_discard": true,
+    "QSTAT": true,
+    "TASKS": false,
+    "STACK": false
+  },
+  "verified": false,
+  "elapsed_ms": 7000,
+  "rx_lost": 1
+}

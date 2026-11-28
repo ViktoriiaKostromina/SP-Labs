@@ -1,0 +1,26 @@
+{
+  "valid_capture": true,
+  "errors": [],
+  "boot": [
+    {
+      "product": "ShiftToken",
+      "lab": "5",
+      "build": "shift-ao-1",
+      "t_ms": "56"
+    }
+  ],
+  "devices_ms": {
+    "rfid": 65,
+    "first_adc_sample_ms": 67.2325
+  },
+  "recover_ms": 141,
+  "full_ready_ms": 141,
+  "wall_s": 3.4424236250051763,
+  "method": "MCU RFID ready and end of SD scan, first ADC sample edge from VCD",
+  "evidence_sha256": {
+    "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+    "signals.vcd": "68b7f65d28dabf910a68926e7bb894ac6fdf12c67abbbc601314f0a6dfe72387",
+    "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+    "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+  }
+}

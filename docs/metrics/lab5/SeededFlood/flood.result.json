@@ -1,0 +1,208 @@
+{
+  "scenario": "flood",
+  "target_ms": 20000,
+  "elapsed_ms": 34000,
+  "first_ms": 1057,
+  "after_recovery": true,
+  "recovered_at_ms": 34736,
+  "export_records": 2,
+  "last_ms": 35057,
+  "wall_s": 44.94558987498749,
+  "started_utc": "2026-11-26T22:05:04.631542+00:00",
+  "finished_utc": "2026-11-26T22:05:49.577305+00:00",
+  "valid_capture": false,
+  "errors": [
+    "Broken heartbeat continuity",
+    "Missing timing/memory telemetry",
+    "Missing per-task/OS telemetry"
+  ],
+  "input": {
+    "mode": 1,
+    "trace": true,
+    "bench": false,
+    "quiet_uart": false,
+    "port": 48573,
+    "probes": {
+      "0": "nucleo:PA1",
+      "1": "nucleo:PA6",
+      "2": "nucleo:PA7",
+      "3": "nucleo:PA9",
+      "4": "nucleo:PA10",
+      "5": "nucleo:PA2",
+      "6": "fixture:PRESENT",
+      "7": "nucleo:PA11"
+    },
+    "sha256": {
+      "diagram.json": "13b84ca0e0564b9a191ab494cc185f262f7757f7aeff46006e3dc1600ef4b3f1",
+      "shift-fixture.chip.wasm": "ab046b837abb86b66ebebf63fbe11d934e452a716210e443ed5bf4942b6f60d7",
+      "firmware.elf": "7ab0d4753e5d7012bb83e0234b202b80caccb8f685f8983ad3423b02318f030a",
+      "journal.img": "c965e60013a1518090bbb873b80970feff9689286e809344e17f8ad5c221d78c",
+      "firmware.hex": "81431e1859fc5fab94b346095af13c661e5a668c77d960825133bdb330618836",
+      "firmware.bin": "d32515ae663c7f64951ff36dd1114f9ca436ae0e6080c4dfb93fb952f43f216a",
+      "shift-fixture.chip.json": "47610b01fe6a3ed832e69212e7b0107347e437988ad92da246d4fc18e9008db5",
+      "wokwi.toml": "5d2b22b8f01da1f018154c06347ecf25bb28eac15ea49a0e19f8b100a288eef9",
+      ".vscode/settings.json": "027efd17cbdfb9d310a03f4cbe8c68badfc27107204a6a0a22487837af882bc9"
+    },
+    "tick_trace": false,
+    "seed_path": "docs/metrics/lab3/S3/journal.img.gz"
+  },
+  "boot": [
+    {
+      "product": "ShiftToken",
+      "lab": "5",
+      "build": "shift-ao-1",
+      "t_ms": "56"
+    }
+  ],
+  "heartbeat_count": 35,
+  "heartbeat_gap_ms": {
+    "n": 34,
+    "min": 1000,
+    "avg": 1000,
+    "max": 1000,
+    "p99": 1000
+  },
+  "final_beat": {
+    "t_ms": 35057,
+    "n": 35,
+    "seq": 78,
+    "state": "CLOSED",
+    "rx_lost": 0,
+    "drop": 0,
+    "rf_fault": 17,
+    "sd_fault": 0,
+    "busy_pct": 24,
+    "stack": 524,
+    "heap": 0
+  },
+  "records": 78,
+  "bad_tail": null,
+  "commits": [],
+  "stats": {},
+  "mem": null,
+  "qstats": [],
+  "os_tasks": {},
+  "os_state": null,
+  "tx_counts": {
+    "export": 1,
+    "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n": 1
+  },
+  "rx_ack_n": 37,
+  "faults": [
+    {
+      "t_ms": "3407",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "5059",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "7707",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "9557",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "11407",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "13207",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "15107",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "17007",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "18857",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "21007",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "22557",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "24107",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "25657",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "27207",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "28757",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "30657",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "32007",
+      "device": "rfid",
+      "code": "3"
+    }
+  ],
+  "recovery": [
+    "RECOVER t_ms=34736 seq=78 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=2273 pause_ms=0"
+  ],
+  "ack_us": {
+    "n": 37,
+    "min": 630,
+    "avg": 5362.594594594595,
+    "max": 12298,
+    "p99": 12298
+  },
+  "store_us": {
+    "n": 0
+  },
+  "export_us": {
+    "n": 0
+  },
+  "cpu_busy_pct": {
+    "n": 35,
+    "min": 21,
+    "avg": 27.085714285714285,
+    "max": 83,
+    "p99": 83
+  },
+  "evidence_sha256": {
+    "uart.raw": "d3fe59ce176393a161079d8a7b9f61b70146eae6b5b138b51b2236b4029713fd",
+    "tx.jsonl": "494872d9749cfa8800b71b9699f48ea99e22def2b488adcccc7893fd707e3890",
+    "signals.vcd": "dcc4b786f528782bbda25f93928c9f5c97c8ae6fd3c6852b7b6a9d78fb845f35",
+    "journal.img": "c965e60013a1518090bbb873b80970feff9689286e809344e17f8ad5c221d78c",
+    "journal.result.json": "e2ec87ef3edde8eeca901f3b4fffc7973181fbaf9d431e5ea4ac47bfe11ae4bc"
+  }
+}

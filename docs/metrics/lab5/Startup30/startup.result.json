@@ -1,0 +1,577 @@
+{
+  "variant": "qpc",
+  "requested": 30,
+  "trials": [
+    {
+      "trial": 1,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/01",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "4220811e76e1209d6a641213ec80d13f058eb151e9b601fa328d83e90ef96b62",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 2,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/02",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "a5fe0535f80161fb59daa18a6a3fc8209609f5ca67b537f5ac274d6e2eb1749d",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 3,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/03",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "68b7f65d28dabf910a68926e7bb894ac6fdf12c67abbbc601314f0a6dfe72387",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 4,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/04",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "9a41cb1996769ff36b19616c14c4f8a126427468b8fb47b45e8ad7c0e01921ea",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 5,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/05",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "997c9c30a2b8bc6166bf0ef0aa49252034e37cdf36756d0623ffd4817b2650b6",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 6,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/06",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "04052d23965f20c97d790748cdbe4d7a6fb6a62f9fd2a8a7acbea9d6cba8eede",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 7,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/07",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "13f1cafe215f112b753bbec5242b35b92d799de406931c11e282c9939b6efa02",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 8,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/08",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "1a36ad0525d18cf35f81c0fb090ea1a682b02b34750ef9332317c1a8c32bb59f",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 9,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/09",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "e4cfba78ded5ca17e1ca741dcd78764f5122c17d9b4df6586bc16ac3475703e1",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 10,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/10",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "6d8853db603e37cf8a197fa0ed8006c7cfbf30aec38c6066148cf2f5146f93e0",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 11,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/11",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "4031a3cd2691536172dd9265c30d09d6d3d0f0c9015c85f4213fb11101731461",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 12,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/12",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "fc8de1ed5b05e27006c8c23815fda1c58a49d44593fab2f2e4cf46bc792e589b",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 13,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/13",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "fcf4c831f96e2c64ef59abbcc4c985ab8809a9ad4d2214ac649ab55560b2769c",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 14,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/14",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "4415af3e34f12b79ee889db299b8b5d635851492442b67ec85954ed6627d0eac",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 15,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/15",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "9dffe9ee48387364f1d8224df28d5bdfddef8d02ec0182f8aaa8eaa8deec6f39",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 16,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/16",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "fbece6ff4b136890bea05fd6e9c34cd8c25c882ba5928346984acde8d0ca3ff3",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 17,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/17",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "553b7e5d193e1e8e8eeff3607c37f07a3557eea14144c7a7558ee7b9fb9acf9b",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 18,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/18",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "d87ed86e14d3f43790b50b81817229ba12390b72f8d09f273b1c4345e4525167",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 19,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/19",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "e09bb2e6466536aed55de4b2cf4c41e0f0e66c7b81ac8997997cd59dfea5506b",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 20,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/20",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "764f703bb2fd9c9575ab215f22c7ff49f593a5a108c0ad2660ab2687b33bd049",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 21,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/21",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "df94af7a06f388a3452d081a6b8101f7ce284c4dc44e8eee14dd2b97f1f2b6a1",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 22,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/22",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "9efbacc6f9b8e65a224154749f0c0c4fd42783662e5c4c267505c0f617420743",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 23,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/23",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "71e2c3bcc2597216fbd11dafed3c0032e11b3b3d3f2fc08629c6424cbd62d860",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 24,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/24",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "3aec68071d3eb23a893463fb722f78e77af5f07302ab9ab01e9affaf5c9c2062",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 25,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/25",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "b947ea67d6015d3d9b6f8ea3297a12267bf80fa3220d49cf2548f6885ff3e89b",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 26,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/26",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "73bc5717bc0a571e433a6ed4778f8c9f8535bbbe520d20960ee40de5b0475fd4",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 27,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/27",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "a12c87af72e5efc69a461a525bedceee2bb7a61b166618176c0473d52a5c91e0",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 28,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/28",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "728e4744ed87a7b31497fd8f5bf8585f2f486a898df561c3ae5bf8f4dac91904",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 29,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/29",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "d01da0350fabf55568ec5188a1682210a2ea850b157c34469960639f24a1ec52",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    },
+    {
+      "trial": 30,
+      "collector_exit": 0,
+      "valid_capture": true,
+      "devices_ms": {
+        "rfid": 65,
+        "first_adc_sample_ms": 67.2325
+      },
+      "full_ready_ms": 141,
+      "build_id": "shift-ao-1",
+      "start_error": null,
+      "path": "trials/30",
+      "evidence_sha256": {
+        "uart.raw": "f0fdacff16a081e12d698e81c5c89a6e95a2c0e770b0ea790401b784e22aae99",
+        "signals.vcd": "35190c68f2ce08f2d6175b2862f80ae044dde6cef489758d561f696ca9787fe8",
+        "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+        "input.json": "f1c4c370fb0cd509daa2acf57140d96ac0837dd5dc21fd4593025d02e18b9a40"
+      }
+    }
+  ],
+  "method": "native Start/Stop and disposal of owned stopped simulator tab; same identified ELF; fresh private8MiB SD/raw/VCD per start"
+}
