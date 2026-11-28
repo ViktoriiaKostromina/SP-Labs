@@ -1,0 +1,158 @@
+{
+  "docs/metrics/lab3/S1/uart.raw.gz": {
+    "sha256_raw": "ee4550f5f8d82d46d44314eb8f696a6ad89946b49da3ec624d193b9a9f0cd1e7",
+    "sha256_gzip": "955f6dc15192bf1c4f822120b60e0f3b263669211d8c146194e3102fa526d676"
+  },
+  "docs/captures/lab3/S1.vcd.gz": {
+    "sha256_raw": "63d614919242d41db882e6beb68c37a9fbcab5035f9d923500a6bb45b6b21df9",
+    "sha256_gzip": "7f146c67e741a4c34137ddcac9b88e837a3c6646b4bf9dce695c3a86f4fcf64b"
+  },
+  "docs/metrics/lab3/S1/journal.img.gz": {
+    "sha256_raw": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+    "sha256_gzip": "59c3ceb764d440dc99fc10d3bef8f2c1a058d98b94b6b7d342d9941dc7d29c4d"
+  },
+  "docs/metrics/lab3/S3/uart.raw.gz": {
+    "sha256_raw": "99550c6844b5ab83f36102dd5af0f821ca6379a30e517be42936a986e125fa02",
+    "sha256_gzip": "d6fc19b8e50a2b0a1531fbd3e7133e97300467cc84b35f0bfecb5de745827e96"
+  },
+  "docs/captures/lab3/S3.vcd.gz": {
+    "sha256_raw": "98359d819492eee70760f3abb31221bd7d207c7e7015e20284a43dfa2f5593f5",
+    "sha256_gzip": "6fd8d3f11ba6666db44e508c4c34dc9598df42f081b63c3112c60d0fc631a3fe"
+  },
+  "docs/metrics/lab3/S3/journal.img.gz": {
+    "sha256_raw": "c965e60013a1518090bbb873b80970feff9689286e809344e17f8ad5c221d78c",
+    "sha256_gzip": "3059c21646b41ef149a18058841ee1ddb97179c747daa6bf060b51745171c885"
+  },
+  "docs/metrics/lab3/S2-rehearsal/uart.raw.gz": {
+    "sha256_raw": "dbb5c238d63bef46b8707f79e00e79a49eb93b6f1141ebd89e9595c6e2819928",
+    "sha256_gzip": "0d1b372ca4098b164b48ebce2a1fcf6d759d5eb74e11970d2199ca5c3be5d2b8"
+  },
+  "docs/captures/lab3/S2-rehearsal.vcd.gz": {
+    "sha256_raw": "7f6f1c797fd5a7fbca92cd19ed82cbf94fd02a3fdafcb3fd7fad5f3bf629d50e",
+    "sha256_gzip": "93ede86404a7e86ba9dfbbd496cec983f1fce75470168c9dc264abc42bcc692d"
+  },
+  "docs/metrics/lab3/S2-rehearsal/journal.img.gz": {
+    "sha256_raw": "0888a30a0aea8267bdc3cf6cb4dfbc0bef50b7185460553b41676580917765ca",
+    "sha256_gzip": "23a8045973b578b933610889c50fc98e2923b6640560f3715853cad8329f475e"
+  },
+  "docs/metrics/lab3/fault/uart.raw.gz": {
+    "sha256_raw": "35d5e3857ce523e6a8a9e1d226bb7b180c045ad756018bc3fb48010745792d29",
+    "sha256_gzip": "13d1663d28b9433b35cbcb1d7ca3f62a2e3176fed400afeb2b146230cc230e60"
+  },
+  "docs/captures/lab3/fault.vcd.gz": {
+    "sha256_raw": "9c4361ca2f7cb0f57847875431092815578bd73b33810a8bcaa1e2492a63173b",
+    "sha256_gzip": "6fa40941cbf23331e10b6cefe7bb172041a93482f47a9424f2d599ba58ab9cc3"
+  },
+  "docs/metrics/lab3/fault/journal.img.gz": {
+    "sha256_raw": "45349858ee65af0517289932eb9c77d2e29a6cbbe795cedd40323cf2560e73fc",
+    "sha256_gzip": "bb1383f6910bd51f24e0f3c77ad96705c988433fde30e92526faeed4c6b5956c"
+  },
+  "docs/metrics/lab3/recover/uart.raw.gz": {
+    "sha256_raw": "9d2f26c99d99d236857598b5662eac10b8e4979aad847eeaaf5bcdf28bc3b32d",
+    "sha256_gzip": "8dda03fe00f738a0489316f53309c327fd775e737cdbc24ce0f4a9c9ed884395"
+  },
+  "docs/captures/lab3/recover.vcd.gz": {
+    "sha256_raw": "4b35c40161520d7295143d5741997adb395f74eed1e42836fb2933efc9451ffa",
+    "sha256_gzip": "f9bfd043926b4a1c18509ec6d08d5766eb8795c78a184e39fcac3d26c0c56c2e"
+  },
+  "docs/metrics/lab3/recover/journal.img.gz": {
+    "sha256_raw": "9c0e8779f8e87fcaffefdeb49822f3d63ea2dac57993afa896630bd34ab5ee6c",
+    "sha256_gzip": "311f2ec4893f7cecd9a273eb15959b1d803eaaf86bcd78e680038cdef7b43c2b"
+  },
+  "docs/metrics/lab3/boundary/uart.raw.gz": {
+    "sha256_raw": "c0f603ba2839f10311dfaaf9c5bf7a632b4cca1ff0dc5a53e8e112ae3b3815c7",
+    "sha256_gzip": "62e2aceb5d473bcb7b99f7762f237e168b0090c126ac8d9125bd9216d05afa15"
+  },
+  "docs/captures/lab3/boundary.vcd.gz": {
+    "sha256_raw": "b0faf70ec888a4f5e5c3f58e2bc1603730b9152194567d2cab7ef69c3f308556",
+    "sha256_gzip": "e9f4820e70d0f216da540b0907bd98d012b33a730ac51dcfe5020a318a572261"
+  },
+  "docs/metrics/lab3/boundary/journal.img.gz": {
+    "sha256_raw": "c965e60013a1518090bbb873b80970feff9689286e809344e17f8ad5c221d78c",
+    "sha256_gzip": "3059c21646b41ef149a18058841ee1ddb97179c747daa6bf060b51745171c885"
+  },
+  "docs/metrics/lab3/flood/uart.raw.gz": {
+    "sha256_raw": "a1d4eebc15d5ce651373f7d69dc5390231b11342fa4ded3dd8d98e59cb37b1e2",
+    "sha256_gzip": "a90a4720207e32f8692fedb399ec04488f9da3ca4612ee93da7a967047a8f99b"
+  },
+  "docs/captures/lab3/flood.vcd.gz": {
+    "sha256_raw": "ae489c95c45dc1cdf25fc67458e692125ac4ae6f7445116968865232b1030411",
+    "sha256_gzip": "d0810db66fe030ac46dfe9532a9d3c8beb9d057ddffb0f12a2c461efeb83b25a"
+  },
+  "docs/metrics/lab3/flood/journal.img.gz": {
+    "sha256_raw": "c965e60013a1518090bbb873b80970feff9689286e809344e17f8ad5c221d78c",
+    "sha256_gzip": "3059c21646b41ef149a18058841ee1ddb97179c747daa6bf060b51745171c885"
+  },
+  "docs/metrics/lab3/commands/uart.raw.gz": {
+    "sha256_raw": "9929afb4676cb74632407151785255c9b5dbf01aa48412e6ce0eb18ee2835aa4",
+    "sha256_gzip": "eac807786eb0c33de8704e8642d61cc0b894ae906ab07b9d9ef8ae7e460c7bf5"
+  },
+  "docs/captures/lab3/commands.vcd.gz": {
+    "sha256_raw": "cff97b6418d173e293583724a10082958a9e90e41f23f878a749b644c38ade56",
+    "sha256_gzip": "f816e904ae5ca67b224eee07c2e8a6c1e7a07c482f66eb29c4ad91e023010cf2"
+  },
+  "docs/metrics/lab3/commands/journal.img.gz": {
+    "sha256_raw": "ce426abad8ea0c81419eab19290e7af7c2466387e071a53b9f7ee6143c085f96",
+    "sha256_gzip": "5c82564cff4dbc73514fd73d0c51ee0412f75ebc6010b8e452176538ca3b97dd"
+  },
+  "docs/metrics/lab3/export-only/uart.raw.gz": {
+    "sha256_raw": "549fa3ef05acb102ce33a22cc0a3b16ec12d553cb51c49dd81d0205a9da7cb52",
+    "sha256_gzip": "a474115041d37bc15825e5acb2b1fb5e22e4b65af01a16c65285eb3376e9935e"
+  },
+  "docs/captures/lab3/export-only.vcd.gz": {
+    "sha256_raw": "213c7caef426a7cc5238a75e8c6dfc39c657570199f08782e946415fff0ec84a",
+    "sha256_gzip": "eface694034ca8d6c8cd75c5dff21c5416e44a19f361c8972b5b25b0bee214c3"
+  },
+  "docs/metrics/lab3/export-only/journal.img.gz": {
+    "sha256_raw": "c965e60013a1518090bbb873b80970feff9689286e809344e17f8ad5c221d78c",
+    "sha256_gzip": "3059c21646b41ef149a18058841ee1ddb97179c747daa6bf060b51745171c885"
+  },
+  "docs/metrics/lab3/S2-attempt1/uart.raw.gz": {
+    "sha256_raw": "85e9f6410a1a1dfd1eef585d68148497394a6b2fa6ae201a2331c887fd3e26d9",
+    "sha256_gzip": "29635dc99cb3965aeea08a2dce2b5a7eb23aa78e704391bf2d98cc83618f3072"
+  },
+  "docs/captures/lab3/S2-attempt1.vcd.gz": {
+    "sha256_raw": "3cef3026680d9c882e8486d8d010cc2ddde50466eac8eb296206766a520b2843",
+    "sha256_gzip": "d1ddbda632070a6002ad6600d5ce7827530b5ccc66312d1e87317cd986bb3846"
+  },
+  "docs/metrics/lab3/S2-attempt1/journal.img.gz": {
+    "sha256_raw": "6841c562f1d30336fcdf53a6181b02bece76b9be9c4baaf5dce63895e7001f93",
+    "sha256_gzip": "6f526d9bfedf9e9f406ffe7925bfe684538184e5e2237573bd69e4579093819f"
+  },
+  "docs/metrics/lab3/S2-attempt2/uart.raw.gz": {
+    "sha256_raw": "aeef9e05c022978546ceb5ffb14a933ed1da7fe47f5adadc6f5b0aa8613d2f3f",
+    "sha256_gzip": "a8519d0d02e2e808c62dc3e341706edeb070c210949803977abfb12218683e4f"
+  },
+  "docs/captures/lab3/S2-attempt2.vcd.gz": {
+    "sha256_raw": "00df97d1b1feafb6f300fa0dea3a6653bc965fd59fe892f2d39db27289067ab5",
+    "sha256_gzip": "39f737c7845ec85a48df2a5fce39f72d883f266a1f856ee6a1cabb685e373ac6"
+  },
+  "docs/metrics/lab3/S2-attempt2/journal.img.gz": {
+    "sha256_raw": "8b1760d36cc6812648e3047a73b7e0b482882c41bdf172131d45ff65b95135b2",
+    "sha256_gzip": "ec1d830c70e1ab4fcfe84a0a5c9293fbed94938cfdc0462cfb746678174100b5"
+  },
+  "docs/metrics/lab3/S2-attempt3/uart.raw.gz": {
+    "sha256_raw": "7da1918a6d2b10d6458d8959e1176f75e927ce0bbf218f0fd74d5b2d26d04575",
+    "sha256_gzip": "c462f3e505f84cb20a93f3d0e2b66bf129f5d0fa050e8a9f58f976134fed2418"
+  },
+  "docs/captures/lab3/S2-attempt3.vcd.gz": {
+    "sha256_raw": "7273cfeba8299a819aead9ef2fbd4e82eda442e235d9f6e2759865f3499f7cba",
+    "sha256_gzip": "43198338ffdb73ebb277e5c99bf5ab0556aff8884037799d8b8a679468c615aa"
+  },
+  "docs/metrics/lab3/S2-attempt3/journal.img.gz": {
+    "sha256_raw": "1c226483659745eddd49bea4fe5ba30c34f61ba22517a06e4f27ba78800104a7",
+    "sha256_gzip": "535aef2d3e46492961dd967b73526b45365c4ef40839fda94b9daf42c2f50083"
+  },
+  "docs/metrics/lab3/S2/uart.raw.gz": {
+    "sha256_raw": "67cf5fdb4ecb655f68a2937696908070ae5145ae6dcb206d0c01dad9ee0a3d60",
+    "sha256_gzip": "de773411e88f88de6a20d86c26a8fb1faf114a8c996b9a9272309b50594d7efc"
+  },
+  "docs/captures/lab3/S2.vcd.gz": {
+    "sha256_raw": "02caa2b5eefac2e27bd58901e10844b510a0925201db2734467a58a434d1d8cc",
+    "sha256_gzip": "c25ce5580f5cf5fa7e7ab9e468e88c5d1583d9ba69bec7a619474312fa59cd6a"
+  },
+  "docs/metrics/lab3/S2/journal.img.gz": {
+    "sha256_raw": "f4766b1fb6ddff307f4ff2b6c59c6c2148bf86807a82ce5f65591d8f60e410d1",
+    "sha256_gzip": "3c4a409516aff0c3176ce68e5831fad3a65ee95bcb4e7d4761e551048e038aa9"
+  }
+}

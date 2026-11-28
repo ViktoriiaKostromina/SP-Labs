@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "author": "Костроміна Вікторія Романівна",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-st-nucleo-c031c6",
+      "id": "nucleo",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-microsd-card",
+      "id": "sd",
+      "top": 290,
+      "left": 370,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "job",
+      "top": 300,
+      "left": -140,
+      "attrs": {
+        "value": "512"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "title",
+      "top": -55,
+      "left": 0,
+      "attrs": {
+        "text": "ShiftToken — bare-metal session terminal"
+      }
+    },
+    {
+      "type": "chip-shift-fixture",
+      "id": "fixture",
+      "top": 10,
+      "left": 390,
+      "attrs": {
+        "mode": "2"
+      }
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "logic",
+      "top": 35,
+      "left": 640,
+      "attrs": {
+        "bufferSize": "5000000",
+        "channelNames": "PAUSE,CLOSE,ADC,REACTION,SD_CS,UART_OR_LED,PRESENT_OR_RF_CS,GATE"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "$serialMonitor:TX",
+      "nucleo:PA3",
+      "",
+      []
+    ],
+    [
+      "$serialMonitor:RX",
+      "nucleo:PA2",
+      "",
+      []
+    ],
+    [
+      "nucleo:3V3.1",
+      "sd:VCC",
+      "red",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "sd:GND",
+      "black",
+      []
+    ],
+    [
+      "nucleo:3V3.1",
+      "job:VCC",
+      "red",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "job:GND",
+      "black",
+      []
+    ],
+    [
+      "nucleo:PB3",
+      "sd:SCK",
+      "orange",
+      []
+    ],
+    [
+      "nucleo:PB5",
+      "sd:DI",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PB4",
+      "sd:DO",
+      "purple",
+      []
+    ],
+    [
+      "nucleo:PA4",
+      "sd:CS",
+      "green",
+      []
+    ],
+    [
+      "job:SIG",
+      "nucleo:PA0",
+      "cyan",
+      []
+    ],
+    [
+      "nucleo:PB3",
+      "fixture:SCK",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PB5",
+      "fixture:MOSI",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PB4",
+      "fixture:MISO",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PB0.1",
+      "fixture:CS",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PA1",
+      "fixture:PAUSE",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PA6",
+      "fixture:CLOSE",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PA9",
+      "fixture:COMMIT",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PA1",
+      "logic:D0",
+      "gray",
+      []
+    ],
+    [
+      "nucleo:PA6",
+      "logic:D1",
+      "gray",
+      []
+    ],
+    [
+      "nucleo:PA7",
+      "logic:D2",
+      "gray",
+      []
+    ],
+    [
+      "nucleo:PA9",
+      "logic:D3",
+      "gray",
+      []
+    ],
+    [
+      "nucleo:PA4",
+      "logic:D4",
+      "gray",
+      []
+    ],
+    [
+      "nucleo:PA5",
+      "logic:D5",
+      "gray",
+      []
+    ],
+    [
+      "fixture:PRESENT",
+      "logic:D6",
+      "gray",
+      []
+    ],
+    [
+      "nucleo:PA8",
+      "logic:D7",
+      "gray",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

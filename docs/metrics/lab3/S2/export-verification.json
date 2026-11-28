@@ -1,0 +1,21 @@
+{
+  "scenario": "S2",
+  "elapsed_mcu_ms": 3601000,
+  "heartbeats": 3602,
+  "largest_heartbeat_gap_ms": 1185,
+  "crc_valid_records": 120,
+  "vcd_event_pairs": 120,
+  "vcd_end_ns": 3602264735425,
+  "stack_max_bytes": 864,
+  "heap_min_bytes": 0,
+  "heap_max_bytes": 0,
+  "status_ack_count": 359,
+  "elf_sha256": "4b24d72e112c3baa9b56cf588f3734144db9a257372dac9384150aead97b67bb",
+  "evidence_sha256": {
+    "uart.raw": "67cf5fdb4ecb655f68a2937696908070ae5145ae6dcb206d0c01dad9ee0a3d60",
+    "tx.jsonl": "0e28d9e686f7b1f00b087e962b998a4f40b8e645a997b95ba13967d83fe35261",
+    "signals.vcd": "02caa2b5eefac2e27bd58901e10844b510a0925201db2734467a58a434d1d8cc",
+    "journal.img": "f4766b1fb6ddff307f4ff2b6c59c6c2148bf86807a82ce5f65591d8f60e410d1",
+    "journal.result.json": "64020f63aebc592e475154ade98c4df4390e4336402101410a29d63fb172265c"
+  }
+}

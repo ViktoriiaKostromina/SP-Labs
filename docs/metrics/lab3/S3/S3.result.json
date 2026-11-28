@@ -1,0 +1,828 @@
+{
+  "scenario": "S3",
+  "target_ms": 120000,
+  "elapsed_ms": 121015,
+  "first_ms": 1055,
+  "last_ms": 122070,
+  "wall_s": 128.349088,
+  "started_utc": "2026-11-09T12:25:25.219306+00:00",
+  "finished_utc": "2026-11-09T12:27:33.568745+00:00",
+  "valid_capture": true,
+  "errors": [],
+  "input": {
+    "mode": 3,
+    "port": 44142,
+    "probes": {
+      "0": "nucleo:PA1",
+      "1": "nucleo:PA6",
+      "2": "nucleo:PA7",
+      "3": "nucleo:PA9",
+      "4": "nucleo:PA4",
+      "5": "nucleo:PA2",
+      "6": "fixture:PRESENT",
+      "7": "nucleo:PA8"
+    },
+    "sha256": {
+      "diagram.json": "20f8b9bfeecfb2a2fab56699035208432580766e7dc55f3767cbf2dfbdecf954",
+      "shift-fixture.chip.wasm": "ab046b837abb86b66ebebf63fbe11d934e452a716210e443ed5bf4942b6f60d7",
+      "firmware.elf": "4b24d72e112c3baa9b56cf588f3734144db9a257372dac9384150aead97b67bb",
+      "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "firmware.hex": "dbf61f47178dc1f684d472c70336b27e9e2e741aa2651abb0834fa9b3c55668b",
+      "firmware.bin": "da3a9361017905e9749634588eaffe6dce5df535a135b71ee718a84226703b95",
+      "shift-fixture.chip.json": "47610b01fe6a3ed832e69212e7b0107347e437988ad92da246d4fc18e9008db5",
+      "wokwi.toml": "34f740d28a61bd0f9904f91def19a83b351b01d77ee1a9991bb571ffe1778f20"
+    }
+  },
+  "boot": [
+    {
+      "product": "ShiftToken",
+      "lab": "3",
+      "build": "4553ba0c86129c6f",
+      "t_ms": "55"
+    }
+  ],
+  "heartbeat_count": 122,
+  "heartbeat_gap_ms": {
+    "n": 121,
+    "min": 739,
+    "avg": 1000.1239669421487,
+    "max": 1252,
+    "p99": 1219
+  },
+  "final_beat": {
+    "t_ms": 122070,
+    "n": 122,
+    "seq": 78,
+    "state": "CLOSED",
+    "rx_lost": 79,
+    "drop": 11,
+    "rf_fault": 0,
+    "sd_fault": 0,
+    "busy_pct": 42,
+    "stack": 848,
+    "heap": 0
+  },
+  "records": 78,
+  "bad_tail": null,
+  "commits": [
+    {
+      "t_ms": "4670",
+      "accepted_ms": "4532",
+      "seq": "1",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137550"
+    },
+    {
+      "t_ms": "4885",
+      "accepted_ms": "4748",
+      "seq": "2",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "137519"
+    },
+    {
+      "t_ms": "6976",
+      "accepted_ms": "6838",
+      "seq": "3",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137435"
+    },
+    {
+      "t_ms": "8179",
+      "accepted_ms": "8041",
+      "seq": "4",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137478"
+    },
+    {
+      "t_ms": "8418",
+      "accepted_ms": "8281",
+      "seq": "5",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "137465"
+    },
+    {
+      "t_ms": "10478",
+      "accepted_ms": "10341",
+      "seq": "6",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137530"
+    },
+    {
+      "t_ms": "11670",
+      "accepted_ms": "11532",
+      "seq": "7",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137535"
+    },
+    {
+      "t_ms": "11886",
+      "accepted_ms": "11748",
+      "seq": "8",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "137528"
+    },
+    {
+      "t_ms": "13962",
+      "accepted_ms": "13825",
+      "seq": "9",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137518"
+    },
+    {
+      "t_ms": "15186",
+      "accepted_ms": "15048",
+      "seq": "10",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137524"
+    },
+    {
+      "t_ms": "15427",
+      "accepted_ms": "15289",
+      "seq": "11",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "137470"
+    },
+    {
+      "t_ms": "17479",
+      "accepted_ms": "17342",
+      "seq": "12",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137434"
+    },
+    {
+      "t_ms": "18670",
+      "accepted_ms": "18532",
+      "seq": "13",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137479"
+    },
+    {
+      "t_ms": "18886",
+      "accepted_ms": "18749",
+      "seq": "14",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "137501"
+    },
+    {
+      "t_ms": "20974",
+      "accepted_ms": "20837",
+      "seq": "15",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137519"
+    },
+    {
+      "t_ms": "22179",
+      "accepted_ms": "22041",
+      "seq": "16",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137506"
+    },
+    {
+      "t_ms": "22420",
+      "accepted_ms": "22282",
+      "seq": "17",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "137468"
+    },
+    {
+      "t_ms": "24475",
+      "accepted_ms": "24337",
+      "seq": "18",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137435"
+    },
+    {
+      "t_ms": "25670",
+      "accepted_ms": "25532",
+      "seq": "19",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137510"
+    },
+    {
+      "t_ms": "25887",
+      "accepted_ms": "25749",
+      "seq": "20",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "137519"
+    },
+    {
+      "t_ms": "27987",
+      "accepted_ms": "27849",
+      "seq": "21",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137515"
+    },
+    {
+      "t_ms": "29179",
+      "accepted_ms": "29041",
+      "seq": "22",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137518"
+    },
+    {
+      "t_ms": "29420",
+      "accepted_ms": "29282",
+      "seq": "23",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "137466"
+    },
+    {
+      "t_ms": "31462",
+      "accepted_ms": "31325",
+      "seq": "24",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137500"
+    },
+    {
+      "t_ms": "32670",
+      "accepted_ms": "32532",
+      "seq": "25",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137504"
+    },
+    {
+      "t_ms": "32887",
+      "accepted_ms": "32749",
+      "seq": "26",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "137538"
+    },
+    {
+      "t_ms": "34967",
+      "accepted_ms": "34830",
+      "seq": "27",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137503"
+    },
+    {
+      "t_ms": "36179",
+      "accepted_ms": "36041",
+      "seq": "28",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137557"
+    },
+    {
+      "t_ms": "36420",
+      "accepted_ms": "36283",
+      "seq": "29",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "137455"
+    },
+    {
+      "t_ms": "38628",
+      "accepted_ms": "38490",
+      "seq": "30",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137437"
+    },
+    {
+      "t_ms": "39723",
+      "accepted_ms": "39586",
+      "seq": "31",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137520"
+    },
+    {
+      "t_ms": "41967",
+      "accepted_ms": "41830",
+      "seq": "32",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137456"
+    },
+    {
+      "t_ms": "43179",
+      "accepted_ms": "43041",
+      "seq": "33",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137498"
+    },
+    {
+      "t_ms": "43420",
+      "accepted_ms": "43283",
+      "seq": "34",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "137460"
+    },
+    {
+      "t_ms": "45566",
+      "accepted_ms": "45429",
+      "seq": "35",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137459"
+    },
+    {
+      "t_ms": "46662",
+      "accepted_ms": "46525",
+      "seq": "36",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137581"
+    },
+    {
+      "t_ms": "48987",
+      "accepted_ms": "48849",
+      "seq": "37",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137504"
+    },
+    {
+      "t_ms": "50179",
+      "accepted_ms": "50041",
+      "seq": "38",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137500"
+    },
+    {
+      "t_ms": "50420",
+      "accepted_ms": "50283",
+      "seq": "39",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "137531"
+    },
+    {
+      "t_ms": "52589",
+      "accepted_ms": "52452",
+      "seq": "40",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137494"
+    },
+    {
+      "t_ms": "53686",
+      "accepted_ms": "53549",
+      "seq": "41",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137544"
+    },
+    {
+      "t_ms": "55987",
+      "accepted_ms": "55850",
+      "seq": "42",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137528"
+    },
+    {
+      "t_ms": "57179",
+      "accepted_ms": "57041",
+      "seq": "43",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137477"
+    },
+    {
+      "t_ms": "57420",
+      "accepted_ms": "57283",
+      "seq": "44",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "137538"
+    },
+    {
+      "t_ms": "59548",
+      "accepted_ms": "59411",
+      "seq": "45",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137510"
+    },
+    {
+      "t_ms": "60728",
+      "accepted_ms": "60590",
+      "seq": "46",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137616"
+    },
+    {
+      "t_ms": "62967",
+      "accepted_ms": "62830",
+      "seq": "47",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137496"
+    },
+    {
+      "t_ms": "64183",
+      "accepted_ms": "64045",
+      "seq": "48",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137540"
+    },
+    {
+      "t_ms": "66634",
+      "accepted_ms": "66496",
+      "seq": "49",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137483"
+    },
+    {
+      "t_ms": "67697",
+      "accepted_ms": "67560",
+      "seq": "50",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137552"
+    },
+    {
+      "t_ms": "69970",
+      "accepted_ms": "69832",
+      "seq": "51",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137498"
+    },
+    {
+      "t_ms": "71218",
+      "accepted_ms": "71080",
+      "seq": "52",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137571"
+    },
+    {
+      "t_ms": "73627",
+      "accepted_ms": "73489",
+      "seq": "53",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137478"
+    },
+    {
+      "t_ms": "74674",
+      "accepted_ms": "74536",
+      "seq": "54",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137534"
+    },
+    {
+      "t_ms": "74891",
+      "accepted_ms": "74753",
+      "seq": "55",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "137452"
+    },
+    {
+      "t_ms": "76967",
+      "accepted_ms": "76830",
+      "seq": "56",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137528"
+    },
+    {
+      "t_ms": "78182",
+      "accepted_ms": "78045",
+      "seq": "57",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137504"
+    },
+    {
+      "t_ms": "80561",
+      "accepted_ms": "80424",
+      "seq": "58",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137516"
+    },
+    {
+      "t_ms": "81683",
+      "accepted_ms": "81546",
+      "seq": "59",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137517"
+    },
+    {
+      "t_ms": "81900",
+      "accepted_ms": "81763",
+      "seq": "60",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "137460"
+    },
+    {
+      "t_ms": "84090",
+      "accepted_ms": "83953",
+      "seq": "61",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137464"
+    },
+    {
+      "t_ms": "85189",
+      "accepted_ms": "85052",
+      "seq": "62",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137514"
+    },
+    {
+      "t_ms": "87504",
+      "accepted_ms": "87366",
+      "seq": "63",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137498"
+    },
+    {
+      "t_ms": "88683",
+      "accepted_ms": "88545",
+      "seq": "64",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137477"
+    },
+    {
+      "t_ms": "88900",
+      "accepted_ms": "88762",
+      "seq": "65",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "137451"
+    },
+    {
+      "t_ms": "91097",
+      "accepted_ms": "90960",
+      "seq": "66",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137462"
+    },
+    {
+      "t_ms": "92196",
+      "accepted_ms": "92058",
+      "seq": "67",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137574"
+    },
+    {
+      "t_ms": "94467",
+      "accepted_ms": "94330",
+      "seq": "68",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137520"
+    },
+    {
+      "t_ms": "95683",
+      "accepted_ms": "95546",
+      "seq": "69",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137502"
+    },
+    {
+      "t_ms": "95900",
+      "accepted_ms": "95763",
+      "seq": "70",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "137474"
+    },
+    {
+      "t_ms": "98043",
+      "accepted_ms": "97905",
+      "seq": "71",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137520"
+    },
+    {
+      "t_ms": "99253",
+      "accepted_ms": "99115",
+      "seq": "72",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137491"
+    },
+    {
+      "t_ms": "101476",
+      "accepted_ms": "101338",
+      "seq": "73",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137514"
+    },
+    {
+      "t_ms": "102671",
+      "accepted_ms": "102533",
+      "seq": "74",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137519"
+    },
+    {
+      "t_ms": "102888",
+      "accepted_ms": "102751",
+      "seq": "75",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "137444"
+    },
+    {
+      "t_ms": "105097",
+      "accepted_ms": "104959",
+      "seq": "76",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137441"
+    },
+    {
+      "t_ms": "106199",
+      "accepted_ms": "106062",
+      "seq": "77",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137483"
+    },
+    {
+      "t_ms": "108472",
+      "accepted_ms": "108335",
+      "seq": "78",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137499"
+    }
+  ],
+  "stats": {
+    "button": {
+      "name": "button",
+      "n": "4819",
+      "min_us": "37",
+      "avg_us": "1620",
+      "max_us": "158818",
+      "missed": "19491",
+      "jmin_us": "-4602",
+      "jmax_us": "287205"
+    },
+    "adc": {
+      "name": "adc",
+      "n": "3772",
+      "min_us": "104",
+      "avg_us": "139",
+      "max_us": "5512",
+      "missed": "8383",
+      "jmin_us": "-9682",
+      "jmax_us": "282216"
+    },
+    "rfid": {
+      "name": "rfid",
+      "n": "1731",
+      "min_us": "14380",
+      "avg_us": "23031",
+      "max_us": "194030",
+      "missed": "700",
+      "jmin_us": "-28185",
+      "jmax_us": "242220"
+    },
+    "uart": {
+      "name": "uart",
+      "n": "3249",
+      "min_us": "42",
+      "avg_us": "10120",
+      "max_us": "17389",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    },
+    "media": {
+      "name": "media",
+      "n": "1",
+      "min_us": "75505",
+      "avg_us": "75505",
+      "max_us": "75505",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    },
+    "export": {
+      "name": "export",
+      "n": "413",
+      "min_us": "66550",
+      "avg_us": "67518",
+      "max_us": "73339",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    },
+    "beat": {
+      "name": "beat",
+      "n": "121",
+      "min_us": "12912",
+      "avg_us": "13422",
+      "max_us": "13796",
+      "missed": "0",
+      "jmin_us": "-260492",
+      "jmax_us": "252165"
+    },
+    "loop": {
+      "name": "loop",
+      "n": "93979",
+      "min_us": "92",
+      "avg_us": "1293",
+      "max_us": "292203",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    }
+  },
+  "mem": {
+    "t_ms": "121695",
+    "stack_peak": "848",
+    "heap": "0",
+    "busy_pct": "96",
+    "rx_lost": "79",
+    "dropped": "11"
+  },
+  "tx_counts": {
+    "status": 2400,
+    "export": 13,
+    "\nstats": 1
+  },
+  "rx_ack_n": 1991,
+  "faults": [],
+  "recovery": [
+    "RECOVER t_ms=150 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0"
+  ],
+  "ack_us": {
+    "n": 1991,
+    "min": 40,
+    "avg": 337094.85434455046,
+    "max": 1786210,
+    "p99": 1677258
+  },
+  "store_us": {
+    "n": 78,
+    "min": 137434,
+    "avg": 137501.38461538462,
+    "max": 137616,
+    "p99": 137616
+  },
+  "export_us": {
+    "n": 13,
+    "min": 3192055,
+    "avg": 3603747.5384615385,
+    "max": 3746530,
+    "p99": 3746530
+  },
+  "cpu_busy_pct": {
+    "n": 122,
+    "min": 38,
+    "avg": 90.70491803278688,
+    "max": 99,
+    "p99": 99
+  },
+  "evidence_sha256": {
+    "uart.raw": "99550c6844b5ab83f36102dd5af0f821ca6379a30e517be42936a986e125fa02",
+    "tx.jsonl": "ae627f2bdcb53fc80e02adb5cf997c64cc41a265415cae325d5faa8f96650f4c",
+    "signals.vcd": "98359d819492eee70760f3abb31221bd7d207c7e7015e20284a43dfa2f5593f5",
+    "journal.img": "c965e60013a1518090bbb873b80970feff9689286e809344e17f8ad5c221d78c",
+    "journal.result.json": "e2ec87ef3edde8eeca901f3b4fffc7973181fbaf9d431e5ea4ac47bfe11ae4bc"
+  }
+}

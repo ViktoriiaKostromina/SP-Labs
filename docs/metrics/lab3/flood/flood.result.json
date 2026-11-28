@@ -1,0 +1,199 @@
+{
+  "scenario": "flood",
+  "target_ms": 16000,
+  "elapsed_ms": 17987,
+  "first_ms": 1083,
+  "last_ms": 19070,
+  "wall_s": 25.611522917,
+  "started_utc": "2026-11-09T12:30:17.438880+00:00",
+  "finished_utc": "2026-11-09T12:30:43.015943+00:00",
+  "valid_capture": true,
+  "errors": [],
+  "input": {
+    "mode": 1,
+    "port": 44145,
+    "probes": {
+      "0": "nucleo:PA1",
+      "1": "nucleo:PA6",
+      "2": "nucleo:PA7",
+      "3": "nucleo:PA9",
+      "4": "nucleo:PA4",
+      "5": "nucleo:PA2",
+      "6": "fixture:PRESENT",
+      "7": "nucleo:PA8"
+    },
+    "sha256": {
+      "diagram.json": "9516ef3815e58708dcb2055eba5b6cc4e4945c985ae30d98939ac5b84fab0b6a",
+      "shift-fixture.chip.wasm": "ab046b837abb86b66ebebf63fbe11d934e452a716210e443ed5bf4942b6f60d7",
+      "firmware.elf": "4b24d72e112c3baa9b56cf588f3734144db9a257372dac9384150aead97b67bb",
+      "journal.img": "c965e60013a1518090bbb873b80970feff9689286e809344e17f8ad5c221d78c",
+      "firmware.hex": "dbf61f47178dc1f684d472c70336b27e9e2e741aa2651abb0834fa9b3c55668b",
+      "firmware.bin": "da3a9361017905e9749634588eaffe6dce5df535a135b71ee718a84226703b95",
+      "shift-fixture.chip.json": "47610b01fe6a3ed832e69212e7b0107347e437988ad92da246d4fc18e9008db5",
+      "wokwi.toml": "3c5b96cb1b42a894de608a6f8efb6a1fcec9eb519ade39803361df9bc1e6c443"
+    }
+  },
+  "boot": [
+    {
+      "product": "ShiftToken",
+      "lab": "3",
+      "build": "4553ba0c86129c6f",
+      "t_ms": "55"
+    }
+  ],
+  "heartbeat_count": 19,
+  "heartbeat_gap_ms": {
+    "n": 18,
+    "min": 927,
+    "avg": 999.2777777777778,
+    "max": 1076,
+    "p99": 1076
+  },
+  "final_beat": {
+    "t_ms": 19070,
+    "n": 19,
+    "seq": 78,
+    "state": "CLOSED",
+    "rx_lost": 1531,
+    "drop": 8,
+    "rf_fault": 0,
+    "sd_fault": 0,
+    "busy_pct": 40,
+    "stack": 752,
+    "heap": 0
+  },
+  "records": 78,
+  "bad_tail": null,
+  "commits": [],
+  "stats": {
+    "button": {
+      "name": "button",
+      "n": "1835",
+      "min_us": "41",
+      "avg_us": "44",
+      "max_us": "57",
+      "missed": "1879",
+      "jmin_us": "-4600",
+      "jmax_us": "94220"
+    },
+    "adc": {
+      "name": "adc",
+      "n": "1113",
+      "min_us": "105",
+      "avg_us": "140",
+      "max_us": "5517",
+      "missed": "744",
+      "jmin_us": "-9584",
+      "jmax_us": "89227"
+    },
+    "rfid": {
+      "name": "rfid",
+      "n": "316",
+      "min_us": "14385",
+      "avg_us": "14415",
+      "max_us": "21354",
+      "missed": "56",
+      "jmin_us": "-35120",
+      "jmax_us": "49210"
+    },
+    "uart": {
+      "name": "uart",
+      "n": "5",
+      "min_us": "57",
+      "avg_us": "5689",
+      "max_us": "16633",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    },
+    "media": {
+      "name": "media",
+      "n": "79",
+      "min_us": "56361",
+      "avg_us": "56642",
+      "max_us": "67504",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    },
+    "export": {
+      "name": "export",
+      "n": "32",
+      "min_us": "66487",
+      "avg_us": "67722",
+      "max_us": "72799",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    },
+    "beat": {
+      "name": "beat",
+      "n": "18",
+      "min_us": "13130",
+      "avg_us": "13462",
+      "max_us": "13685",
+      "missed": "0",
+      "jmin_us": "-72286",
+      "jmax_us": "75404"
+    },
+    "loop": {
+      "name": "loop",
+      "n": "61896",
+      "min_us": "92",
+      "avg_us": "299",
+      "max_us": "99220",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    }
+  },
+  "mem": {
+    "t_ms": "18714",
+    "stack_peak": "752",
+    "heap": "0",
+    "busy_pct": "32",
+    "rx_lost": "1531",
+    "dropped": "8"
+  },
+  "tx_counts": {
+    "export": 1,
+    "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n": 1,
+    "\nstats": 1
+  },
+  "rx_ack_n": 3,
+  "faults": [],
+  "recovery": [
+    "RECOVER t_ms=5783 seq=78 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=2273 pause_ms=0"
+  ],
+  "ack_us": {
+    "n": 3,
+    "min": 1529,
+    "avg": 16144,
+    "max": 28677,
+    "p99": 28677
+  },
+  "store_us": {
+    "n": 0
+  },
+  "export_us": {
+    "n": 1,
+    "min": 2672636,
+    "avg": 2672636,
+    "max": 2672636,
+    "p99": 2672636
+  },
+  "cpu_busy_pct": {
+    "n": 19,
+    "min": 31,
+    "avg": 62.21052631578947,
+    "max": 99,
+    "p99": 99
+  },
+  "evidence_sha256": {
+    "uart.raw": "a1d4eebc15d5ce651373f7d69dc5390231b11342fa4ded3dd8d98e59cb37b1e2",
+    "tx.jsonl": "dee21e818a3a894b40772a7d014948b241357dd84e343a37b9401adbc93ef2d3",
+    "signals.vcd": "ae489c95c45dc1cdf25fc67458e692125ac4ae6f7445116968865232b1030411",
+    "journal.img": "c965e60013a1518090bbb873b80970feff9689286e809344e17f8ad5c221d78c",
+    "journal.result.json": "e2ec87ef3edde8eeca901f3b4fffc7973181fbaf9d431e5ea4ac47bfe11ae4bc"
+  }
+}

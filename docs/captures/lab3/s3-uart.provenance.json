@@ -1,0 +1,8 @@
+{
+  "source": "../../../Lab03/Work/ShiftToken-Lab3-Stress/signals.vcd",
+  "source_sha256": "98359d819492eee70760f3abb31221bd7d207c7e7015e20284a43dfa2f5593f5",
+  "start_ns": 43423103500,
+  "end_ns": 43424553500,
+  "derived_vcd_sha256": "93e56a48e960a994c6b542f9dc0f500257bc53fb26ade9f04bf03f7abd54a556",
+  "operation": "select time interval, insert actual initial pin states, subtract common time origin; no synthetic transitions"
+}

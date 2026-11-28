@@ -1,0 +1,263 @@
+{
+  "scenario": "S2-rehearsal",
+  "target_ms": 240000,
+  "elapsed_ms": 241015,
+  "first_ms": 1055,
+  "last_ms": 242070,
+  "wall_s": 248.343578541,
+  "started_utc": "2026-11-09T12:30:56.821379+00:00",
+  "finished_utc": "2026-11-09T12:35:05.165414+00:00",
+  "valid_capture": true,
+  "errors": [],
+  "input": {
+    "mode": 2,
+    "port": 44144,
+    "probes": {
+      "0": "nucleo:PA1",
+      "1": "nucleo:PA6",
+      "2": "nucleo:PA7",
+      "3": "nucleo:PA9",
+      "4": "nucleo:PA4",
+      "5": "nucleo:PA5",
+      "6": "fixture:PRESENT",
+      "7": "nucleo:PA8"
+    },
+    "sha256": {
+      "diagram.json": "e36d25435799b5bad803304ea739964426687b2abc1f50681270689491771908",
+      "shift-fixture.chip.wasm": "ab046b837abb86b66ebebf63fbe11d934e452a716210e443ed5bf4942b6f60d7",
+      "firmware.elf": "4b24d72e112c3baa9b56cf588f3734144db9a257372dac9384150aead97b67bb",
+      "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "firmware.hex": "dbf61f47178dc1f684d472c70336b27e9e2e741aa2651abb0834fa9b3c55668b",
+      "firmware.bin": "da3a9361017905e9749634588eaffe6dce5df535a135b71ee718a84226703b95",
+      "shift-fixture.chip.json": "47610b01fe6a3ed832e69212e7b0107347e437988ad92da246d4fc18e9008db5",
+      "wokwi.toml": "bff5285f08b2282aa4121c63cf27c7e7ec424193fc5259db3ca6a89cb016f6fe"
+    }
+  },
+  "boot": [
+    {
+      "product": "ShiftToken",
+      "lab": "3",
+      "build": "4553ba0c86129c6f",
+      "t_ms": "55"
+    }
+  ],
+  "heartbeat_count": 242,
+  "heartbeat_gap_ms": {
+    "n": 241,
+    "min": 851,
+    "avg": 1000.0622406639004,
+    "max": 1149,
+    "p99": 1148
+  },
+  "final_beat": {
+    "t_ms": 242070,
+    "n": 242,
+    "seq": 8,
+    "state": "CLOSED",
+    "rx_lost": 0,
+    "drop": 0,
+    "rf_fault": 0,
+    "sd_fault": 0,
+    "busy_pct": 40,
+    "stack": 864,
+    "heap": 0
+  },
+  "records": 8,
+  "bad_tail": null,
+  "commits": [
+    {
+      "t_ms": "5170",
+      "accepted_ms": "5032",
+      "seq": "1",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137404"
+    },
+    {
+      "t_ms": "35162",
+      "accepted_ms": "35025",
+      "seq": "2",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "137337"
+    },
+    {
+      "t_ms": "55162",
+      "accepted_ms": "55025",
+      "seq": "3",
+      "action": "3",
+      "src": "pause_pin",
+      "store_us": "137347"
+    },
+    {
+      "t_ms": "65162",
+      "accepted_ms": "65025",
+      "seq": "4",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137341"
+    },
+    {
+      "t_ms": "125169",
+      "accepted_ms": "125032",
+      "seq": "5",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137393"
+    },
+    {
+      "t_ms": "155167",
+      "accepted_ms": "155030",
+      "seq": "6",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "137349"
+    },
+    {
+      "t_ms": "175182",
+      "accepted_ms": "175045",
+      "seq": "7",
+      "action": "3",
+      "src": "pause_pin",
+      "store_us": "137364"
+    },
+    {
+      "t_ms": "185167",
+      "accepted_ms": "185030",
+      "seq": "8",
+      "action": "4",
+      "src": "close_pin",
+      "store_us": "137346"
+    }
+  ],
+  "stats": {
+    "button": {
+      "name": "button",
+      "n": "39523",
+      "min_us": "41",
+      "avg_us": "68",
+      "max_us": "158749",
+      "missed": "8784",
+      "jmin_us": "-4600",
+      "jmax_us": "197852"
+    },
+    "adc": {
+      "name": "adc",
+      "n": "23657",
+      "min_us": "104",
+      "avg_us": "135",
+      "max_us": "5512",
+      "missed": "497",
+      "jmin_us": "-9681",
+      "jmax_us": "188043"
+    },
+    "rfid": {
+      "name": "rfid",
+      "n": "4814",
+      "min_us": "14385",
+      "avg_us": "14658",
+      "max_us": "184053",
+      "missed": "17",
+      "jmin_us": "-27099",
+      "jmax_us": "148887"
+    },
+    "uart": {
+      "name": "uart",
+      "n": "63",
+      "min_us": "51",
+      "avg_us": "6101",
+      "max_us": "17153",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    },
+    "media": {
+      "name": "media",
+      "n": "1",
+      "min_us": "75505",
+      "avg_us": "75505",
+      "max_us": "75505",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    },
+    "export": {
+      "name": "export",
+      "n": "0",
+      "min_us": "0",
+      "avg_us": "0",
+      "max_us": "0",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    },
+    "beat": {
+      "name": "beat",
+      "n": "241",
+      "min_us": "12912",
+      "avg_us": "13331",
+      "max_us": "13456",
+      "missed": "0",
+      "jmin_us": "-148874",
+      "jmax_us": "148853"
+    },
+    "loop": {
+      "name": "loop",
+      "n": "1452525",
+      "min_us": "91",
+      "avg_us": "166",
+      "max_us": "197914",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    }
+  },
+  "mem": {
+    "t_ms": "241676",
+    "stack_peak": "864",
+    "heap": "0",
+    "busy_pct": "32",
+    "rx_lost": "0",
+    "dropped": "0"
+  },
+  "tx_counts": {
+    "status": 23,
+    "\nstats": 1
+  },
+  "rx_ack_n": 24,
+  "faults": [],
+  "recovery": [
+    "RECOVER t_ms=150 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0"
+  ],
+  "ack_us": {
+    "n": 24,
+    "min": 39,
+    "avg": 2593.6666666666665,
+    "max": 14347,
+    "p99": 14347
+  },
+  "store_us": {
+    "n": 8,
+    "min": 137337,
+    "avg": 137360.125,
+    "max": 137404,
+    "p99": 137404
+  },
+  "export_us": {
+    "n": 0
+  },
+  "cpu_busy_pct": {
+    "n": 242,
+    "min": 31,
+    "avg": 32.93388429752066,
+    "max": 60,
+    "p99": 56
+  },
+  "evidence_sha256": {
+    "uart.raw": "dbb5c238d63bef46b8707f79e00e79a49eb93b6f1141ebd89e9595c6e2819928",
+    "tx.jsonl": "e9a175b226ec719225368374b9da673b28e0a837b42dd767a2cf4fafa3f42f69",
+    "signals.vcd": "7f6f1c797fd5a7fbca92cd19ed82cbf94fd02a3fdafcb3fd7fad5f3bf629d50e",
+    "journal.img": "0888a30a0aea8267bdc3cf6cb4dfbc0bef50b7185460553b41676580917765ca",
+    "journal.result.json": "0649d853b17af0e2da24d81aecc024d877988b5175aa909d7b720e52ae187bc9"
+  }
+}

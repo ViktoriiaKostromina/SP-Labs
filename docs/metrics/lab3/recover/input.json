@@ -1,0 +1,24 @@
+{
+  "mode": 1,
+  "port": 44145,
+  "probes": {
+    "0": "nucleo:PA1",
+    "1": "nucleo:PA6",
+    "2": "nucleo:PA7",
+    "3": "nucleo:PA9",
+    "4": "nucleo:PA4",
+    "5": "nucleo:PA2",
+    "6": "fixture:PRESENT",
+    "7": "nucleo:PA8"
+  },
+  "sha256": {
+    "diagram.json": "9516ef3815e58708dcb2055eba5b6cc4e4945c985ae30d98939ac5b84fab0b6a",
+    "shift-fixture.chip.wasm": "ab046b837abb86b66ebebf63fbe11d934e452a716210e443ed5bf4942b6f60d7",
+    "firmware.elf": "4b24d72e112c3baa9b56cf588f3734144db9a257372dac9384150aead97b67bb",
+    "journal.img": "9c0e8779f8e87fcaffefdeb49822f3d63ea2dac57993afa896630bd34ab5ee6c",
+    "firmware.hex": "dbf61f47178dc1f684d472c70336b27e9e2e741aa2651abb0834fa9b3c55668b",
+    "firmware.bin": "da3a9361017905e9749634588eaffe6dce5df535a135b71ee718a84226703b95",
+    "shift-fixture.chip.json": "47610b01fe6a3ed832e69212e7b0107347e437988ad92da246d4fc18e9008db5",
+    "wokwi.toml": "3c5b96cb1b42a894de608a6f8efb6a1fcec9eb519ade39803361df9bc1e6c443"
+  }
+}
