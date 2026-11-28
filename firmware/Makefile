@@ -29,7 +29,13 @@ OPT = -Os
 # paths
 #######################################
 # Build path
-BUILD_DIR = build
+BUILD_DIR ?= build
+RTOS ?= 1
+BENCH ?= 0
+TICK_HZ ?= 1000
+OS_HEAP ?= 6144
+STACK_CHECK ?= 2
+INPUT_STACK ?= 320
 
 ######################################
 # source
@@ -60,6 +66,14 @@ Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_spi.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_spi_ex.c
+
+ifeq ($(RTOS),1)
+RTOS_ROOT = Middlewares/FreeRTOS
+OWN_SOURCES += RTOS/runtime.c RTOS/bench.c
+C_SOURCES += $(RTOS_ROOT)/tasks.c $(RTOS_ROOT)/queue.c $(RTOS_ROOT)/list.c \
+$(RTOS_ROOT)/timers.c $(RTOS_ROOT)/portable/MemMang/heap_4.c \
+$(RTOS_ROOT)/portable/GCC/ARM_CM0/port.c $(RTOS_ROOT)/portable/GCC/ARM_CM0/portasm.c
+endif
 
 # ASM sources
 ASM_SOURCES =  \
@@ -112,6 +126,11 @@ C_DEFS =  \
 -DST_BUILD_ID='"$(BUILD_ID)"'
 
 
+ifeq ($(RTOS),1)
+C_DEFS += -DST_RTOS=1 -DST_BENCH=$(BENCH) -DST_TICK_HZ=$(TICK_HZ) \
+-DST_OS_HEAP=$(OS_HEAP) -DST_STACK_CHECK=$(STACK_CHECK) -DST_INPUT_STACK=$(INPUT_STACK)
+endif
+
 # AS includes
 AS_INCLUDES = 
 
@@ -123,6 +142,10 @@ C_INCLUDES =  \
 -IDrivers/CMSIS/Device/ST/STM32C0xx/Include \
 -IDrivers/CMSIS/Include
 
+
+ifeq ($(RTOS),1)
+C_INCLUDES += -IRTOS -I$(RTOS_ROOT)/include -I$(RTOS_ROOT)/portable/GCC/ARM_CM0
+endif
 
 # compile gcc flags
 ASFLAGS = $(MCU) $(AS_DEFS) $(AS_INCLUDES) $(OPT) -Wall -fdata-sections -ffunction-sections
@@ -148,6 +171,10 @@ LDSCRIPT = STM32C031C6Tx_FLASH.ld
 LIBS = -lc -lm -lnosys 
 LIBDIR = 
 LDFLAGS = $(MCU) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections,--print-memory-usage
+
+ifeq ($(RTOS),1)
+$(BUILD_DIR)/port.o: CFLAGS += -DSysTick_Handler=st_kernel_tick
+endif
 
 # default action: build all
 all: $(BUILD_DIR)/$(TARGET).elf $(BUILD_DIR)/$(TARGET).hex $(BUILD_DIR)/$(TARGET).bin

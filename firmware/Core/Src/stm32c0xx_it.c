@@ -20,6 +20,11 @@
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
 #include "stm32c0xx_it.h"
+#ifdef ST_RTOS
+#include "FreeRTOS.h"
+#include "task.h"
+#include "runtime.h"
+#endif
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 /* USER CODE END Includes */
@@ -81,6 +86,20 @@ void NMI_Handler(void)
 /**
   * @brief This function handles Hard fault interrupt.
   */
+#ifdef ST_RTOS
+__attribute__((naked)) void HardFault_Handler(void)
+{
+  __asm volatile("mov r1, lr\n"
+                 "movs r0, #4\n"
+                 "tst r0, r1\n"
+                 "beq 1f\n"
+                 "mrs r0, psp\n"
+                 "b 2f\n"
+                 "1: mrs r0, msp\n"
+                 "2: ldr r1, =st_os_hardfault\n"
+                 "bx r1\n");
+}
+#else
 void HardFault_Handler(void)
 {
   /* USER CODE BEGIN HardFault_IRQn 0 */
@@ -92,10 +111,12 @@ void HardFault_Handler(void)
     /* USER CODE END W1_HardFault_IRQn 0 */
   }
 }
+#endif
 
 /**
   * @brief This function handles System service call via SWI instruction.
   */
+#ifndef ST_RTOS
 void SVC_Handler(void)
 {
   /* USER CODE BEGIN SVC_IRQn 0 */
@@ -118,6 +139,7 @@ void PendSV_Handler(void)
 
   /* USER CODE END PendSV_IRQn 1 */
 }
+#endif
 
 /**
   * @brief This function handles System tick timer.
@@ -128,6 +150,15 @@ void SysTick_Handler(void)
 
   /* USER CODE END SysTick_IRQn 0 */
   HAL_IncTick();
+#ifdef ST_RTOS
+  if(xTaskGetSchedulerState()!=taskSCHEDULER_NOT_STARTED){
+    extern void st_kernel_tick(void);
+    st_os_tick_enter();
+    st_kernel_tick();
+    st_os_bench_isr();
+    st_os_tick_exit();
+  }
+#endif
   /* USER CODE BEGIN SysTick_IRQn 1 */
 
   /* USER CODE END SysTick_IRQn 1 */

@@ -4,6 +4,11 @@
 #include <stdarg.h>
 #include <stdio.h>
 #include <string.h>
+#ifdef ST_RTOS
+#include "FreeRTOS.h"
+#include "task.h"
+#include "runtime.h"
+#endif
 
 #ifndef ST_BUILD_ID
 #define ST_BUILD_ID "worktree"
@@ -36,7 +41,6 @@ static struct {
     uint8_t line_len;
     bool discard,scanning,pending_valid,adc_ready,rf_ready,media_ready,loop_started;
     char line[64];
-    char message[230];
 } app;
 #define IO (app.port->io)
 #define U(v) ((unsigned long)(v))
@@ -45,12 +49,13 @@ static struct {
 
 static void emit(const char *fmt,...)
 {
+    char message[230];
     va_list args;va_start(args,fmt);
-    int n=vsnprintf(app.message,sizeof app.message-2,fmt,args);
+    int n=vsnprintf(message,sizeof message-2,fmt,args);
     va_end(args);
-    if(n<0 || (size_t)n>=sizeof app.message-2)return;
-    app.message[n++]='\r';app.message[n++]='\n';app.message[n]='\0';
-    IO->log(app.message);
+    if(n<0 || (size_t)n>=sizeof message-2)return;
+    message[n++]='\r';message[n++]='\n';message[n]='\0';
+    IO->log(message);
 }
 static void decimal(uint64_t value,char out[21])
 {
@@ -159,20 +164,55 @@ static void buttons(uint32_t now)
     bool pause=st_button_step(&app.buttons[0],IO->button(0),now);
     bool close=st_button_step(&app.buttons[1],IO->button(1),now);
     if(close || pause){
+#ifdef ST_RTOS
+        st_product_event event={.kind=close?2:1};
+        (void)st_product_post(&event);
+#else
         ++app.button_count;
         st_action a=close?ST_CLOSE:(app.current.state==ST_PAUSED?ST_RESUME:ST_PAUSE);
         (void)transition(a,0,0,close?"close_pin":"pause_pin");
+#endif
     }
 }
 static void adc(uint32_t now)
 {
     uint16_t raw=0;bool ok=IO->adc(&raw);
+#ifdef ST_RTOS
+    taskENTER_CRITICAL();
+#endif
     st_job_sample(&app.job,ok,raw);
     if(app.job.valid){
         app.adc_at=now;
-        if(!app.adc_ready)emit("DEVICE t_ms=%lu name=adc ready=1 raw=%u job=%u",U(now),app.job.raw,app.job.job);
     }
+    bool became_ready=app.job.valid && !app.adc_ready;
     app.adc_ready=app.job.valid;
+#ifdef ST_RTOS
+    taskEXIT_CRITICAL();
+#endif
+    if(became_ready)emit("DEVICE t_ms=%lu name=adc ready=1 raw=%u job=%u",U(now),app.job.raw,app.job.job);
+}
+static void token(const st_uid *u)
+{
+    if(st_live(app.current.state)){
+        if(!same_uid(&app.current.uid,u)){
+            char id[15];uid_text(u,id);++app.conflicts;
+            emit("CONFLICT t_ms=%lu uid=%s owner_seq=%lu",U(MS()),id,U(app.current.seq));
+        }
+        return;
+    }
+#ifdef ST_RTOS
+    taskENTER_CRITICAL();
+#endif
+    bool valid=app.job.valid;
+    uint32_t age=MS()-app.adc_at;
+    uint8_t job=app.job.job;
+#ifdef ST_RTOS
+    taskEXIT_CRITICAL();
+#endif
+    if(!valid || age>150){
+        emit("REJECT t_ms=%lu src=rfid reason=ADC_STALE",U(MS()));return;
+    }
+    (void)transition(ST_OPEN,u,job,"rfid");
 }
 static void radio(uint32_t now)
 {
@@ -192,22 +232,25 @@ static void radio(uint32_t now)
         emit("FAULT t_ms=%lu device=rfid code=%u",U(MS()),(unsigned)r);return;
     }
     if(!new_token)return;
-    if(st_live(app.current.state)){
-        if(!same_uid(&app.current.uid,&u)){
-            char id[15];uid_text(&u,id);++app.conflicts;
-            emit("CONFLICT t_ms=%lu uid=%s owner_seq=%lu",U(MS()),id,U(app.current.seq));
-        }
-        return;
-    }
-    if(!app.job.valid || MS()-app.adc_at>150){
-        emit("REJECT t_ms=%lu src=rfid reason=ADC_STALE",U(MS()));return;
-    }
-    (void)transition(ST_OPEN,&u,app.job.job,"rfid");
+#ifdef ST_RTOS
+    st_product_event event={.kind=3,.uid=u};
+    (void)st_product_post(&event);
+#else
+    token(&u);
+#endif
 }
 static void stats(void)
 {
     for(unsigned i=0;i<T_COUNT;++i){
-        const timing *s=&app.t[i];
+        timing snapshot;
+#ifdef ST_RTOS
+        taskENTER_CRITICAL();
+#endif
+        snapshot=app.t[i];
+#ifdef ST_RTOS
+        taskEXIT_CRITICAL();
+#endif
+        const timing *s=&snapshot;
         emit("STAT name=%s n=%lu min_us=%lu avg_us=%lu max_us=%lu missed=%lu jmin_us=%ld jmax_us=%ld",
              names[i],U(s->count),U(s->min),U(s->count?s->sum/s->count:0),U(s->max),U(s->missed),
              (long)s->jitter_min,(long)s->jitter_max);
@@ -240,6 +283,11 @@ static void command(void)
         app.export_start=US();
     }else if(!strcmp(cmd,"stats")){
         stats();
+#ifdef ST_RTOS
+        st_os_report();
+    }else if(!strcmp(cmd,"tasks")){
+        st_os_report();
+#endif
     }else if(!strcmp(cmd,"selftest")){
         emit("SELFTEST t_ms=%lu adc=%u rfid=%u sd=%u",U(MS()),app.adc_ready,app.rf_ready,app.media_ready);
     }else if(!strcmp(cmd,"capture")){
@@ -297,7 +345,9 @@ static void record(unsigned id,uint32_t start,uint32_t elapsed,uint32_t missed)
         if(s->count==1 || j>s->jitter_max)s->jitter_max=j;
     }
     s->prev=start;++s->count;s->sum+=elapsed;s->missed+=missed;
+#ifndef ST_RTOS
     if(id!=T_LOOP)app.busy_us+=elapsed;
+#endif
 }
 static uint32_t release(unsigned id,uint32_t now)
 {
@@ -308,6 +358,9 @@ static void heartbeat(void)
 {
     uint32_t end=US(),span=end-app.load_at;app.load_at=end;
     app.load_pct=span?(uint32_t)(app.busy_us*100/span):0;app.busy_us=0;
+#ifdef ST_RTOS
+    app.load_pct=st_os_busy();
+#endif
     uint32_t stack=app.port->stack_used();if(stack>app.stack_peak)app.stack_peak=stack;
     emit("BEAT t_ms=%lu n=%lu seq=%lu state=%s rx_lost=%lu drop=%lu rf_fault=%lu sd_fault=%lu busy_pct=%lu stack=%lu heap=%lu",
          U(MS()),U(++app.beat),U(app.current.seq),states[app.current.state],U(IO->rx_lost()),
@@ -321,7 +374,13 @@ void st_product_init(const st_product_port *port)
     for(unsigned i=0;i<T_COUNT;++i)app.deadline[i]=now+(i==T_BEAT?1000:0);
     app.rf_retry=app.sd_retry=app.last_clock=now;app.load_at=US();
     app.scanning=true;app.scan=1;app.capture_end=now+1000;IO->capture(true);
-    emit("BOOT product=ShiftToken lab=3 build=%s t_ms=%lu",ST_BUILD_ID,U(now));
+    emit("BOOT product=ShiftToken lab=%u build=%s t_ms=%lu",
+#ifdef ST_RTOS
+         4u,
+#else
+         3u,
+#endif
+         ST_BUILD_ID,U(now));
 }
 void st_product_tick(void)
 {
@@ -331,6 +390,7 @@ void st_product_tick(void)
     app.loop_at=loop;
     if(app.capture_end && due(now,app.capture_end)){IO->capture(false);app.capture_end=0;}
     accrue(now);
+#ifndef ST_RTOS
     if(due(now,app.deadline[T_BUTTON])){
         uint32_t m=release(T_BUTTON,now),t=US();buttons(now);record(T_BUTTON,t,US()-t,m);
     }
@@ -342,6 +402,7 @@ void st_product_tick(void)
     if(due(now,app.deadline[T_RF])){
         uint32_t m=release(T_RF,now),t=US();radio(now);record(T_RF,t,US()-t,m);
     }
+#endif
     uint32_t t=US();if(uart())record(T_UART,t,US()-t,0);
     if(!app.media_ready && due(MS(),app.sd_retry)){t=US();media();record(T_MEDIA,t,US()-t,0);}
     if(app.media_ready && app.export_at){t=US();send_record();record(T_EXPORT,t,US()-t,0);}
@@ -349,4 +410,30 @@ void st_product_tick(void)
     if(due(now,app.deadline[T_BEAT])){
         uint32_t m=release(T_BEAT,now);t=US();heartbeat();record(T_BEAT,t,US()-t,m);
     }
+}
+
+void st_product_inputs(void)
+{
+    uint32_t now=MS();
+    if(due(now,app.deadline[T_BUTTON])){
+        uint32_t m=release(T_BUTTON,now),t=US();buttons(now);record(T_BUTTON,t,US()-t,m);
+    }
+    now=MS();
+    if(due(now,app.deadline[T_ADC])){
+        uint32_t m=release(T_ADC,now),t=US();adc(now);record(T_ADC,t,US()-t,m);
+    }
+}
+void st_product_radio(void)
+{
+    uint32_t now=MS();
+    if(due(now,app.deadline[T_RF])){
+        uint32_t m=release(T_RF,now),t=US();radio(now);record(T_RF,t,US()-t,m);
+    }
+}
+void st_product_dispatch(const st_product_event *event)
+{
+    if(event->kind==3){token(&event->uid);return;}
+    ++app.button_count;
+    st_action a=event->kind==2?ST_CLOSE:(app.current.state==ST_PAUSED?ST_RESUME:ST_PAUSE);
+    (void)transition(a,0,0,event->kind==2?"close_pin":"pause_pin");
 }

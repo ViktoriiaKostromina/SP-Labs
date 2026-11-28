@@ -1,6 +1,7 @@
 from pathlib import Path
-import gzip,hashlib
-p=Path('sim/demo.img')
+import argparse,gzip,hashlib
+parser=argparse.ArgumentParser();parser.add_argument('--path',type=Path,default=Path('sim/demo.img'));args=parser.parse_args()
+p=args.path
 if p.exists():
     if p.stat().st_size!=8*1024*1024:raise SystemExit('Existing demo image has wrong size; preserve and investigate it.')
     print('Preserving existing',p)

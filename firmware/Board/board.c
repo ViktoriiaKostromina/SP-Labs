@@ -1,6 +1,9 @@
 #include "board.h"
 #include "main.h"
 #include <string.h>
+#ifdef ST_RTOS
+#include "runtime.h"
+#endif
 static SPI_HandleTypeDef spi;
 static ADC_HandleTypeDef adc;
 UART_HandleTypeDef huart2;
@@ -8,8 +11,9 @@ static uint8_t rx_buffer[256];
 static uint32_t rx_times[256],rx_end;
 static volatile uint16_t rx_read,rx_write;
 static volatile uint32_t rx_overflow;
-typedef struct { GPIO_TypeDef *port;uint16_t pin; } chip_select;
-static chip_select rfid_cs={GPIOB,GPIO_PIN_0},sd_cs={GPIOA,GPIO_PIN_4};
+static volatile uint32_t tx_errors;
+typedef struct { GPIO_TypeDef *port;uint16_t pin;bool selected; } chip_select;
+static chip_select rfid_cs={GPIOB,GPIO_PIN_0,false},sd_cs={GPIOA,GPIO_PIN_4,false};
 static void fail(void){Error_Handler();}
 static void clock_init(void)
 {
@@ -30,6 +34,10 @@ static void gpio_init(void)
     g.Pin=GPIO_PIN_0|GPIO_PIN_1;HAL_GPIO_Init(GPIOB,&g);
     g.Pin=GPIO_PIN_1|GPIO_PIN_6;g.Mode=GPIO_MODE_INPUT;g.Pull=GPIO_PULLUP;HAL_GPIO_Init(GPIOA,&g);
     g.Pin=GPIO_PIN_0;g.Mode=GPIO_MODE_ANALOG;g.Pull=GPIO_NOPULL;HAL_GPIO_Init(GPIOA,&g);
+#ifdef ST_RTOS
+    g.Pin=GPIO_PIN_10|GPIO_PIN_11|GPIO_PIN_12;g.Mode=GPIO_MODE_OUTPUT_PP;g.Pull=GPIO_NOPULL;HAL_GPIO_Init(GPIOA,&g);
+    g.Pin=GPIO_PIN_6|GPIO_PIN_7;HAL_GPIO_Init(GPIOB,&g);
+#endif
     g.Pin=GPIO_PIN_3|GPIO_PIN_4|GPIO_PIN_5;g.Mode=GPIO_MODE_AF_PP;g.Pull=GPIO_NOPULL;g.Speed=GPIO_SPEED_FREQ_HIGH;g.Alternate=GPIO_AF0_SPI1;HAL_GPIO_Init(GPIOB,&g);
     g.Pin=GPIO_PIN_4;g.Pull=GPIO_PULLDOWN;HAL_GPIO_Init(GPIOB,&g);
     /* Allow both SPI slaves to leave reset before the first transaction. */
@@ -71,19 +79,37 @@ static void adc_init(void)
 }
 static st_result exchange(void *ctx,const uint8_t *tx,uint8_t *rx,size_t n)
 {
+#ifdef ST_RTOS
+    chip_select *cs=ctx;
+    bool idle=!cs->selected;
+    if(idle)st_os_bus(true);
+#else
     (void)ctx;
+#endif
+    st_result result=ST_OK;
     /* Keep 8-bit accesses explicit. The simulator does not reproduce the
        STM32 packed 16-bit RX FIFO read used by HAL for multi-byte buffers.
        CS remains asserted by the caller across the complete transaction. */
     for(size_t i=0;i<n;++i) {
         HAL_StatusTypeDef r=HAL_SPI_TransmitReceive(&spi,(uint8_t *)(tx+i),rx+i,1,10);
-        if(r!=HAL_OK)return r==HAL_TIMEOUT?ST_TIMEOUT:ST_BUS;
+        if(r!=HAL_OK){result=r==HAL_TIMEOUT?ST_TIMEOUT:ST_BUS;break;}
     }
-    return ST_OK;
+#ifdef ST_RTOS
+    if(idle)st_os_bus(false);
+#endif
+    return result;
 }
 static void select_chip(void *ctx,bool active)
 {
-    chip_select *cs=ctx;HAL_GPIO_WritePin(cs->port,cs->pin,active?GPIO_PIN_RESET:GPIO_PIN_SET);
+    chip_select *cs=ctx;
+#ifdef ST_RTOS
+    if(active && !cs->selected)st_os_bus(true);
+#endif
+    HAL_GPIO_WritePin(cs->port,cs->pin,active?GPIO_PIN_RESET:GPIO_PIN_SET);
+#ifdef ST_RTOS
+    bool held=cs->selected;cs->selected=active;
+    if(!active && held)st_os_bus(false);
+#endif
 }
 static uint32_t time_for_bus(void *ctx){(void)ctx;return HAL_GetTick();}
 static bool sample_adc(uint16_t *raw)
@@ -104,7 +130,7 @@ static uint32_t micros(void)
         pending=SCB->ICSR & SCB_ICSR_PENDSTSET_Msk;
         if(pending)cycles=SysTick->VAL;
     } while(ms!=HAL_GetTick());
-    return (ms+(pending!=0))*1000u+(SysTick->LOAD-cycles)/48u;
+    return ms*1000u+(pending!=0)*(uint32_t)uwTickFreq*1000u+(SysTick->LOAD-cycles)/48u;
 }
 static bool receive(uint8_t *c)
 {
@@ -114,7 +140,20 @@ static bool receive(uint8_t *c)
     rx_read=(uint16_t)((rx_read+1u)&255u);return true;
 }
 static uint32_t lost(void){return rx_overflow;}
-static void log_line(const char *text){(void)HAL_UART_Transmit(&huart2,(uint8_t *)text,(uint16_t)strlen(text),100);}
+static void log_line(const char *text)
+{
+#ifdef ST_RTOS
+    st_os_log(true);
+#endif
+    if(HAL_UART_Transmit(&huart2,(uint8_t *)text,(uint16_t)strlen(text),2000)!=HAL_OK)++tx_errors;
+    /* The HAL TX timeout path also disables RX interrupts. This receiver is
+       independent of HAL's transaction state and must remain enabled. */
+    __HAL_UART_ENABLE_IT(&huart2,UART_IT_RXNE);
+    SET_BIT(USART2->CR3,USART_CR3_EIE);
+#ifdef ST_RTOS
+    st_os_log(false);
+#endif
+}
 static void led(bool on){HAL_GPIO_WritePin(GPIOA,GPIO_PIN_5,on?GPIO_PIN_SET:GPIO_PIN_RESET);}
 /* RX does not use HAL's one-byte transaction state. Overrun is an error in the
    byte stream, not a reason to disable the interrupt or reuse a partial line. */
@@ -133,7 +172,11 @@ void USART2_IRQHandler(void)
         if(byte=='\n')rx_times[rx_write]=micros();
         __DMB();rx_write=next;
     }
+#ifdef ST_RTOS
+    if(byte=='\n')st_os_uart_isr();
+#endif
 }
+uint32_t st_board_tx_errors(void){return tx_errors;}
 static void flush_rx(void)
 {
     uint32_t mask=__get_PRIMASK();

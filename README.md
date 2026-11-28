@@ -1,15 +1,15 @@
-# ShiftToken · Суперцикл
+# ShiftToken · FreeRTOS-B
 
 Термінал обліку робочих сесій для Nucleo-C031C6. Версія для порівняння з активними об’єктами ЛР5.
 
-[Вимоги](docs/PRD.md) · [Виміряні файли й контрольні суми](docs/firmware/lab3/identity.json)
+[Вимоги](docs/PRD.md) · [Виміряні файли й контрольні суми](docs/firmware/lab4/identity.json)
 
 Для відтворення у Docker з кореня проєкту виконайте
 
 ```sh
 make image
-docker run --rm -v "$PWD:/workspace" -w /workspace shifttoken-build:lab2 make -C firmware all BUILD_DIR=build BUILD_ID=4553ba0c86129c6f
-python3 tools/create_sd_image.py
+docker run --rm -v "$PWD:/workspace" -w /workspace shifttoken-build:lab2 make -C firmware all BUILD_DIR=build-l4-runtimeclock20261115-product1000 BUILD_ID=37899b940a93a700 BENCH=0 TICK_HZ=1000
+python3 tools/create_sd_image.py --path sim/lab4-demo.img
 ```
 
 Wokwi завантажує збережений виміряний образ. UART працює на 115200 8N1.

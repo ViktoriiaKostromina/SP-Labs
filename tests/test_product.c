@@ -47,7 +47,26 @@ static const st_platform io={.now=tick,.adc=adc,.button=button,.rx=rx,.rx_lost=r
                             .log=logline,.led=nop,.capture=nop};
 static const st_product_port port={.io=&io,.micros=micros,.rx_end_us=micros,.rx_flush=flush,.stack_used=zero,
                                     .heap_used=zero,.reaction=nop};
-static void run(unsigned ms){for(unsigned i=0;i<ms;++i){++now;st_product_tick();}}
+#ifdef ST_RTOS
+static st_product_event pending_events[16];
+static unsigned event_head,event_tail;
+bool st_product_post(const st_product_event *e)
+{
+    assert(event_tail-event_head<16);
+    pending_events[event_tail++%16]=*e;return true;
+}
+#endif
+static void run(unsigned ms)
+{
+    for(unsigned i=0;i<ms;++i){
+        ++now;
+#ifdef ST_RTOS
+        st_product_inputs();st_product_radio();
+        if(event_tail!=event_head)st_product_dispatch(&pending_events[event_head++%16]);
+#endif
+        st_product_tick();
+    }
+}
 static void command(const char *s){in=s;run(25);assert(!*in);}
 static void expect(const char *s)
 {

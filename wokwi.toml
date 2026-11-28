@@ -1,11 +1,11 @@
 [wokwi]
 version = 1
-firmware = 'docs/firmware/lab3/firmware.hex'
-elf = 'docs/firmware/lab3/firmware.elf'
-vcdFile = 'sim/demo.vcd'
+firmware = 'docs/firmware/lab4/firmware.hex'
+elf = 'docs/firmware/lab4/firmware.elf'
+vcdFile = 'sim/lab4-demo.vcd'
 rfc2217ServerPort = 4049
 
 [[sdcard]]
-image = 'sim/demo.img'
+image = 'sim/lab4-demo.img'
 size = '8M'
 writeback = true
