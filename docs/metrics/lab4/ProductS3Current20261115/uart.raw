@@ -1,0 +1,12 @@
+BOOT product=ShiftToken lab=4 build=37899b940a93a700 t_ms=55
+DEVICE t_ms=67 name=rfid ready=1 id=146
+DEVICE t_ms=100 name=sd ready=1
+DEVICE t_ms=128 name=adc ready=1 raw=2050 job=3
+RECOVER t_ms=195 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=1055 n=1 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=62 stack=740 heap=0
+ACK t_ms=1087 cmd=status lf_to_ack_us=749
+STATUS t_ms=1092 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1137 cmd=status lf_to_ack_us=296
+STATUS t_ms=1143 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+ACK t_ms=1187 cmd=status lf_to_ack_us=392
+STATUS t_ms=1193 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0

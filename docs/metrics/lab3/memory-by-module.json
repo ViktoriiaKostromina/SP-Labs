@@ -1,0 +1,100 @@
+{
+  "map_sha256": "f77d98c40f68afffb88bcab5534b954124de7a8c6d8c64de5ff4f0ed3af5fb72",
+  "method": "Map input contributions to linked .text/.data/.bss; .data counts in flash and RAM. .rodata is reported separately because GNU ld merges literals and overlaps object entries. Padding, vectors and stack/heap reserve are not assigned to objects.",
+  "by_object": {
+    "board.o": {
+      "flash": 1376,
+      "ram": 1680
+    },
+    "journal.o": {
+      "flash": 736,
+      "ram": 0
+    },
+    "main.o": {
+      "flash": 28,
+      "ram": 0
+    },
+    "product.o": {
+      "flash": 4052,
+      "ram": 1448
+    },
+    "rfid.o": {
+      "flash": 1178,
+      "ram": 0
+    },
+    "runtime": {
+      "flash": 5132,
+      "ram": 436
+    },
+    "sd_sector.o": {
+      "flash": 1086,
+      "ram": 0
+    },
+    "session.o": {
+      "flash": 228,
+      "ram": 0
+    },
+    "startup_stm32c031xx.o": {
+      "flash": 82,
+      "ram": 0
+    },
+    "stm32c0xx_hal.o": {
+      "flash": 184,
+      "ram": 12
+    },
+    "stm32c0xx_hal_adc.o": {
+      "flash": 1908,
+      "ram": 0
+    },
+    "stm32c0xx_hal_adc_ex.o": {
+      "flash": 284,
+      "ram": 0
+    },
+    "stm32c0xx_hal_cortex.o": {
+      "flash": 160,
+      "ram": 0
+    },
+    "stm32c0xx_hal_gpio.o": {
+      "flash": 396,
+      "ram": 0
+    },
+    "stm32c0xx_hal_msp.o": {
+      "flash": 140,
+      "ram": 0
+    },
+    "stm32c0xx_hal_rcc.o": {
+      "flash": 1128,
+      "ram": 0
+    },
+    "stm32c0xx_hal_spi.o": {
+      "flash": 1308,
+      "ram": 0
+    },
+    "stm32c0xx_hal_uart.o": {
+      "flash": 1240,
+      "ram": 0
+    },
+    "stm32c0xx_it.o": {
+      "flash": 16,
+      "ram": 0
+    },
+    "sysmem.o": {
+      "flash": 88,
+      "ram": 4
+    },
+    "system_stm32c0xx.o": {
+      "flash": 20,
+      "ram": 4
+    },
+    "token_inputs.o": {
+      "flash": 308,
+      "ram": 0
+    }
+  },
+  "unassigned_in_sections": {
+    ".bss": 4,
+    ".data": 0,
+    ".rodata": 1968,
+    ".text": 14
+  }
+}

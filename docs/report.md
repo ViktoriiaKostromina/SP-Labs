@@ -33,7 +33,7 @@ ShiftToken призначений для навчальної майстерні
 
 Середовище проєкту: Ubuntu 24.04, Docker, STM32 HAL, Wokwi. Збережено Nucleo-C031C6 з Cortex-M0+, 48 МГц, 32 КБ flash і 12 КБ RAM. Використано дозволений SP-Boilerplate на основі офіційного прикладу Wokwi STM32; збережено ліцензії ST/CMSIS. Вихідна конфігурація .ioc включає USART2, GPIO і I²C1. На цьому етапі датчики не підключені.
 
-Команда make build створює окремий Docker-образ shifttoken-build:lab12 і запускає ARM GCC у /workspace від UID/GID власника. Після make clean виконано дві повні збірки. arm-none-eabi-gcc: 13.2.1; пакети та версії збережено у docs/evidence/lab1/toolchain.txt. Збірка на macOS є запуском Linux-контейнера, а не нативною ARM-збіркою macOS.
+Команда make build створює окремий Docker-образ shifttoken-build:lab12 і запускає ARM GCC у /workspace від UID/GID власника. Після make clean виконано дві повні збірки. arm-none-eabi-gcc: 13.2.1; пакети та версії збережено у docs/evidence/lab1/toolchain.txt. ARM GCC працював у Linux-контейнері.
 
 | Артефакт | Результат порівняння |
 |---|---|

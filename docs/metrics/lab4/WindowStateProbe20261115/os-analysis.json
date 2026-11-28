@@ -1,0 +1,99 @@
+{
+  "source_sha256": {
+    "uart.raw": "f148a34695a30736c15aec341d3195b9200c8e7b4257becb649729a0d8c4d4a7",
+    "signals.vcd": "38ba7a0ce21f466f56c32fada12974a48c31b7c9ea9a7663d61c25554333991e"
+  },
+  "bench_samples": {},
+  "bench_summary": {},
+  "tasks": {
+    "session": {
+      "runtime_us": 70072039,
+      "free_min_bytes": 988,
+      "priority": 2,
+      "runtime_share_pct": 0.03327649317383233
+    },
+    "IDLE": {
+      "runtime_us": 2592979,
+      "free_min_bytes": 436,
+      "priority": 0,
+      "runtime_share_pct": 0.0012313791524375447
+    },
+    "inputs": {
+      "runtime_us": 7956315,
+      "free_min_bytes": 508,
+      "priority": 4,
+      "runtime_share_pct": 0.003778372451618823
+    },
+    "rfid": {
+      "runtime_us": 210494569490,
+      "free_min_bytes": 500,
+      "priority": 3,
+      "runtime_share_pct": 99.9617137552221
+    }
+  },
+  "task_counter_sum_us": 210575190823,
+  "os": {
+    "tick_hz": 1000,
+    "ticks": 121792,
+    "tick_us_hi": 0,
+    "tick_us_lo": 4378518,
+    "tick_max_us": 125,
+    "switches": 58411,
+    "heap_total": 6144,
+    "free": 152,
+    "min_free": 152,
+    "q_lost": 0,
+    "q_high": 1,
+    "bus_wait_max": 68878,
+    "tx_errors": 0,
+    "heap_peak_bytes": 5992,
+    "tick_wrapper_total_us": 4378518
+  },
+  "vcd_last_ns": 122329693950,
+  "vcd_channels": [
+    "PAUSE",
+    "CLOSE",
+    "ADC",
+    "REACTION",
+    "TASK0",
+    "TICK",
+    "PRESENT_OR_RF_CS",
+    "TASK1"
+  ],
+  "tick_vcd_us": {
+    "n": 122264,
+    "min": 53.875,
+    "avg": 65.37142331348558,
+    "max": 164.575,
+    "p99": 97.0
+  },
+  "tick_vcd_period_us": {
+    "n": 122263,
+    "min": 933.625,
+    "avg": 999.9791727669042,
+    "max": 1065.95,
+    "p99": 1000.875
+  },
+  "task_trace": {
+    "codes": {
+      "0": "idle",
+      "1": "inputs",
+      "2": "rfid",
+      "3": "session"
+    },
+    "segments": 59034,
+    "scheduled_ns": {
+      "idle": 2802715950,
+      "inputs": 8224670550,
+      "rfid": 41291228475,
+      "session": 70007276200
+    },
+    "scope": "includes interrupt execution while that task is current; not pure task CPU"
+  },
+  "measurement_limits": [
+    "MCU log durations include preemption/waiting.",
+    "GPIO notify is API+dispatch to first task statement; it is not pure assembly context switch.",
+    "Tick GPIO covers wrapper body, excludes vector prologue/epilogue and PendSV.",
+    "Task stack minimum is untouched painted words, in 4-byte units; heap contains task stacks and must not be double counted."
+  ]
+}

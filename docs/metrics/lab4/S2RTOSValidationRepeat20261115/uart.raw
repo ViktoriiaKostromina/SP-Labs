@@ -1,0 +1,20 @@
+BOOT product=ShiftToken lab=4 build=37899b940a93a700 t_ms=55
+DEVICE t_ms=67 name=rfid ready=1 id=146
+DEVICE t_ms=100 name=sd ready=1
+DEVICE t_ms=128 name=adc ready=1 raw=2050 job=3
+RECOVER t_ms=195 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=1055 n=1 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=62 stack=740 heap=0
+BEAT t_ms=2055 n=2 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=58 stack=740 heap=0
+BEAT t_ms=3055 n=3 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=56 stack=740 heap=0
+BEAT t_ms=4055 n=4 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=56 stack=740 heap=0
+COMMIT t_ms=5330 accepted_ms=5050 seq=1 action=1 src=rfid store_us=279674
+SESSION t_ms=5340 seq=1 event=1 state=ACTIVE uid=31112233 job=3 active_ms=0 pause_ms=0
+BEAT t_ms=5351 n=5 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=58 stack=740 heap=0
+BEAT t_ms=6055 n=6 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=61 stack=740 heap=0
+BEAT t_ms=7055 n=7 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=64 stack=740 heap=0
+BEAT t_ms=8055 n=8 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=63 stack=740 heap=0
+BEAT t_ms=9055 n=9 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=62 stack=740 heap=0
+BEAT t_ms=10055 n=10 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=61 stack=740 heap=0
+BEAT t_ms=11055 n=11 seq=1 state=ACTIVE rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=60 stack=740 heap=0
+ACK t_ms=11088 cmd=status lf_to_ack_us=843
+STATUS t_ms=11095 seq=1 event=1 state=ACTIVE uid=31112233 job=3 active_ms=6044 pause_ms=0

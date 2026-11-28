@@ -1,0 +1,48 @@
+{
+  "variant": "stackfull",
+  "complete": true,
+  "fatal": null,
+  "samples": [
+    {
+      "kind": "unchecked_stack_survived",
+      "n": 0,
+      "us": 3
+    }
+  ],
+  "errors": [],
+  "wall_s": 4.054044834,
+  "inputs": {
+    "mode": 1,
+    "trace": false,
+    "bench": true,
+    "quiet_uart": false,
+    "port": 48468,
+    "probes": {
+      "0": "nucleo:PB6",
+      "1": "nucleo:PB7",
+      "2": "nucleo:PA12",
+      "3": "nucleo:PA10",
+      "4": "nucleo:PA11",
+      "5": "nucleo:PA2",
+      "6": "nucleo:PA7",
+      "7": "nucleo:PA9"
+    },
+    "sha256": {
+      "diagram.json": "451cc4d3b4ccc7493eaac875aba63abbf5832309d401741167daac52f2d562f8",
+      "shift-fixture.chip.wasm": "ab046b837abb86b66ebebf63fbe11d934e452a716210e443ed5bf4942b6f60d7",
+      "firmware.elf": "800d00e16a70a591b8d3756c1ac31539fa32dc8377c1a3223281351bf19a311e",
+      "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "firmware.hex": "da6b79e0d3bd0e8f0938b3b7144bda2d4f6edb362106607150d8efd49c8805b9",
+      "firmware.bin": "5728ad636247f8333ec9dfdd5269f4c0c9b690daca1603ee5be68750d08b0fe2",
+      "shift-fixture.chip.json": "47610b01fe6a3ed832e69212e7b0107347e437988ad92da246d4fc18e9008db5",
+      "wokwi.toml": "a0d560e81032860f964c4f33c996334661561d3067c052160f428cc606ab22fe",
+      ".vscode/settings.json": "027efd17cbdfb9d310a03f4cbe8c68badfc27107204a6a0a22487837af882bc9"
+    },
+    "tick_trace": false
+  },
+  "sha256": {
+    "uart.raw": "11991163260c4fbc155348fd66ed6f3eb2ea24ce65cff80f7e88ee394729b538",
+    "signals.vcd": "a1a567d15a020264ec03d413fd60e1867e29025aa3123fb74f3d38bd425899f5",
+    "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74"
+  }
+}

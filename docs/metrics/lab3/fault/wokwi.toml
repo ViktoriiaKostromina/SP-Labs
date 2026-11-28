@@ -1,0 +1,14 @@
+[wokwi]
+version = 1
+firmware = 'firmware.hex'
+elf = 'firmware.elf'
+vcdFile = 'signals.vcd'
+rfc2217ServerPort = 44143
+[[sdcard]]
+image = 'journal.img'
+size = '8M'
+writeback = true
+
+[[chip]]
+name = 'shift-fixture'
+binary = 'shift-fixture.chip.wasm'

@@ -13,3 +13,7 @@ python3 tools/create_sd_image.py --path sim/lab4-demo.img
 ```
 
 Wokwi завантажує збережений виміряний образ. UART працює на 115200 8N1.
+
+[Звіт ЛР4](docs/reports/Лабораторна_робота_4_Вікторія_Костроміна_ІО-36.pdf).
+
+[Порівняння, пропуски строків і перервані S2](docs/lab4-report.md).

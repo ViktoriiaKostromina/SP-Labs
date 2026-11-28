@@ -1,0 +1,500 @@
+{
+  "date": "2026-11-15",
+  "scope": "Own native simulator measurements; RTOS-A functional S3 is distinct from primary RTOS-B. Failed runs preserved. Gzip hashes include decoded content identity.",
+  "files": [
+    {
+      "path": "docs/metrics/lab4/BaselineS320261115/vcd-lab4.result.json",
+      "sha256": "b432dc7210ca068ec5a4cffbff5d3fb1c654c70a15e9d369265a6507de746b8a",
+      "origin": "ShiftToken-Lab4-BaselineS320261115/vcd-lab4.result.json"
+    },
+    {
+      "path": "docs/metrics/lab4/BaselineS320261115/uart.raw",
+      "sha256": "1e0727743f19ddc1773cc5f92b4c7ea6d3f4848a896600999c8036d1ee20e84e",
+      "origin": "ShiftToken-Lab4-BaselineS320261115/uart.raw"
+    },
+    {
+      "path": "docs/metrics/lab4/BaselineS320261115/tx.jsonl",
+      "sha256": "d870fc4daefbc686a847b4c152a9612ccc39856af9600ad44314a4f2e6c7a053",
+      "origin": "ShiftToken-Lab4-BaselineS320261115/tx.jsonl"
+    },
+    {
+      "path": "docs/metrics/lab4/BaselineS320261115/S3.result.json",
+      "sha256": "9b169b0da4220db9e8728203ed59ab210df097c6fe8eb1d52fe84481da69e332",
+      "origin": "ShiftToken-Lab4-BaselineS320261115/S3.result.json"
+    },
+    {
+      "path": "docs/metrics/lab4/BaselineS320261115/journal.result.json",
+      "sha256": "7ad5b5dbaaa6b14179c641713631f5e00af561c98df914932c5118e09aa0d55a",
+      "origin": "ShiftToken-Lab4-BaselineS320261115/journal.result.json"
+    },
+    {
+      "path": "docs/captures/lab4/BaselineS320261115-signals.vcd.gz",
+      "sha256": "3bf7c4a3ba43a991dc5dcceb5463ca816dda2c4302e795164a3dcf3bdf742ad9",
+      "decoded_sha256": "8e63df03d6982c73eb26fa7512afd1b4a72db3361d6a3a68ba83e21ce0518169",
+      "origin": "ShiftToken-Lab4-BaselineS320261115/signals.vcd"
+    },
+    {
+      "path": "docs/metrics/lab4/BaselineS320261115/journal.img.gz",
+      "sha256": "2c5fbc9ee2c3998c14abc46a8fda5d45951f335a0310369c431c93831fb96865",
+      "decoded_sha256": "9e488422cfb82c7d91e3c98052b9ebea1aa3af1d03d7d456355876b06331e57a",
+      "origin": "ShiftToken-Lab4-BaselineS320261115/journal.img"
+    },
+    {
+      "path": "docs/metrics/lab4/WindowStateProbe20261115/vcd-lab4.result.json",
+      "sha256": "87f849d4012388150c12f8ec04687c284f7162ea6b586207407ee1d3027c7ef9",
+      "origin": "ShiftToken-Lab4-WindowStateProbe20261115/vcd-lab4.result.json"
+    },
+    {
+      "path": "docs/metrics/lab4/WindowStateProbe20261115/uart.raw",
+      "sha256": "f148a34695a30736c15aec341d3195b9200c8e7b4257becb649729a0d8c4d4a7",
+      "origin": "ShiftToken-Lab4-WindowStateProbe20261115/uart.raw"
+    },
+    {
+      "path": "docs/metrics/lab4/WindowStateProbe20261115/task-timeline.json",
+      "sha256": "fa1f58dc10349fe2a0c47e990388b6f4aa57be7ed3bd49716c9601bd830b6157",
+      "origin": "ShiftToken-Lab4-WindowStateProbe20261115/task-timeline.json"
+    },
+    {
+      "path": "docs/metrics/lab4/WindowStateProbe20261115/tx.jsonl",
+      "sha256": "0a936789de5a5a6af0d904f882ee09902c5899619391bb6c7510053341d331e8",
+      "origin": "ShiftToken-Lab4-WindowStateProbe20261115/tx.jsonl"
+    },
+    {
+      "path": "docs/metrics/lab4/WindowStateProbe20261115/os-analysis.json",
+      "sha256": "641f884c155c77fef128d57de2cd3ce6458d1064d4c784ba20c5e8d9c1cb1338",
+      "origin": "ShiftToken-Lab4-WindowStateProbe20261115/os-analysis.json"
+    },
+    {
+      "path": "docs/metrics/lab4/WindowStateProbe20261115/S3.result.json",
+      "sha256": "8bf774a98dc294a6d9509b641f3dc3b254eb622875fbbde58c0fbb287aa7239c",
+      "origin": "ShiftToken-Lab4-WindowStateProbe20261115/S3.result.json"
+    },
+    {
+      "path": "docs/metrics/lab4/WindowStateProbe20261115/journal.result.json",
+      "sha256": "526ad319b0fb48b8d51de06929ae7fc8a2c3203d6c0c62b35478134431a3a2b9",
+      "origin": "ShiftToken-Lab4-WindowStateProbe20261115/journal.result.json"
+    },
+    {
+      "path": "docs/captures/lab4/WindowStateProbe20261115-signals.vcd.gz",
+      "sha256": "ea86a424e9df8798f0d1cc2c35ede93a180e3721de25c4e5b341c6a0d966b5cc",
+      "decoded_sha256": "38ba7a0ce21f466f56c32fada12974a48c31b7c9ea9a7663d61c25554333991e",
+      "origin": "ShiftToken-Lab4-WindowStateProbe20261115/signals.vcd"
+    },
+    {
+      "path": "docs/metrics/lab4/WindowStateProbe20261115/journal.img.gz",
+      "sha256": "8fcc2aa7bf28cb5055aa3c87f4dd3c8c5c10940c7b55dcecdf1ea3d953b40519",
+      "decoded_sha256": "d26b4cc9cba4d8afd4e1926f4b989f2cc778efa30a9ff6f4cb803bf8b2681565",
+      "origin": "ShiftToken-Lab4-WindowStateProbe20261115/journal.img"
+    },
+    {
+      "path": "docs/metrics/lab4/ProductS3Current20261115/failure-assessment.json",
+      "sha256": "1bcbab2850e03cbaf5b3d7f064187d6ed0b197f63281b38c078b16d380cc9f9f",
+      "origin": "ShiftToken-Lab4-ProductS3Current20261115/failure-assessment.json"
+    },
+    {
+      "path": "docs/metrics/lab4/ProductS3Current20261115/uart.raw",
+      "sha256": "31244927b0ac1d199cb9f199b693c97a1beb042ffd9b22193b0db70b77ffe633",
+      "origin": "ShiftToken-Lab4-ProductS3Current20261115/uart.raw"
+    },
+    {
+      "path": "docs/metrics/lab4/ProductS3Current20261115/task-timeline.json",
+      "sha256": "bcc7a41508f02864ac2c0f73137c25ded4e9cdf38480fbf4d0585990190375fa",
+      "origin": "ShiftToken-Lab4-ProductS3Current20261115/task-timeline.json"
+    },
+    {
+      "path": "docs/metrics/lab4/ProductS3Current20261115/tx.jsonl",
+      "sha256": "f7f2737c861581b9e064b1068643a26c5712b4de35ab5681370baa818f3d797e",
+      "origin": "ShiftToken-Lab4-ProductS3Current20261115/tx.jsonl"
+    },
+    {
+      "path": "docs/metrics/lab4/ProductS3Current20261115/os-analysis.json",
+      "sha256": "a4010e17e096fddbf129c47a943153bfaffb703303fb16e4e7514ae9f928dec5",
+      "origin": "ShiftToken-Lab4-ProductS3Current20261115/os-analysis.json"
+    },
+    {
+      "path": "docs/metrics/lab4/ProductS3Current20261115/S3.result.json",
+      "sha256": "fe908c0bf1817a45ce19b87f254069231d79cc39adaed0885ade765d405a3b09",
+      "origin": "ShiftToken-Lab4-ProductS3Current20261115/S3.result.json"
+    },
+    {
+      "path": "docs/metrics/lab4/ProductS3Current20261115/journal.result.json",
+      "sha256": "9e2f6b0a21651ee8e3d81ab23d07809ae19207df33ed05daf282a7cc2b63173f",
+      "origin": "ShiftToken-Lab4-ProductS3Current20261115/journal.result.json"
+    },
+    {
+      "path": "docs/captures/lab4/ProductS3Current20261115-signals.vcd.gz",
+      "sha256": "132d1c31fddd5533bf05584a7838858e687e6fa3a3d83ea373fa419ba9fa8753",
+      "decoded_sha256": "5045f244088c995372b21407fccbe6792b09f0c2d726d21bd9f6a22f4c9dadc5",
+      "origin": "ShiftToken-Lab4-ProductS3Current20261115/signals.vcd"
+    },
+    {
+      "path": "docs/metrics/lab4/ProductS3Current20261115/journal.img.gz",
+      "sha256": "646a4bcfa1693c6422c96db3ce0d9893a2003a3d33645aa07ed32f39bc5c1e9c",
+      "decoded_sha256": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "origin": "ShiftToken-Lab4-ProductS3Current20261115/journal.img"
+    },
+    {
+      "path": "docs/metrics/lab4/ProductS1Current20261115/vcd-lab4.result.json",
+      "sha256": "9b02996e7e375570e26cf406722a41d24f489e547a48d346ee8b0592703948a9",
+      "origin": "ShiftToken-Lab4-ProductS1Current20261115/vcd-lab4.result.json"
+    },
+    {
+      "path": "docs/metrics/lab4/ProductS1Current20261115/S1.result.json",
+      "sha256": "7c0fc344fefde146948ab2f97383ceee03d5da68dae712b26c7868f30e9628ef",
+      "origin": "ShiftToken-Lab4-ProductS1Current20261115/S1.result.json"
+    },
+    {
+      "path": "docs/metrics/lab4/ProductS1Current20261115/uart.raw",
+      "sha256": "a7f91bbf89625276ce8eac44664013a9bdbc7c851f0cbcdd938034c73561403c",
+      "origin": "ShiftToken-Lab4-ProductS1Current20261115/uart.raw"
+    },
+    {
+      "path": "docs/metrics/lab4/ProductS1Current20261115/task-timeline.json",
+      "sha256": "42e0d0fb04e2af80efd1dd2565baf5a7e6791ef5fa7ec7027ccb7dd22a3cbb28",
+      "origin": "ShiftToken-Lab4-ProductS1Current20261115/task-timeline.json"
+    },
+    {
+      "path": "docs/metrics/lab4/ProductS1Current20261115/tx.jsonl",
+      "sha256": "9304bbcd1ef185a8e6952042c9d6cde0b330db5296e7caacab28c430bc071bc9",
+      "origin": "ShiftToken-Lab4-ProductS1Current20261115/tx.jsonl"
+    },
+    {
+      "path": "docs/metrics/lab4/ProductS1Current20261115/os-analysis.json",
+      "sha256": "938a9c57fd73df1d6cc9628e3a19b7207974f5f292204f767bf1966920831bfe",
+      "origin": "ShiftToken-Lab4-ProductS1Current20261115/os-analysis.json"
+    },
+    {
+      "path": "docs/metrics/lab4/ProductS1Current20261115/journal.result.json",
+      "sha256": "9e2f6b0a21651ee8e3d81ab23d07809ae19207df33ed05daf282a7cc2b63173f",
+      "origin": "ShiftToken-Lab4-ProductS1Current20261115/journal.result.json"
+    },
+    {
+      "path": "docs/captures/lab4/ProductS1Current20261115-signals.vcd.gz",
+      "sha256": "0ac19f85d17c0ad6aba47db4142b1b410392f7987b82d21777a7d362f2488327",
+      "decoded_sha256": "79fa5703318f550106fe02ac49cbc25b64cd8b69fb4b3bb3e295f2e1e6713101",
+      "origin": "ShiftToken-Lab4-ProductS1Current20261115/signals.vcd"
+    },
+    {
+      "path": "docs/metrics/lab4/ProductS1Current20261115/journal.img.gz",
+      "sha256": "646a4bcfa1693c6422c96db3ce0d9893a2003a3d33645aa07ed32f39bc5c1e9c",
+      "decoded_sha256": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "origin": "ShiftToken-Lab4-ProductS1Current20261115/journal.img"
+    },
+    {
+      "path": "docs/metrics/lab4/OSBench20261115/bench.result.json",
+      "sha256": "ef0b1160f19fcea3828857db788fd2eb0f494d3cf128f9f20d5369850c7d858e",
+      "origin": "ShiftToken-Lab4-OSBench20261115/bench.result.json"
+    },
+    {
+      "path": "docs/metrics/lab4/OSBench20261115/uart.raw",
+      "sha256": "a3de0afdb399f78ba85ae4dca071fbb457ee3d253ca5ed97f8fd2ad6e3fa0a70",
+      "origin": "ShiftToken-Lab4-OSBench20261115/uart.raw"
+    },
+    {
+      "path": "docs/metrics/lab4/OSBench20261115/task-timeline.json",
+      "sha256": "34e1cef49c31196de58755a3342b344b99ad2078749afcab7ece88331d538874",
+      "origin": "ShiftToken-Lab4-OSBench20261115/task-timeline.json"
+    },
+    {
+      "path": "docs/metrics/lab4/OSBench20261115/os-analysis.json",
+      "sha256": "c822e24d7b3f933d3688d3f572f6e269ce3060afd4a7a8b83e91f7af4eb03bbd",
+      "origin": "ShiftToken-Lab4-OSBench20261115/os-analysis.json"
+    },
+    {
+      "path": "docs/captures/lab4/OSBench20261115-signals.vcd.gz",
+      "sha256": "082df7444838303e99dd5d53baad5810630fedef9b454d5a0ed6797c141cbff3",
+      "decoded_sha256": "f4a79151dbe5178a28b978c4555250517c833f92c601754c5a70d245a6659f33",
+      "origin": "ShiftToken-Lab4-OSBench20261115/signals.vcd"
+    },
+    {
+      "path": "docs/metrics/lab4/OSBench20261115/journal.img.gz",
+      "sha256": "646a4bcfa1693c6422c96db3ce0d9893a2003a3d33645aa07ed32f39bc5c1e9c",
+      "decoded_sha256": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "origin": "ShiftToken-Lab4-OSBench20261115/journal.img"
+    },
+    {
+      "path": "docs/metrics/lab4/Tick10020261115/uart.raw",
+      "sha256": "ac4918a13de67133ba5cf3b27eb89b38f904f5d761dbf939e162e9e744817dd9",
+      "origin": "ShiftToken-Lab4-Tick10020261115/uart.raw"
+    },
+    {
+      "path": "docs/metrics/lab4/Tick10020261115/task-timeline.json",
+      "sha256": "566d94ce1ffd98c6aeda51e04c9d1cf2a93a1fc881d4f880e7e3164dbd0b69a2",
+      "origin": "ShiftToken-Lab4-Tick10020261115/task-timeline.json"
+    },
+    {
+      "path": "docs/metrics/lab4/Tick10020261115/tx.jsonl",
+      "sha256": "2a1ba8bfc58f3cc162a7d69ee62aaf367981633d13e14b74735939e8a6ad1c56",
+      "origin": "ShiftToken-Lab4-Tick10020261115/tx.jsonl"
+    },
+    {
+      "path": "docs/metrics/lab4/Tick10020261115/os-analysis.json",
+      "sha256": "b58b4dc7275f1642140a356eb82f7dc3ddceb177149a0458bc6eb154f79e8b5e",
+      "origin": "ShiftToken-Lab4-Tick10020261115/os-analysis.json"
+    },
+    {
+      "path": "docs/metrics/lab4/Tick10020261115/S3.result.json",
+      "sha256": "106b17e83ca04cf90df2b1cf67fb143d7d6a6f74116c9ff6b23227f08a8d8efa",
+      "origin": "ShiftToken-Lab4-Tick10020261115/S3.result.json"
+    },
+    {
+      "path": "docs/metrics/lab4/Tick10020261115/journal.result.json",
+      "sha256": "9e2f6b0a21651ee8e3d81ab23d07809ae19207df33ed05daf282a7cc2b63173f",
+      "origin": "ShiftToken-Lab4-Tick10020261115/journal.result.json"
+    },
+    {
+      "path": "docs/captures/lab4/Tick10020261115-signals.vcd.gz",
+      "sha256": "8fc6cdec408cd226b2d9c7fbc2dd49dc4d72a9d2731858f006dfc3cfef9ac35a",
+      "decoded_sha256": "2babbed1d146a1d14e6f6c2546382c02c90af9c8951374674c3f218a79bd8423",
+      "origin": "ShiftToken-Lab4-Tick10020261115/signals.vcd"
+    },
+    {
+      "path": "docs/metrics/lab4/Tick10020261115/journal.img.gz",
+      "sha256": "646a4bcfa1693c6422c96db3ce0d9893a2003a3d33645aa07ed32f39bc5c1e9c",
+      "decoded_sha256": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "origin": "ShiftToken-Lab4-Tick10020261115/journal.img"
+    },
+    {
+      "path": "docs/metrics/lab4/StackFull20261115/bench.result.json",
+      "sha256": "2b1578469300c29abcbfb245f254dc948dca7b9717dabd92ad6e7ea3d275560e",
+      "origin": "ShiftToken-Lab4-StackFull20261115/bench.result.json"
+    },
+    {
+      "path": "docs/metrics/lab4/StackFull20261115/uart.raw",
+      "sha256": "11991163260c4fbc155348fd66ed6f3eb2ea24ce65cff80f7e88ee394729b538",
+      "origin": "ShiftToken-Lab4-StackFull20261115/uart.raw"
+    },
+    {
+      "path": "docs/metrics/lab4/StackFull20261115/task-timeline.json",
+      "sha256": "34e1cef49c31196de58755a3342b344b99ad2078749afcab7ece88331d538874",
+      "origin": "ShiftToken-Lab4-StackFull20261115/task-timeline.json"
+    },
+    {
+      "path": "docs/metrics/lab4/StackFull20261115/os-analysis.json",
+      "sha256": "caefd7f6cab5cb99cfd927b7dd9521c73dfef06d86d4a13e8bffd3717d344c2c",
+      "origin": "ShiftToken-Lab4-StackFull20261115/os-analysis.json"
+    },
+    {
+      "path": "docs/captures/lab4/StackFull20261115-signals.vcd.gz",
+      "sha256": "e46a67b3053d640370492032e011a0d2a4cb1c2ffd65d5975e0b56c3f41bbede",
+      "decoded_sha256": "a1a567d15a020264ec03d413fd60e1867e29025aa3123fb74f3d38bd425899f5",
+      "origin": "ShiftToken-Lab4-StackFull20261115/signals.vcd"
+    },
+    {
+      "path": "docs/metrics/lab4/StackFull20261115/journal.img.gz",
+      "sha256": "646a4bcfa1693c6422c96db3ce0d9893a2003a3d33645aa07ed32f39bc5c1e9c",
+      "decoded_sha256": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "origin": "ShiftToken-Lab4-StackFull20261115/journal.img"
+    },
+    {
+      "path": "docs/metrics/lab4/StackCheck20261115/bench.result.json",
+      "sha256": "0fca3eee32bbed9844a111a150b0b05684d506a78dd95cbf643a50773e1aa282",
+      "origin": "ShiftToken-Lab4-StackCheck20261115/bench.result.json"
+    },
+    {
+      "path": "docs/metrics/lab4/StackCheck20261115/uart.raw",
+      "sha256": "83051a151e01963190a0afb1902eb1be0554036d8cd461e1c968aabd0fb4a727",
+      "origin": "ShiftToken-Lab4-StackCheck20261115/uart.raw"
+    },
+    {
+      "path": "docs/captures/lab4/StackCheck20261115-signals.vcd.gz",
+      "sha256": "372fccf9900e8b15802a7566b7b1d363ce9934e2184d088a14cfccd39fdfb3cc",
+      "decoded_sha256": "b6e2771dd88fcac42e731c1550864ae2d7569d004c2707d772fe7a583e9758db",
+      "origin": "ShiftToken-Lab4-StackCheck20261115/signals.vcd"
+    },
+    {
+      "path": "docs/metrics/lab4/StackCheck20261115/journal.img.gz",
+      "sha256": "646a4bcfa1693c6422c96db3ce0d9893a2003a3d33645aa07ed32f39bc5c1e9c",
+      "decoded_sha256": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "origin": "ShiftToken-Lab4-StackCheck20261115/journal.img"
+    },
+    {
+      "path": "docs/metrics/lab4/StackUnchecked20261115/bench.result.json",
+      "sha256": "6652ffc8ff551aec210811bb30aee32e2de0048f522500dd531f908c7f8f0fa4",
+      "origin": "ShiftToken-Lab4-StackUnchecked20261115/bench.result.json"
+    },
+    {
+      "path": "docs/metrics/lab4/StackUnchecked20261115/uart.raw",
+      "sha256": "e6a37bdc5d0ac0ccc41c4b04eb22712816099a680db0cf847bc791b0d5aec763",
+      "origin": "ShiftToken-Lab4-StackUnchecked20261115/uart.raw"
+    },
+    {
+      "path": "docs/metrics/lab4/StackUnchecked20261115/task-timeline.json",
+      "sha256": "34e1cef49c31196de58755a3342b344b99ad2078749afcab7ece88331d538874",
+      "origin": "ShiftToken-Lab4-StackUnchecked20261115/task-timeline.json"
+    },
+    {
+      "path": "docs/metrics/lab4/StackUnchecked20261115/os-analysis.json",
+      "sha256": "86e38ef8921442afa1c43b9815f93cd81e230da41ee69e5075da4bbd13d93a74",
+      "origin": "ShiftToken-Lab4-StackUnchecked20261115/os-analysis.json"
+    },
+    {
+      "path": "docs/captures/lab4/StackUnchecked20261115-signals.vcd.gz",
+      "sha256": "701966957cd0467fa9a888284af1c5013af8b647ad490c16735576baf2611950",
+      "decoded_sha256": "5d1e2c7f03b1b6ecc4341c648db9d5b08dbeb485f5261060a667d21c0a099861",
+      "origin": "ShiftToken-Lab4-StackUnchecked20261115/signals.vcd"
+    },
+    {
+      "path": "docs/metrics/lab4/StackUnchecked20261115/journal.img.gz",
+      "sha256": "646a4bcfa1693c6422c96db3ce0d9893a2003a3d33645aa07ed32f39bc5c1e9c",
+      "decoded_sha256": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "origin": "ShiftToken-Lab4-StackUnchecked20261115/journal.img"
+    },
+    {
+      "path": "docs/metrics/lab4/Heap12820261115/bench.result.json",
+      "sha256": "778bf5050d651273dd4ad5470251aaecec535d9f4570f0d61e61e4ac3676bebf",
+      "origin": "ShiftToken-Lab4-Heap12820261115/bench.result.json"
+    },
+    {
+      "path": "docs/metrics/lab4/Heap12820261115/uart.raw",
+      "sha256": "e9ce51a630f419849f4c2155a8604538ba40ada1ce119a4d88757a21ba8af9e0",
+      "origin": "ShiftToken-Lab4-Heap12820261115/uart.raw"
+    },
+    {
+      "path": "docs/captures/lab4/Heap12820261115-signals.vcd.gz",
+      "sha256": "4d7c8e8686bb16251442e4b8ca21e521d550f60ee05d8e3deab4f8d0aef5222f",
+      "decoded_sha256": "ee1534c714fa89b02b99617dbcf548073a60a35a15eb668ad3bd0f7aabdbc24d",
+      "origin": "ShiftToken-Lab4-Heap12820261115/signals.vcd"
+    },
+    {
+      "path": "docs/metrics/lab4/Heap12820261115/journal.img.gz",
+      "sha256": "646a4bcfa1693c6422c96db3ce0d9893a2003a3d33645aa07ed32f39bc5c1e9c",
+      "decoded_sha256": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "origin": "ShiftToken-Lab4-Heap12820261115/journal.img"
+    },
+    {
+      "path": "docs/metrics/lab4/S2Baseline20261115/S2.result.json",
+      "sha256": "1c33074a00696c20fc992d4ba9a3b201919d87d9c82ff6e9da14ede557b6ef01",
+      "origin": "ShiftToken-Lab4-S2Baseline20261115/S2.result.json"
+    },
+    {
+      "path": "docs/metrics/lab4/S2Baseline20261115/uart.raw",
+      "sha256": "9028c907d633db5c8681fedd7b9e91a287eada6fb97f2e3bcc438671b8dff620",
+      "origin": "ShiftToken-Lab4-S2Baseline20261115/uart.raw"
+    },
+    {
+      "path": "docs/metrics/lab4/S2Baseline20261115/tx.jsonl",
+      "sha256": "67c7035adaab3376303bb943aa1b47cef04ef67be11f8005175967864252cb3c",
+      "origin": "ShiftToken-Lab4-S2Baseline20261115/tx.jsonl"
+    },
+    {
+      "path": "docs/metrics/lab4/S2Baseline20261115/journal.result.json",
+      "sha256": "71d881b701a2f2d8540d2fa8a0c2ff3b6363f03d0115500a67aa1167f512915b",
+      "origin": "ShiftToken-Lab4-S2Baseline20261115/journal.result.json"
+    },
+    {
+      "path": "docs/captures/lab4/S2Baseline20261115-signals.vcd.gz",
+      "sha256": "89565ce942e0329af5a796bf0de9ded4d83d5837d1618feb52c48a485e5a94d9",
+      "decoded_sha256": "b1cdc695e039cea059c32a6797f42cba033c5836fbf478db23ba962f09bbd7e5",
+      "origin": "ShiftToken-Lab4-S2Baseline20261115/signals.vcd"
+    },
+    {
+      "path": "docs/metrics/lab4/S2Baseline20261115/journal.img.gz",
+      "sha256": "c2ad759f4f13440e3db594d73af095721f4950036f2bd62498df3513f0e785dd",
+      "decoded_sha256": "808399f55b045502910f7dbabe78cb970f911e3e934e199b775966f2e77eb3a3",
+      "origin": "ShiftToken-Lab4-S2Baseline20261115/journal.img"
+    },
+    {
+      "path": "docs/metrics/lab4/S2RTOS20261115/S2.result.json",
+      "sha256": "1013271dfa79db366c373204329c71054870a643c3128a94de47634b39aec9f9",
+      "origin": "ShiftToken-Lab4-S2RTOS20261115/S2.result.json"
+    },
+    {
+      "path": "docs/metrics/lab4/S2RTOS20261115/uart.raw",
+      "sha256": "4a543d338b7d3e8725f4c2cbee8abcfd838e3de4f1a2f4553355b11ce39be2f3",
+      "origin": "ShiftToken-Lab4-S2RTOS20261115/uart.raw"
+    },
+    {
+      "path": "docs/metrics/lab4/S2RTOS20261115/tx.jsonl",
+      "sha256": "019cabcaa812dc4b9affefd7c5859b6d95d26b570551555f1f1b31442edeebbd",
+      "origin": "ShiftToken-Lab4-S2RTOS20261115/tx.jsonl"
+    },
+    {
+      "path": "docs/metrics/lab4/S2RTOS20261115/journal.result.json",
+      "sha256": "4b44b0a74a1d55b70aa6d4b7e9067d4298882fe9fcdd481f24687aff4b1a6865",
+      "origin": "ShiftToken-Lab4-S2RTOS20261115/journal.result.json"
+    },
+    {
+      "path": "docs/captures/lab4/S2RTOS20261115-signals.vcd.gz",
+      "sha256": "477cefad8017baebbc80dbcb53faa747d3a0b310adfcafff9bc7a9ec84799eee",
+      "decoded_sha256": "2f084015b3d05d4acb686bf2c8e4738f1438e6049f3eba3a0ec2f7299bf58a78",
+      "origin": "ShiftToken-Lab4-S2RTOS20261115/signals.vcd"
+    },
+    {
+      "path": "docs/metrics/lab4/S2RTOS20261115/journal.img.gz",
+      "sha256": "3493da717c851789520d5ca8c49a4a30d392bc30fc696d234880b06227de162d",
+      "decoded_sha256": "ed8a75582e076add84dd6d9b5afe06dce90f7dface76ed7b60776f25a3db92a1",
+      "origin": "ShiftToken-Lab4-S2RTOS20261115/journal.img"
+    },
+    {
+      "path": "docs/metrics/lab4/S2RTOSValidationRepeat20261115/S2.result.json",
+      "sha256": "495e1b2b8a43e4884529da7e3b1d0100b86f2e9eedc6c3926f83e2c486efe8b7",
+      "origin": "ShiftToken-Lab4-S2RTOSValidationRepeat20261115/S2.result.json"
+    },
+    {
+      "path": "docs/metrics/lab4/S2RTOSValidationRepeat20261115/uart.raw",
+      "sha256": "4b588c4b2dc40553e8cc64784ef71b45e13928896df7e68584145a6a9a1ace18",
+      "origin": "ShiftToken-Lab4-S2RTOSValidationRepeat20261115/uart.raw"
+    },
+    {
+      "path": "docs/metrics/lab4/S2RTOSValidationRepeat20261115/tx.jsonl",
+      "sha256": "917544efde54556f7ac5632af3e58c8ccc9301449b9e10a97bf6df742c734955",
+      "origin": "ShiftToken-Lab4-S2RTOSValidationRepeat20261115/tx.jsonl"
+    },
+    {
+      "path": "docs/metrics/lab4/S2RTOSValidationRepeat20261115/journal.result.json",
+      "sha256": "8379d98a02ffce42b9ec5e4f7a324a83662d59e4640a7c0f6934d8270513cf59",
+      "origin": "ShiftToken-Lab4-S2RTOSValidationRepeat20261115/journal.result.json"
+    },
+    {
+      "path": "docs/captures/lab4/S2RTOSValidationRepeat20261115-signals.vcd.gz",
+      "sha256": "2f9a11754fde1842a7945790f69f864ea283298615b660a11205bc6d8e6bfc43",
+      "decoded_sha256": "18d9498ca40cca7df2a3f6ea342c90572089869d58ce33ea153c0fda1be3c9fe",
+      "origin": "ShiftToken-Lab4-S2RTOSValidationRepeat20261115/signals.vcd"
+    },
+    {
+      "path": "docs/metrics/lab4/S2RTOSValidationRepeat20261115/journal.img.gz",
+      "sha256": "306906fd075bc12fd0dec544ee579353c7e29cf1c9513ecba9205325f301737f",
+      "decoded_sha256": "8feffbe5b671c76fd002fac089d1c36eb1d222d7b829cfba346dc952477baa27",
+      "origin": "ShiftToken-Lab4-S2RTOSValidationRepeat20261115/journal.img"
+    },
+    {
+      "path": "docs/metrics/lab4/BaselineS1/vcd-lab4.result.json",
+      "sha256": "27eacb2226e99662dda649ff78a5da1b299d50ec8fd528184ff77381e2240835",
+      "origin": "S1/vcd-lab4.result.json"
+    },
+    {
+      "path": "docs/metrics/lab4/BaselineS1/S1.result.json",
+      "sha256": "e06b69ebfda077b3ced4d3dcbf59d75e207e05e6d8f92b86d238c0dfe2bbe2ba",
+      "origin": "S1/S1.result.json",
+      "source_sha256": "bfab5b1fc6bf3fa19a957f65b3dc7e0eb1c65341594d0218f3aac4369e2d7e2c"
+    },
+    {
+      "path": "docs/metrics/lab4/BaselineS1/uart.raw",
+      "sha256": "d1dd59f70709155368fbea8c50abe741c625da74aba6e07213fa3e22b3382305",
+      "origin": "S1/uart.raw"
+    },
+    {
+      "path": "docs/metrics/lab4/BaselineS1/tx.jsonl",
+      "sha256": "d2653931d0617e5e5bdfe9b0dd09af1de9901d1a39c668f0511a542567ff844b",
+      "origin": "S1/tx.jsonl"
+    },
+    {
+      "path": "docs/metrics/lab4/BaselineS1/journal.result.json",
+      "sha256": "9e2f6b0a21651ee8e3d81ab23d07809ae19207df33ed05daf282a7cc2b63173f",
+      "origin": "S1/journal.result.json"
+    },
+    {
+      "path": "docs/captures/lab4/BaselineS1-signals.vcd.gz",
+      "sha256": "c229f8bd01324973ffeb0eda0e50a765bface8c7449c61511fd2db244368a2fc",
+      "decoded_sha256": "8d4fb5551d16ca757b8c1d6c765c25f37567ad271fed2d5eb6c9cb1640524edc",
+      "origin": "S1/signals.vcd"
+    },
+    {
+      "path": "docs/metrics/lab4/BaselineS1/journal.img.gz",
+      "sha256": "646a4bcfa1693c6422c96db3ce0d9893a2003a3d33645aa07ed32f39bc5c1e9c",
+      "decoded_sha256": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "origin": "S1/journal.img"
+    }
+  ]
+}

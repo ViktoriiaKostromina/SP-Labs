@@ -1,0 +1,67 @@
+{
+  "base_git": "ceffc72ca3b890a58ab8dc15e83245ff648f8f21",
+  "build_id": "4553ba0c86129c6f",
+  "sha256": {
+    "board.su": "38984878f742a781567d096644bf4e170aecc37f255b5393fc8d005b7de6ed70",
+    "bringup.su": "0400afce2467eee3a4e057b4cce40b254864c217707da9937054426906a23a34",
+    "build-rx-recovery.log": "4e1b9d823c71b085823939ffdd85cc3f9a316cf85a82d0e3c167485be8365003",
+    "coverage-summary.json": "bf41d4e224ca910a17f5ff52501cddbef7a9c3657f518e53ba259eb0f58f9c0b",
+    "diagram.json": "7ba333af0a385bfdbb822f0a9415d439b43e3ba5bb317397dfa01ddf72169f38",
+    "firmware-disassembly.txt": "6d30bae1a0bfcfcc04d669fb2ddbe7d10adf0f6ed79696111e27376d68d868ff",
+    "firmware.bin": "da3a9361017905e9749634588eaffe6dce5df535a135b71ee718a84226703b95",
+    "firmware.elf": "4b24d72e112c3baa9b56cf588f3734144db9a257372dac9384150aead97b67bb",
+    "firmware.hex": "dbf61f47178dc1f684d472c70336b27e9e2e741aa2651abb0834fa9b3c55668b",
+    "firmware.map": "f77d98c40f68afffb88bcab5534b954124de7a8c6d8c64de5ff4f0ed3af5fb72",
+    "host-final.log": "709a1e26540c9c69899bac2daadbf30721cbd2c99ca583f393bd3c64237ac46f",
+    "journal.su": "4c7916cca9e382a2569a95a3876731a4a04eae71cb4e63bb761b3632e79eac1d",
+    "main.su": "9a9e3e5567ccff6a52953df1be2d750bff9fd8a5dcca6b7376648cacadca9a50",
+    "product.su": "571a661a16bca3387ae6a6775bbdf831e12283431e06c987a66e3c43edd5d452",
+    "rfid.su": "f87ce0d592a63297ffd9d7c0972997505857d7c89b0aca1a2b51b1db782a7f27",
+    "sd_sector.su": "3933e774952a1058de7bb0c15ee0e46c70cd0e45f2017b84dd3780b223d74c94",
+    "session.su": "170852e1de9a63cc9db0d9964d0bdb672881f3f4040c52f2918527b9f74857db",
+    "source.tar.gz": "1d933789c64573efd9dabc265eb03a1876655a4d17a704a33a9bd12f030c08f2",
+    "stack-static.json": "3a4dd7c152535b0b65f8f50b4b29690e72b105b578a4737affd98a621ba523bd",
+    "symbols.txt": "aabd2c57ad70c0481ceb960b2f191c1f23d92f54ac96eed38ec77a988423ed79",
+    "token_inputs.su": "4dd41397a1960c2d080c96c8ba0dd798684eee76ddb391a9ada0d9f993f5fa1d",
+    "wokwi.toml": "7ebe382ff67fb8a7565998e901191efa2538580bca7b90ec991bfe4ab5b721e1"
+  },
+  "stages": [
+    [
+      "Idle",
+      "S1"
+    ],
+    [
+      "Stress",
+      "S3"
+    ],
+    [
+      "FaultFinal",
+      "fault"
+    ],
+    [
+      "Recover",
+      "recover"
+    ],
+    [
+      "Boundary",
+      "boundary"
+    ],
+    [
+      "Flood",
+      "flood"
+    ],
+    [
+      "Nominal",
+      "S2-rehearsal"
+    ],
+    [
+      "Commands",
+      "commands"
+    ],
+    [
+      "Export",
+      "export-only"
+    ]
+  ],
+  "note": "Binary and inputs frozen after short suite; not derived from a new Git commit."
+}

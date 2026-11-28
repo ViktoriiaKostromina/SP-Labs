@@ -1,0 +1,131 @@
+{
+  "scenario": "S2",
+  "target_ms": 3600000,
+  "elapsed_ms": 40000,
+  "first_ms": 1055,
+  "last_ms": 41055,
+  "wall_s": 136.626477792,
+  "started_utc": "2026-11-09T12:52:55.752363+00:00",
+  "finished_utc": "2026-11-09T12:55:12.379190+00:00",
+  "valid_capture": false,
+  "errors": [
+    "No UART progress for 90 s",
+    "MCU duration below target",
+    "Missing timing/memory telemetry",
+    "Expected 120 transitions, SD=2, UART=2, tail=None"
+  ],
+  "input": {
+    "mode": 2,
+    "port": 44146,
+    "probes": {
+      "0": "nucleo:PA1",
+      "1": "nucleo:PA6",
+      "2": "nucleo:PA7",
+      "3": "nucleo:PA9",
+      "4": "nucleo:PA4",
+      "5": "nucleo:PA5",
+      "6": "fixture:PRESENT",
+      "7": "nucleo:PA8"
+    },
+    "sha256": {
+      "diagram.json": "e36d25435799b5bad803304ea739964426687b2abc1f50681270689491771908",
+      "shift-fixture.chip.wasm": "ab046b837abb86b66ebebf63fbe11d934e452a716210e443ed5bf4942b6f60d7",
+      "firmware.elf": "4b24d72e112c3baa9b56cf588f3734144db9a257372dac9384150aead97b67bb",
+      "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "firmware.hex": "dbf61f47178dc1f684d472c70336b27e9e2e741aa2651abb0834fa9b3c55668b",
+      "firmware.bin": "da3a9361017905e9749634588eaffe6dce5df535a135b71ee718a84226703b95",
+      "shift-fixture.chip.json": "47610b01fe6a3ed832e69212e7b0107347e437988ad92da246d4fc18e9008db5",
+      "wokwi.toml": "75d3ef9c904d157ed3dc8fd0f94957d9d96792bc2c445828cb3d4e11bb2c7478"
+    }
+  },
+  "boot": [
+    {
+      "product": "ShiftToken",
+      "lab": "3",
+      "build": "4553ba0c86129c6f",
+      "t_ms": "55"
+    }
+  ],
+  "heartbeat_count": 41,
+  "heartbeat_gap_ms": {
+    "n": 40,
+    "min": 866,
+    "avg": 1000,
+    "max": 1143,
+    "p99": 1143
+  },
+  "final_beat": {
+    "t_ms": 41055,
+    "n": 41,
+    "seq": 2,
+    "state": "PAUSED",
+    "rx_lost": 0,
+    "drop": 0,
+    "rf_fault": 0,
+    "sd_fault": 0,
+    "busy_pct": 32,
+    "stack": 864,
+    "heap": 0
+  },
+  "records": 2,
+  "bad_tail": null,
+  "commits": [
+    {
+      "t_ms": "5170",
+      "accepted_ms": "5032",
+      "seq": "1",
+      "action": "1",
+      "src": "rfid",
+      "store_us": "137404"
+    },
+    {
+      "t_ms": "35162",
+      "accepted_ms": "35025",
+      "seq": "2",
+      "action": "2",
+      "src": "pause_pin",
+      "store_us": "137337"
+    }
+  ],
+  "stats": {},
+  "mem": null,
+  "tx_counts": {
+    "status": 4
+  },
+  "rx_ack_n": 4,
+  "faults": [],
+  "recovery": [
+    "RECOVER t_ms=150 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0"
+  ],
+  "ack_us": {
+    "n": 4,
+    "min": 9735,
+    "avg": 9980.75,
+    "max": 10160,
+    "p99": 10160
+  },
+  "store_us": {
+    "n": 2,
+    "min": 137337,
+    "avg": 137370.5,
+    "max": 137404,
+    "p99": 137404
+  },
+  "export_us": {
+    "n": 0
+  },
+  "cpu_busy_pct": {
+    "n": 41,
+    "min": 31,
+    "avg": 33.97560975609756,
+    "max": 59,
+    "p99": 59
+  },
+  "evidence_sha256": {
+    "uart.raw": "85e9f6410a1a1dfd1eef585d68148497394a6b2fa6ae201a2331c887fd3e26d9",
+    "tx.jsonl": "8649dad936a7fcb4f65933acb7874ab8b066e8f437c491c8e16e6aa91a96838c",
+    "signals.vcd": "3cef3026680d9c882e8486d8d010cc2ddde50466eac8eb296206766a520b2843",
+    "journal.img": "6841c562f1d30336fcdf53a6181b02bece76b9be9c4baaf5dce63895e7001f93",
+    "journal.result.json": "7c8daf905968b84df0704bf62ad4ed068e5fc902edd4ed0b821f38e3cb1a28f1"
+  }
+}

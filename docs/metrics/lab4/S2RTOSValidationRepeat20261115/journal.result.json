@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "seq": 1,
+      "action": 1,
+      "uid": "31112233",
+      "job": 3,
+      "state": 1,
+      "active_ms": 0,
+      "pause_ms": 0
+    }
+  ],
+  "bad_tail": null,
+  "image_sha256": "8feffbe5b671c76fd002fac089d1c36eb1d222d7b829cfba346dc952477baa27"
+}

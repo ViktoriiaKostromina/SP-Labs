@@ -1,0 +1,178 @@
+{
+  "source_sha256": "7f6f1c797fd5a7fbca92cd19ed82cbf94fd02a3fdafcb3fd7fad5f3bf629d50e",
+  "last_ns": 242244521200,
+  "commit_gate_n": 8,
+  "uart_commit_n": 8,
+  "adc_pulse_us": {
+    "n": 23713,
+    "min": 62.825,
+    "avg": 65.31832433686164,
+    "max": 70.5,
+    "p99": 67.65
+  },
+  "adc_period_us": {
+    "n": 23712,
+    "min": 312.3,
+    "avg": 10213.30958375506,
+    "max": 198037.625,
+    "p99": 27731.9
+  },
+  "unmatched_stimuli": {
+    "pause_pin": 0,
+    "close_pin": 0,
+    "rfid": 0
+  },
+  "overlap_buttons": 0,
+  "overlap_stimuli": {
+    "pause_pin": 0,
+    "close_pin": 0,
+    "rfid": 0
+  },
+  "button_reaction_us": {
+    "n": 6,
+    "min": 25984.825,
+    "avg": 30053.36666666667,
+    "max": 43679.25,
+    "p99": 43679.25
+  },
+  "button_durable_us": {
+    "n": 6,
+    "min": 163257.25,
+    "avg": 167332.12916666665,
+    "max": 180975.125,
+    "p99": 180975.125
+  },
+  "rf_reaction_us": {
+    "n": 2,
+    "min": 32133.75,
+    "avg": 33473.05,
+    "max": 34812.35,
+    "p99": 34812.35
+  },
+  "rf_durable_us": {
+    "n": 2,
+    "min": 169407.0,
+    "avg": 170751.775,
+    "max": 172096.55,
+    "p99": 172096.55
+  },
+  "rf_adc_sample_age_us": {
+    "n": 2,
+    "min": 27468.325,
+    "avg": 27473.125,
+    "max": 27477.925,
+    "p99": 27477.925
+  },
+  "commit_vcd_us": {
+    "n": 8,
+    "min": 137269.9,
+    "avg": 137278.753125,
+    "max": 137295.875,
+    "p99": 137295.875
+  },
+  "commit_disagreement_us": {
+    "n": 8,
+    "min": 66.10000000000582,
+    "avg": 81.37187500000073,
+    "max": 119.79999999998836,
+    "p99": 119.79999999998836
+  },
+  "events": [
+    {
+      "seq": 1,
+      "source": "rfid",
+      "edge_ns": 5000000000,
+      "reaction_ns": 5034812350,
+      "durable_ns": 5172096550,
+      "reaction_us": 34812.35,
+      "durable_us": 172096.55,
+      "commit_vcd_us": 137284.2,
+      "commit_mcu_us": 137404,
+      "during_previous_commit": false
+    },
+    {
+      "seq": 2,
+      "source": "pause_pin",
+      "edge_ns": 35000000000,
+      "reaction_ns": 35026635075,
+      "durable_ns": 35163904975,
+      "reaction_us": 26635.075,
+      "durable_us": 163904.975,
+      "commit_vcd_us": 137269.9,
+      "commit_mcu_us": 137337,
+      "during_previous_commit": false
+    },
+    {
+      "seq": 3,
+      "source": "pause_pin",
+      "edge_ns": 55000000000,
+      "reaction_ns": 55026454075,
+      "durable_ns": 55163726800,
+      "reaction_us": 26454.075,
+      "durable_us": 163726.8,
+      "commit_vcd_us": 137272.725,
+      "commit_mcu_us": 137347,
+      "during_previous_commit": false
+    },
+    {
+      "seq": 4,
+      "source": "close_pin",
+      "edge_ns": 65000000000,
+      "reaction_ns": 65025984825,
+      "durable_ns": 65163257250,
+      "reaction_us": 25984.825,
+      "durable_us": 163257.25,
+      "commit_vcd_us": 137272.425,
+      "commit_mcu_us": 137341,
+      "during_previous_commit": false
+    },
+    {
+      "seq": 5,
+      "source": "rfid",
+      "edge_ns": 125000000000,
+      "reaction_ns": 125032133750,
+      "durable_ns": 125169407000,
+      "reaction_us": 32133.75,
+      "durable_us": 169407.0,
+      "commit_vcd_us": 137273.25,
+      "commit_mcu_us": 137393,
+      "during_previous_commit": false
+    },
+    {
+      "seq": 6,
+      "source": "pause_pin",
+      "edge_ns": 155000000000,
+      "reaction_ns": 155029075750,
+      "durable_ns": 155166357500,
+      "reaction_us": 29075.75,
+      "durable_us": 166357.5,
+      "commit_vcd_us": 137281.75,
+      "commit_mcu_us": 137349,
+      "during_previous_commit": false
+    },
+    {
+      "seq": 7,
+      "source": "pause_pin",
+      "edge_ns": 175000000000,
+      "reaction_ns": 175043679250,
+      "durable_ns": 175180975125,
+      "reaction_us": 43679.25,
+      "durable_us": 180975.125,
+      "commit_vcd_us": 137295.875,
+      "commit_mcu_us": 137364,
+      "during_previous_commit": false
+    },
+    {
+      "seq": 8,
+      "source": "close_pin",
+      "edge_ns": 185000000000,
+      "reaction_ns": 185028491225,
+      "durable_ns": 185165771125,
+      "reaction_us": 28491.225,
+      "durable_us": 165771.125,
+      "commit_vcd_us": 137279.9,
+      "commit_mcu_us": 137346,
+      "during_previous_commit": false
+    }
+  ]
+}

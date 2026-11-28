@@ -1,0 +1,57 @@
+{
+  "source_sha256": {
+    "uart.raw": "ac4918a13de67133ba5cf3b27eb89b38f904f5d761dbf939e162e9e744817dd9",
+    "signals.vcd": "2babbed1d146a1d14e6f6c2546382c02c90af9c8951374674c3f218a79bd8423"
+  },
+  "bench_samples": {},
+  "bench_summary": {},
+  "tasks": {},
+  "task_counter_sum_us": 0,
+  "vcd_last_ns": 54854159500,
+  "vcd_channels": [
+    "PAUSE",
+    "CLOSE",
+    "ADC",
+    "REACTION",
+    "TASK0",
+    "TICK",
+    "PRESENT_OR_RF_CS",
+    "TASK1"
+  ],
+  "tick_vcd_us": {
+    "n": 5478,
+    "min": 56.475,
+    "avg": 93.51791255932822,
+    "max": 164.825,
+    "p99": 112.25
+  },
+  "tick_vcd_period_us": {
+    "n": 5477,
+    "min": 9938.825,
+    "avg": 9999.979144604711,
+    "max": 10060.975,
+    "p99": 10000.5
+  },
+  "task_trace": {
+    "codes": {
+      "0": "idle",
+      "1": "inputs",
+      "2": "rfid",
+      "3": "session"
+    },
+    "segments": 16255,
+    "scheduled_ns": {
+      "idle": 24418234900,
+      "inputs": 2388864800,
+      "rfid": 9277255600,
+      "session": 18769801200
+    },
+    "scope": "includes interrupt execution while that task is current; not pure task CPU"
+  },
+  "measurement_limits": [
+    "MCU log durations include preemption/waiting.",
+    "GPIO notify is API+dispatch to first task statement; it is not pure assembly context switch.",
+    "Tick GPIO covers wrapper body, excludes vector prologue/epilogue and PendSV.",
+    "Task stack minimum is untouched painted words, in 4-byte units; heap contains task stacks and must not be double counted."
+  ]
+}

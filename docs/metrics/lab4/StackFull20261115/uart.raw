@@ -1,0 +1,6 @@
+BENCH product=ShiftToken lab=4 start=1
+BENCH kind=unchecked_stack_survived n=0 us=3
+TASK name=small priority=4 runtime_hi=0 runtime_lo=60658 free_min_words=265
+TASK name=IDLE priority=0 runtime_hi=0 runtime_lo=1441 free_min_words=109
+OS tick_hz=1000 ticks=26 tick_us_hi=0 tick_us_lo=834 tick_max_us=51 switches=5 heap_total=6144 free=2936 min_free=2936 q_lost=0 q_high=0 bus_wait_max=0 tx_errors=0 clk_back=0 clk_max=0
+BENCH result=complete

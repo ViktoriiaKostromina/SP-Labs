@@ -1,0 +1,552 @@
+{
+  "scenario": "S3",
+  "target_ms": 120000,
+  "elapsed_ms": 52990,
+  "first_ms": 1073,
+  "last_ms": 54063,
+  "wall_s": 148.689669584,
+  "started_utc": "2026-11-15T12:50:05.149999+00:00",
+  "finished_utc": "2026-11-15T12:52:33.840052+00:00",
+  "valid_capture": false,
+  "errors": [
+    "No UART progress for 90 s",
+    "MCU duration below target",
+    "Missing timing/memory telemetry",
+    "Missing per-task/OS telemetry"
+  ],
+  "input": {
+    "mode": 3,
+    "trace": true,
+    "bench": false,
+    "quiet_uart": true,
+    "port": 48468,
+    "probes": {
+      "0": "nucleo:PA1",
+      "1": "nucleo:PA6",
+      "2": "nucleo:PA7",
+      "3": "nucleo:PA9",
+      "4": "nucleo:PA10",
+      "5": "nucleo:PA12",
+      "6": "fixture:PRESENT",
+      "7": "nucleo:PA11"
+    },
+    "sha256": {
+      "diagram.json": "88ae322bdac47315715e0b45626178ae690da0348eefcbcbb43802f82745f97e",
+      "shift-fixture.chip.wasm": "ab046b837abb86b66ebebf63fbe11d934e452a716210e443ed5bf4942b6f60d7",
+      "firmware.elf": "07ba101ddad0695c1f2373ff3b79aab54f6b416bf400293be1bb5b8460964af9",
+      "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "firmware.hex": "a026ad8054a64a939b95a29afba1749dac5d259ab81097f3e7496e21636554c8",
+      "firmware.bin": "e01495c213247eb8e804c83354d5b82287893e99421a3c6ee2aa50c04481f3b6",
+      "shift-fixture.chip.json": "47610b01fe6a3ed832e69212e7b0107347e437988ad92da246d4fc18e9008db5",
+      "wokwi.toml": "a0d560e81032860f964c4f33c996334661561d3067c052160f428cc606ab22fe",
+      ".vscode/settings.json": "027efd17cbdfb9d310a03f4cbe8c68badfc27107204a6a0a22487837af882bc9"
+    },
+    "tick_trace": true
+  },
+  "boot": [
+    {
+      "product": "ShiftToken",
+      "lab": "4",
+      "build": "adae03ebfe176ebd",
+      "t_ms": "55"
+    }
+  ],
+  "heartbeat_count": 54,
+  "heartbeat_gap_ms": {
+    "n": 53,
+    "min": 880,
+    "avg": 999.811320754717,
+    "max": 1130,
+    "p99": 1130
+  },
+  "final_beat": {
+    "t_ms": 54063,
+    "n": 54,
+    "seq": 0,
+    "state": "READY",
+    "rx_lost": 0,
+    "drop": 0,
+    "rf_fault": 33,
+    "sd_fault": 0,
+    "busy_pct": 55,
+    "stack": 740,
+    "heap": 0
+  },
+  "records": 0,
+  "bad_tail": null,
+  "commits": [],
+  "stats": {},
+  "mem": null,
+  "os_tasks": {},
+  "os_state": null,
+  "tx_counts": {
+    "status": 1081,
+    "export": 3
+  },
+  "rx_ack_n": 1069,
+  "faults": [
+    {
+      "t_ms": "93",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "1123",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "2143",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "3143",
+      "device": "sd",
+      "code": "8"
+    },
+    {
+      "t_ms": "4203",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "5233",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "6243",
+      "device": "sd",
+      "code": "8"
+    },
+    {
+      "t_ms": "7303",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "8193",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "8353",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "9223",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "9373",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "10283",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "10373",
+      "device": "sd",
+      "code": "8"
+    },
+    {
+      "t_ms": "11323",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "11423",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "12563",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "13603",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "14643",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "15143",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "15683",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "16173",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "16713",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "17223",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "17723",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "18273",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "18763",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "19323",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "19773",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "20373",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "20813",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "21423",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "21823",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "22593",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "22863",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "23623",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "23893",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "24893",
+      "device": "sd",
+      "code": "8"
+    },
+    {
+      "t_ms": "25993",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "27053",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "28053",
+      "device": "sd",
+      "code": "8"
+    },
+    {
+      "t_ms": "29033",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "29063",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "30073",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "30103",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "31123",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "31123",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "32123",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "32183",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "33123",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "34183",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "35243",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "37133",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "37163",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "38173",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "38183",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "39183",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "39223",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "40213",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "40273",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "41223",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "41323",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "42243",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "42373",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "43253",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "43523",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "44253",
+      "device": "sd",
+      "code": "8"
+    },
+    {
+      "t_ms": "44573",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "45273",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "45623",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "46313",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "46873",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "47343",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "47923",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "48403",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "48973",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "49423",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "50023",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "50443",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "51073",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "51453",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "52123",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "52453",
+      "device": "sd",
+      "code": "8"
+    },
+    {
+      "t_ms": "53173",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "53463",
+      "device": "sd",
+      "code": "3"
+    },
+    {
+      "t_ms": "54223",
+      "device": "rfid",
+      "code": "3"
+    },
+    {
+      "t_ms": "54463",
+      "device": "sd",
+      "code": "3"
+    }
+  ],
+  "recovery": [],
+  "ack_us": {
+    "n": 1069,
+    "min": 57,
+    "avg": 26665.15434985968,
+    "max": 1083297,
+    "p99": 805907
+  },
+  "store_us": {
+    "n": 0
+  },
+  "export_us": {
+    "n": 0
+  },
+  "cpu_busy_pct": {
+    "n": 54,
+    "min": 43,
+    "avg": 60.148148148148145,
+    "max": 72,
+    "p99": 72
+  },
+  "evidence_sha256": {
+    "uart.raw": "ac4918a13de67133ba5cf3b27eb89b38f904f5d761dbf939e162e9e744817dd9",
+    "tx.jsonl": "2a1ba8bfc58f3cc162a7d69ee62aaf367981633d13e14b74735939e8a6ad1c56",
+    "signals.vcd": "2babbed1d146a1d14e6f6c2546382c02c90af9c8951374674c3f218a79bd8423",
+    "journal.img": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+    "journal.result.json": "9e2f6b0a21651ee8e3d81ab23d07809ae19207df33ed05daf282a7cc2b63173f"
+  }
+}

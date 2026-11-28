@@ -1,0 +1,82 @@
+BOOT product=ShiftToken lab=4 build=37899b940a93a700 t_ms=55
+DEVICE t_ms=67 name=rfid ready=1 id=146
+DEVICE t_ms=100 name=sd ready=1
+DEVICE t_ms=128 name=adc ready=1 raw=2050 job=3
+RECOVER t_ms=195 seq=0 event=0 state=READY uid= job=0 active_ms=0 pause_ms=0
+BEAT t_ms=1055 n=1 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=62 stack=740 heap=0
+BEAT t_ms=2055 n=2 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=58 stack=740 heap=0
+BEAT t_ms=3055 n=3 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=56 stack=740 heap=0
+BEAT t_ms=4055 n=4 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=56 stack=740 heap=0
+BEAT t_ms=5055 n=5 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=55 stack=740 heap=0
+BEAT t_ms=6055 n=6 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=55 stack=740 heap=0
+BEAT t_ms=7055 n=7 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=55 stack=740 heap=0
+BEAT t_ms=8055 n=8 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=55 stack=740 heap=0
+BEAT t_ms=9055 n=9 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=55 stack=740 heap=0
+BEAT t_ms=10055 n=10 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=11055 n=11 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=12055 n=12 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=13055 n=13 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=14055 n=14 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=15055 n=15 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=16055 n=16 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=17055 n=17 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=18055 n=18 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=19055 n=19 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=20055 n=20 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=21055 n=21 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=22055 n=22 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=23055 n=23 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=24055 n=24 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=25055 n=25 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=26055 n=26 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=27055 n=27 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=28055 n=28 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=29055 n=29 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=30055 n=30 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=31055 n=31 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=32055 n=32 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=33055 n=33 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=34055 n=34 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=35055 n=35 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=36055 n=36 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=37055 n=37 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=38055 n=38 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=39055 n=39 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=40055 n=40 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=41055 n=41 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=42055 n=42 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=43055 n=43 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=44055 n=44 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=45055 n=45 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=46055 n=46 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=47055 n=47 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=48055 n=48 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=49055 n=49 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=50055 n=50 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=51055 n=51 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=52055 n=52 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=53055 n=53 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=54055 n=54 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=55055 n=55 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=56055 n=56 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=57055 n=57 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=58055 n=58 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=59055 n=59 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=60055 n=60 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+BEAT t_ms=61055 n=61 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0
+ACK t_ms=61597 cmd=stats lf_to_ack_us=412
+STAT name=button n=12307 min_us=42 avg_us=43 max_us=45 missed=2 jmin_us=-31 jmax_us=4999
+STAT name=adc n=6158 min_us=111 avg_us=146 max_us=5801 missed=0 jmin_us=-4847 jmax_us=17
+STAT name=rfid n=1231 min_us=15488 avg_us=15964 max_us=79403 missed=1 jmin_us=-18 jmax_us=50014
+STAT name=uart n=1 min_us=46 avg_us=46 max_us=46 missed=0 jmin_us=0 jmax_us=0
+STAT name=media n=1 min_us=116268 avg_us=116268 max_us=116268 missed=0 jmin_us=0 jmax_us=0
+STAT name=export n=0 min_us=0 avg_us=0 max_us=0 missed=0 jmin_us=0 jmax_us=0
+STAT name=beat n=61 min_us=29939 avg_us=30308 max_us=30433 missed=0 jmin_us=-5 jmax_us=2
+STAT name=loop n=40891 min_us=326 avg_us=1504 max_us=117004 missed=0 jmin_us=0 jmax_us=0
+MEM t_ms=61742 stack_peak=740 heap=0 busy_pct=54 rx_lost=0 dropped=0
+TASK name=session priority=2 runtime_hi=0 runtime_lo=10987243 free_min_words=265
+TASK name=IDLE priority=0 runtime_hi=0 runtime_lo=28180417 free_min_words=109
+TASK name=inputs priority=4 runtime_hi=0 runtime_lo=4056549 free_min_words=127
+TASK name=rfid priority=3 runtime_hi=0 runtime_lo=18524317 free_min_words=125
+OS tick_hz=1000 ticks=61749 tick_us_hi=0 tick_us_lo=3032562 tick_max_us=82 switches=99304 heap_total=6144 free=152 min_free=152 q_lost=0 q_high=0 bus_wait_max=63240 tx_errors=0 clk_back=12 clk_max=518
+BEAT t_ms=62055 n=62 seq=0 state=READY rx_lost=0 drop=0 rf_fault=0 sd_fault=0 busy_pct=54 stack=740 heap=0

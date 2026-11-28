@@ -1,0 +1,199 @@
+{
+  "scenario": "boundary",
+  "target_ms": 60000,
+  "elapsed_ms": 61987,
+  "first_ms": 1083,
+  "last_ms": 63070,
+  "wall_s": 70.808504834,
+  "started_utc": "2026-11-09T12:28:50.806113+00:00",
+  "finished_utc": "2026-11-09T12:30:01.615522+00:00",
+  "valid_capture": true,
+  "errors": [],
+  "input": {
+    "mode": 1,
+    "port": 44145,
+    "probes": {
+      "0": "nucleo:PA1",
+      "1": "nucleo:PA6",
+      "2": "nucleo:PA7",
+      "3": "nucleo:PA9",
+      "4": "nucleo:PA4",
+      "5": "nucleo:PA2",
+      "6": "fixture:PRESENT",
+      "7": "nucleo:PA8"
+    },
+    "sha256": {
+      "diagram.json": "9516ef3815e58708dcb2055eba5b6cc4e4945c985ae30d98939ac5b84fab0b6a",
+      "shift-fixture.chip.wasm": "ab046b837abb86b66ebebf63fbe11d934e452a716210e443ed5bf4942b6f60d7",
+      "firmware.elf": "4b24d72e112c3baa9b56cf588f3734144db9a257372dac9384150aead97b67bb",
+      "journal.img": "c965e60013a1518090bbb873b80970feff9689286e809344e17f8ad5c221d78c",
+      "firmware.hex": "dbf61f47178dc1f684d472c70336b27e9e2e741aa2651abb0834fa9b3c55668b",
+      "firmware.bin": "da3a9361017905e9749634588eaffe6dce5df535a135b71ee718a84226703b95",
+      "shift-fixture.chip.json": "47610b01fe6a3ed832e69212e7b0107347e437988ad92da246d4fc18e9008db5",
+      "wokwi.toml": "3c5b96cb1b42a894de608a6f8efb6a1fcec9eb519ade39803361df9bc1e6c443"
+    }
+  },
+  "boot": [
+    {
+      "product": "ShiftToken",
+      "lab": "3",
+      "build": "4553ba0c86129c6f",
+      "t_ms": "55"
+    }
+  ],
+  "heartbeat_count": 63,
+  "heartbeat_gap_ms": {
+    "n": 62,
+    "min": 933,
+    "avg": 999.7903225806451,
+    "max": 1058,
+    "p99": 1058
+  },
+  "final_beat": {
+    "t_ms": 63070,
+    "n": 63,
+    "seq": 78,
+    "state": "CLOSED",
+    "rx_lost": 256,
+    "drop": 17,
+    "rf_fault": 0,
+    "sd_fault": 0,
+    "busy_pct": 56,
+    "stack": 784,
+    "heap": 0
+  },
+  "records": 78,
+  "bad_tail": null,
+  "commits": [],
+  "stats": {
+    "button": {
+      "name": "button",
+      "n": "5436",
+      "min_us": "36",
+      "avg_us": "45",
+      "max_us": "85",
+      "missed": "7078",
+      "jmin_us": "-4600",
+      "jmax_us": "108474"
+    },
+    "adc": {
+      "name": "adc",
+      "n": "3569",
+      "min_us": "105",
+      "avg_us": "137",
+      "max_us": "5517",
+      "missed": "2688",
+      "jmin_us": "-9683",
+      "jmax_us": "103488"
+    },
+    "rfid": {
+      "name": "rfid",
+      "n": "1094",
+      "min_us": "14380",
+      "avg_us": "14413",
+      "max_us": "21354",
+      "missed": "158",
+      "jmin_us": "-31851",
+      "jmax_us": "63492"
+    },
+    "uart": {
+      "name": "uart",
+      "n": "1170",
+      "min_us": "46",
+      "avg_us": "11436",
+      "max_us": "17004",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    },
+    "media": {
+      "name": "media",
+      "n": "79",
+      "min_us": "56357",
+      "avg_us": "56643",
+      "max_us": "67503",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    },
+    "export": {
+      "name": "export",
+      "n": "128",
+      "min_us": "66613",
+      "avg_us": "67512",
+      "max_us": "73178",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    },
+    "beat": {
+      "name": "beat",
+      "n": "62",
+      "min_us": "13129",
+      "avg_us": "13385",
+      "max_us": "13724",
+      "missed": "0",
+      "jmin_us": "-66925",
+      "jmax_us": "57782"
+    },
+    "loop": {
+      "name": "loop",
+      "n": "168238",
+      "min_us": "92",
+      "avg_us": "371",
+      "max_us": "113467",
+      "missed": "0",
+      "jmin_us": "0",
+      "jmax_us": "0"
+    }
+  },
+  "mem": {
+    "t_ms": "62712",
+    "stack_peak": "784",
+    "heap": "0",
+    "busy_pct": "96",
+    "rx_lost": "256",
+    "dropped": "17"
+  },
+  "tx_counts": {
+    "status": 1465,
+    "export": 4,
+    "\nstats": 1
+  },
+  "rx_ack_n": 798,
+  "faults": [],
+  "recovery": [
+    "RECOVER t_ms=5863 seq=78 event=4 state=CLOSED uid=0419A7C34285D8 job=3 active_ms=2273 pause_ms=0"
+  ],
+  "ack_us": {
+    "n": 798,
+    "min": 39,
+    "avg": 250545.8233082707,
+    "max": 933246,
+    "p99": 850976
+  },
+  "store_us": {
+    "n": 0
+  },
+  "export_us": {
+    "n": 4,
+    "min": 3034129,
+    "avg": 3091646.75,
+    "max": 3179874,
+    "p99": 3179874
+  },
+  "cpu_busy_pct": {
+    "n": 63,
+    "min": 32,
+    "avg": 69.33333333333333,
+    "max": 99,
+    "p99": 99
+  },
+  "evidence_sha256": {
+    "uart.raw": "c0f603ba2839f10311dfaaf9c5bf7a632b4cca1ff0dc5a53e8e112ae3b3815c7",
+    "tx.jsonl": "994eba9f6cb3fe5948cd5e9e5a48bd11592b8ac5aaf9c7a60302fa918f67f10b",
+    "signals.vcd": "b0faf70ec888a4f5e5c3f58e2bc1603730b9152194567d2cab7ef69c3f308556",
+    "journal.img": "c965e60013a1518090bbb873b80970feff9689286e809344e17f8ad5c221d78c",
+    "journal.result.json": "e2ec87ef3edde8eeca901f3b4fffc7973181fbaf9d431e5ea4ac47bfe11ae4bc"
+  }
+}
