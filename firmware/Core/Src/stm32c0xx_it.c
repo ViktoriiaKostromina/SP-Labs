@@ -152,10 +152,11 @@ void SysTick_Handler(void)
   HAL_IncTick();
 #ifdef ST_RTOS
   if(xTaskGetSchedulerState()!=taskSCHEDULER_NOT_STARTED){
+    uwTick+=1000u/ST_TICK_HZ-1u;
     extern void st_kernel_tick(void);
     st_os_tick_enter();
     st_kernel_tick();
-    st_os_bench_isr();
+
     st_os_tick_exit();
   }
 #endif

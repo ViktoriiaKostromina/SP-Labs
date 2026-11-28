@@ -1,0 +1,11 @@
+{
+  "build_id": "shift-ao-1",
+  "sha256": {
+    "firmware.elf": "7ab0d4753e5d7012bb83e0234b202b80caccb8f685f8983ad3423b02318f030a",
+    "firmware.hex": "81431e1859fc5fab94b346095af13c661e5a668c77d960825133bdb330618836",
+    "firmware.bin": "d32515ae663c7f64951ff36dd1114f9ca436ae0e6080c4dfb93fb952f43f216a"
+  },
+  "qpc": "1a078e8ff21e36ab7c3a2b98a09e43712f18ec9e",
+  "kernel": "V11.1.0",
+  "s2_hour_verified": false
+}

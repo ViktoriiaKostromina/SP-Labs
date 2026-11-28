@@ -2,18 +2,11 @@
 #include "main.h"
 #include <string.h>
 #ifdef ST_RTOS
-#include "runtime.h"
+#include "events.h"
 #endif
 static SPI_HandleTypeDef spi;
 static ADC_HandleTypeDef adc;
 UART_HandleTypeDef huart2;
-static uint8_t rx_buffer[256];
-static uint32_t rx_times[256],rx_end;
-static volatile uint16_t rx_read,rx_write;
-static volatile uint32_t rx_overflow;
-static volatile uint32_t tx_errors;
-typedef struct { GPIO_TypeDef *port;uint16_t pin;bool selected; } chip_select;
-static chip_select rfid_cs={GPIOB,GPIO_PIN_0,false},sd_cs={GPIOA,GPIO_PIN_4,false};
 static void fail(void){Error_Handler();}
 static void clock_init(void)
 {
@@ -50,7 +43,7 @@ static void uart_init(void)
     huart2.Init.OverSampling=UART_OVERSAMPLING_16;huart2.Init.OneBitSampling=UART_ONE_BIT_SAMPLE_DISABLE;huart2.Init.ClockPrescaler=UART_PRESCALER_DIV1;
     huart2.AdvancedInit.AdvFeatureInit=UART_ADVFEATURE_NO_INIT;
     if(HAL_UART_Init(&huart2)!=HAL_OK)fail();
-    HAL_NVIC_SetPriority(USART2_IRQn,1,0);HAL_NVIC_EnableIRQ(USART2_IRQn);
+    HAL_NVIC_SetPriority(USART2_IRQn,1,0);/* Enable the vector once QF has started. */
     __HAL_UART_ENABLE_IT(&huart2,UART_IT_RXNE);
     SET_BIT(USART2->CR3,USART_CR3_EIE);
 }
@@ -77,50 +70,6 @@ static void adc_init(void)
     if(HAL_ADC_ConfigChannel(&adc,&ch)!=HAL_OK)fail();
     if(HAL_ADCEx_Calibration_Start(&adc)!=HAL_OK)fail();
 }
-static st_result exchange(void *ctx,const uint8_t *tx,uint8_t *rx,size_t n)
-{
-#ifdef ST_RTOS
-    chip_select *cs=ctx;
-    bool idle=!cs->selected;
-    if(idle)st_os_bus(true);
-#else
-    (void)ctx;
-#endif
-    st_result result=ST_OK;
-    /* Keep 8-bit accesses explicit. The simulator does not reproduce the
-       STM32 packed 16-bit RX FIFO read used by HAL for multi-byte buffers.
-       CS remains asserted by the caller across the complete transaction. */
-    for(size_t i=0;i<n;++i) {
-        HAL_StatusTypeDef r=HAL_SPI_TransmitReceive(&spi,(uint8_t *)(tx+i),rx+i,1,10);
-        if(r!=HAL_OK){result=r==HAL_TIMEOUT?ST_TIMEOUT:ST_BUS;break;}
-    }
-#ifdef ST_RTOS
-    if(idle)st_os_bus(false);
-#endif
-    return result;
-}
-static void select_chip(void *ctx,bool active)
-{
-    chip_select *cs=ctx;
-#ifdef ST_RTOS
-    if(active && !cs->selected)st_os_bus(true);
-#endif
-    HAL_GPIO_WritePin(cs->port,cs->pin,active?GPIO_PIN_RESET:GPIO_PIN_SET);
-#ifdef ST_RTOS
-    bool held=cs->selected;cs->selected=active;
-    if(!active && held)st_os_bus(false);
-#endif
-}
-static uint32_t time_for_bus(void *ctx){(void)ctx;return HAL_GetTick();}
-static bool sample_adc(uint16_t *raw)
-{
-    HAL_GPIO_WritePin(GPIOA,GPIO_PIN_7,GPIO_PIN_SET);
-    HAL_StatusTypeDef r=HAL_ADC_Start(&adc);
-    if(r==HAL_OK)r=HAL_ADC_PollForConversion(&adc,2);
-    if(r==HAL_OK)*raw=(uint16_t)HAL_ADC_GetValue(&adc);
-    (void)HAL_ADC_Stop(&adc);HAL_GPIO_WritePin(GPIOA,GPIO_PIN_7,GPIO_PIN_RESET);return r==HAL_OK;
-}
-static bool button(unsigned n){return HAL_GPIO_ReadPin(GPIOA,n?GPIO_PIN_6:GPIO_PIN_1)==GPIO_PIN_RESET;}
 static uint32_t micros(void)
 {
     uint32_t ms,cycles,pending;
@@ -130,62 +79,8 @@ static uint32_t micros(void)
         pending=SCB->ICSR & SCB_ICSR_PENDSTSET_Msk;
         if(pending)cycles=SysTick->VAL;
     } while(ms!=HAL_GetTick());
-    return ms*1000u+(pending!=0)*(uint32_t)uwTickFreq*1000u+(SysTick->LOAD-cycles)/48u;
+    return ms*1000u+(pending!=0)*((SysTick->LOAD+1u)/48u)+(SysTick->LOAD-cycles)/48u;
 }
-static bool receive(uint8_t *c)
-{
-    if(rx_read==rx_write)return false;
-    __DMB();
-    *c=rx_buffer[rx_read];rx_end=rx_times[rx_read];
-    rx_read=(uint16_t)((rx_read+1u)&255u);return true;
-}
-static uint32_t lost(void){return rx_overflow;}
-static void log_line(const char *text)
-{
-#ifdef ST_RTOS
-    st_os_log(true);
-#endif
-    if(HAL_UART_Transmit(&huart2,(uint8_t *)text,(uint16_t)strlen(text),2000)!=HAL_OK)++tx_errors;
-    /* The HAL TX timeout path also disables RX interrupts. This receiver is
-       independent of HAL's transaction state and must remain enabled. */
-    __HAL_UART_ENABLE_IT(&huart2,UART_IT_RXNE);
-    SET_BIT(USART2->CR3,USART_CR3_EIE);
-#ifdef ST_RTOS
-    st_os_log(false);
-#endif
-}
-static void led(bool on){HAL_GPIO_WritePin(GPIOA,GPIO_PIN_5,on?GPIO_PIN_SET:GPIO_PIN_RESET);}
-/* RX does not use HAL's one-byte transaction state. Overrun is an error in the
-   byte stream, not a reason to disable the interrupt or reuse a partial line. */
-void USART2_IRQHandler(void)
-{
-    uint32_t flags=USART2->ISR;
-    uint32_t bad=flags&(USART_ISR_ORE|USART_ISR_FE|USART_ISR_NE|USART_ISR_PE);
-    if(bad){USART2->ICR=USART_ICR_ORECF|USART_ICR_FECF|USART_ICR_NECF|USART_ICR_PECF;++rx_overflow;}
-    if(!(flags&USART_ISR_RXNE_RXFNE))return;
-    uint8_t byte=(uint8_t)USART2->RDR;
-    if(bad)return;
-    uint16_t next=(uint16_t)((rx_write+1u)&255u);
-    if(next==rx_read)++rx_overflow;
-    else {
-        rx_buffer[rx_write]=byte;
-        if(byte=='\n')rx_times[rx_write]=micros();
-        __DMB();rx_write=next;
-    }
-#ifdef ST_RTOS
-    if(byte=='\n')st_os_uart_isr();
-#endif
-}
-uint32_t st_board_tx_errors(void){return tx_errors;}
-static void flush_rx(void)
-{
-    uint32_t mask=__get_PRIMASK();
-    __disable_irq();rx_read=rx_write;__DMB();
-    if(!mask)__enable_irq();
-}
-static void capture(bool on){HAL_GPIO_WritePin(GPIOA,GPIO_PIN_8,on?GPIO_PIN_SET:GPIO_PIN_RESET);}
-static void reaction(bool on){GPIOA->BSRR=on?GPIO_PIN_9:(uint32_t)GPIO_PIN_9<<16;}
-static uint32_t last_lf(void){return rx_end;}
 extern uint32_t _estack,_Min_Stack_Size;
 static volatile uint32_t *stack_base(void)
 {
@@ -203,19 +98,99 @@ static uint32_t stack_used(void)
     return (uint32_t)((uintptr_t)&_estack-(uintptr_t)p);
 }
 void st_board_init(void){clock_init();gpio_init();uart_init();spi_init();adc_init();}
-const st_platform *st_board_platform(void)
-{
-    static const st_platform p={
-        .reader={&rfid_cs,exchange,select_chip,time_for_bus},.storage={&sd_cs,exchange,select_chip,time_for_bus},
-        .now=HAL_GetTick,.adc=sample_adc,.button=button,.rx=receive,.rx_lost=lost,.log=log_line,.led=led,.capture=capture};
-    return &p;
-}
-const st_product_port *st_board_product(void)
-{
-    extern uint32_t st_heap_arena(void);
-    static st_product_port port={.micros=micros,.rx_end_us=last_lf,.rx_flush=flush_rx,.stack_used=stack_used,
-                                .heap_used=st_heap_arena,.reaction=reaction};
-    port.io=st_board_platform();
-    return &port;
-}
 void Error_Handler(void){__disable_irq();for(;;){}}
+
+uint32_t board_ms(void){return HAL_GetTick();}
+uint32_t board_us(void){return micros();}
+uint32_t platform_stack(void){return stack_used();}
+bool board_key(unsigned key){return HAL_GPIO_ReadPin(GPIOA,key?GPIO_PIN_6:GPIO_PIN_1)==GPIO_PIN_RESET;}
+void board_capture(bool on){HAL_GPIO_WritePin(GPIOA,GPIO_PIN_8,on?GPIO_PIN_SET:GPIO_PIN_RESET);}
+void board_led(bool on){HAL_GPIO_WritePin(GPIOA,GPIO_PIN_5,on?GPIO_PIN_SET:GPIO_PIN_RESET);}
+void board_reaction(bool on){HAL_GPIO_WritePin(GPIOA,GPIO_PIN_9,on?GPIO_PIN_SET:GPIO_PIN_RESET);}
+bool board_adc(uint16_t *raw){
+    GPIOA->BSRR=GPIO_PIN_7;
+    bool valid=(ADC1->ISR&ADC_ISR_EOC)!=0;
+    if(valid)*raw=(uint16_t)ADC1->DR;
+    if(!(ADC1->CR&ADC_CR_ADSTART))SET_BIT(ADC1->CR,ADC_CR_ADSTART);
+    GPIOA->BSRR=(uint32_t)GPIO_PIN_7<<16;return valid;
+}
+static bool outstanding;
+static uint32_t byte_start;
+void board_select(bool rf,bool active){
+    HAL_GPIO_WritePin(rf?GPIOB:GPIOA,rf?GPIO_PIN_0:GPIO_PIN_4,active?GPIO_PIN_RESET:GPIO_PIN_SET);
+}
+void board_release(void){
+    board_select(false,false);board_select(true,false);
+    CLEAR_BIT(SPI1->CR1,SPI_CR1_SPE);
+    if(SPI1->SR&SPI_SR_RXNE)(void)*(volatile uint8_t *)&SPI1->DR;
+    (void)SPI1->SR;outstanding=false;
+}
+io_step board_byte(uint8_t tx,uint8_t *rx){
+    if(!outstanding){
+        if(!(SPI1->CR1&SPI_CR1_SPE))SET_BIT(SPI1->CR1,SPI_CR1_SPE);
+        if(!(SPI1->SR&SPI_SR_TXE))return IO_FAIL;
+        *(volatile uint8_t *)&SPI1->DR=tx;outstanding=true;byte_start=board_ms();
+        return IO_WAIT;
+    }
+    if(!(SPI1->SR&SPI_SR_RXNE))return board_ms()-byte_start<10?IO_WAIT:IO_FAIL;
+    *rx=*(volatile uint8_t *)&SPI1->DR;outstanding=false;return IO_DONE;
+}
+/* Console retains the immutable pool block until the ISR posts DRAIN. */
+static char const *tx_cursor;
+static unsigned tx_tail;
+void board_send_line(char const *text){
+    tx_cursor=text;tx_tail=0;
+    SET_BIT(USART2->CR1,USART_CR1_TXEIE_TXFNFIE);
+}
+static uint32_t rx_errors;
+uint32_t platform_lost(void){return rx_errors;}
+/* A completed slot remains immutable until Console consumes LINE_SIG. */
+typedef struct {uint32_t at; char text[64];} RxSlot;
+static RxSlot rx_slots[3];
+static volatile unsigned rx_head,rx_tail;
+void board_take_line(LineEvt *out){
+    RxSlot *s=&rx_slots[rx_head];
+    if(out){memcpy(out->line,s->text,sizeof s->text);out->at=s->at;}
+    taskENTER_CRITICAL();if(!out)++rx_errors;rx_head=(rx_head+1)%3;taskEXIT_CRITICAL();
+}
+void USART2_IRQHandler(void){
+    static unsigned len;static bool discard;
+    static const QEvt ready=QEVT_INITIALIZER(LINE_SIG);
+    static const QEvt drain=QEVT_INITIALIZER(DRAIN_SIG);
+    BaseType_t wake=pdFALSE;uint32_t flags=USART2->ISR;
+    if(flags&(USART_ISR_ORE|USART_ISR_FE|USART_ISR_NE|USART_ISR_PE)){
+        USART2->ICR=USART_ICR_ORECF|USART_ICR_FECF|USART_ICR_NECF|USART_ICR_PECF;
+        ++rx_errors;discard=true;
+    }
+    if(flags&USART_ISR_RXNE_RXFNE){
+        uint8_t c=(uint8_t)USART2->RDR;
+        if(c=='\n'){
+            if(!discard && len){
+                unsigned next=(rx_tail+1)%3;
+                rx_slots[rx_tail].at=board_us();rx_slots[rx_tail].text[len]=0;
+                if(next!=rx_head && QACTIVE_POST_X_FROM_ISR(Console,&ready,1,&wake,0))rx_tail=next;
+                else ++rx_errors;
+            }
+            len=0;discard=false;
+        }else if(c!='\r' && !discard){
+            if(c<32 || c>126 || len>=sizeof(rx_slots[0].text)-1){++rx_errors;discard=true;}
+            else rx_slots[rx_tail].text[len++]=(char)c;
+        }
+    }
+    if((flags&USART_ISR_TXE_TXFNF) && (USART2->CR1&USART_CR1_TXEIE_TXFNFIE)){
+        if(*tx_cursor)USART2->TDR=(uint8_t)*tx_cursor++;
+        else if(!tx_tail++){USART2->TDR='\r';}
+        else{
+            USART2->TDR='\n';
+            CLEAR_BIT(USART2->CR1,USART_CR1_TXEIE_TXFNFIE);
+            QACTIVE_POST_FROM_ISR(Console,&drain,&wake,0);
+        }
+    }
+    portYIELD_FROM_ISR(wake);
+}
+void board_start_io(void){
+    (void)HAL_ADC_Start(&adc);
+    SET_BIT(SPI1->CR2,SPI_CR2_FRXTH);
+    board_release();
+    HAL_NVIC_EnableIRQ(USART2_IRQn);
+}

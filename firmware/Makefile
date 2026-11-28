@@ -60,7 +60,7 @@ Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c \
 Core/Src/system_stm32c0xx.c  
 
-OWN_SOURCES = Core/Src/main.c $(wildcard App/*.c Board/*.c Devices/*.c Inputs/*.c)
+OWN_SOURCES = Core/Src/main.c App/session.c App/journal.c Board/board.c Devices/rfid.c Devices/sd_sector.c Inputs/token_inputs.c $(wildcard AO/*.c)
 C_SOURCES += $(filter-out Core/Src/main.c,$(OWN_SOURCES)) \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c \
@@ -69,9 +69,10 @@ Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_spi_ex.c
 
 ifeq ($(RTOS),1)
 RTOS_ROOT = Middlewares/FreeRTOS
-OWN_SOURCES += RTOS/runtime.c RTOS/bench.c
+QP = Middlewares/QPC
+C_SOURCES += $(addprefix $(QP)/src/qf/,qep_hsm.c qf_qact.c qf_act.c qf_dyn.c qf_mem.c qf_time.c qf_qeq.c qf_defer.c) $(QP)/ports/freertos/qf_port.c
 C_SOURCES += $(RTOS_ROOT)/tasks.c $(RTOS_ROOT)/queue.c $(RTOS_ROOT)/list.c \
-$(RTOS_ROOT)/timers.c $(RTOS_ROOT)/portable/MemMang/heap_4.c \
+$(RTOS_ROOT)/timers.c \
 $(RTOS_ROOT)/portable/GCC/ARM_CM0/port.c $(RTOS_ROOT)/portable/GCC/ARM_CM0/portasm.c
 endif
 
@@ -131,6 +132,23 @@ C_DEFS += -DST_RTOS=1 -DST_BENCH=$(BENCH) -DST_TICK_HZ=$(TICK_HZ) \
 -DST_OS_HEAP=$(OS_HEAP) -DST_STACK_CHECK=$(STACK_CHECK) -DST_INPUT_STACK=$(INPUT_STACK)
 endif
 
+ifneq ($(filter owner mutex,$(SPI_EXPERIMENT)),)
+C_DEFS += -DST_SPI_COMPARISON
+endif
+ifeq ($(SPI_EXPERIMENT),mutex)
+C_DEFS += -DST_SPI_MUTEX
+endif
+ifdef CONSOLE_STACK_WORDS
+C_DEFS += -DST_CONSOLE_STACK_WORDS=$(CONSOLE_STACK_WORDS)
+endif
+ifeq ($(RESET_POLICY),release)
+C_DEFS += -DST_RESET_ON_ERROR
+endif
+ifeq ($(RESET_POLICY),probe)
+C_DEFS += -DST_RESET_ON_ERROR -DST_RESET_PROBE
+C_SOURCES += ../tests/diagnostic/reset_probe.c
+endif
+
 # AS includes
 AS_INCLUDES = 
 
@@ -144,7 +162,7 @@ C_INCLUDES =  \
 
 
 ifeq ($(RTOS),1)
-C_INCLUDES += -IRTOS -I$(RTOS_ROOT)/include -I$(RTOS_ROOT)/portable/GCC/ARM_CM0
+C_INCLUDES += -IAO -I$(QP)/include -I$(QP)/ports/freertos -IRTOS -I$(RTOS_ROOT)/include -I$(RTOS_ROOT)/portable/GCC/ARM_CM0
 endif
 
 # compile gcc flags
@@ -170,11 +188,15 @@ LDSCRIPT = STM32C031C6Tx_FLASH.ld
 # libraries
 LIBS = -lc -lm -lnosys 
 LIBDIR = 
-LDFLAGS = $(MCU) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections,--print-memory-usage
+LDFLAGS = -flto $(MCU) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections,--print-memory-usage
 
 ifeq ($(RTOS),1)
 $(BUILD_DIR)/port.o: CFLAGS += -DSysTick_Handler=st_kernel_tick
 endif
+
+# Keep the kernel port assembly boundary intact; optimize the application, HAL and QF together.
+LTO_SOURCES = $(filter-out $(RTOS_ROOT)/% Core/Src/stm32c0xx_it.c Core/Src/sysmem.c,$(C_SOURCES))
+$(addprefix $(BUILD_DIR)/,$(notdir $(LTO_SOURCES:.c=.o))): CFLAGS += -flto
 
 # default action: build all
 all: $(BUILD_DIR)/$(TARGET).elf $(BUILD_DIR)/$(TARGET).hex $(BUILD_DIR)/$(TARGET).bin
